@@ -129,7 +129,13 @@
     "RBC",
     "CDNS",
     "MKSI",
-    "P"
+    "P",
+    "SPOT",
+    "DDOG",
+    "BA",
+    "GLW",
+    "RKLB",
+    "AMT"
    ],
    "perdidos": [
     "AG",
@@ -174,7 +180,7 @@
     "LUNR",
     "GWRE"
    ],
-   "ultimo_scan": 1796053918.318385,
+   "ultimo_scan": 1796054576.156129,
    "limitado": 0,
    "errores": 0
   }
