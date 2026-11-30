@@ -115,7 +115,14 @@
     "S",
     "CRWD",
     "NET",
-    "ZS"
+    "ZS",
+    "FTNT",
+    "RBRK",
+    "APP",
+    "MSFT",
+    "AMZN",
+    "ZM",
+    "MDB"
    ],
    "perdidos": [
     "AG",
@@ -160,7 +167,7 @@
     "LUNR",
     "GWRE"
    ],
-   "ultimo_scan": 1796052601.057371,
+   "ultimo_scan": 1796053263.208,
    "limitado": 0,
    "errores": 0
   }
