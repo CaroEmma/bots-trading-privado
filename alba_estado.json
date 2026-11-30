@@ -135,7 +135,9 @@
     "BA",
     "GLW",
     "RKLB",
-    "AMT"
+    "AMT",
+    "SITM",
+    "LNG"
    ],
    "perdidos": [
     "AG",
@@ -178,9 +180,11 @@
     "RIOT",
     "APLD",
     "LUNR",
-    "GWRE"
+    "GWRE",
+    "PINS",
+    "NTAP"
    ],
-   "ultimo_scan": 1796054576.156129,
+   "ultimo_scan": 1796055219.947844,
    "limitado": 0,
    "errores": 0
   }
