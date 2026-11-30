@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-11-30T19:04:06Z",
+  "created_at": "2026-11-30T19:15:52Z",
   "mode": "orb",
-  "as_of": "2026-11-30 14:04 ET",
+  "as_of": "2026-11-30 14:15 ET",
   "universe": 5920,
-  "scanned": 1057,
+  "scanned": 1016,
   "failed": 0,
-  "unconfirmed": 524,
+  "unconfirmed": 501,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -862,6 +862,19 @@
       "pct_over": 0.86
     },
     {
+      "symbol": "FFIV",
+      "setups": [
+        "orb"
+      ],
+      "price": 330.88,
+      "at": "10:20 AM",
+      "bar_start": "10:15",
+      "bar_index": 9,
+      "or_high": 329.8,
+      "or_low": 325.52,
+      "pct_over": 0.33
+    },
+    {
       "symbol": "NET",
       "setups": [
         "orb"
@@ -1120,19 +1133,6 @@
       "or_high": 146.64,
       "or_low": 143.77,
       "pct_over": 0.02
-    },
-    {
-      "symbol": "TWLO",
-      "setups": [
-        "orb"
-      ],
-      "price": 188.53,
-      "at": "10:50 AM",
-      "bar_start": "10:45",
-      "bar_index": 15,
-      "or_high": 188.52,
-      "or_low": 183.0,
-      "pct_over": 0.0
     },
     {
       "symbol": "BA",
@@ -1421,6 +1421,19 @@
       "pct_over": 0.02
     },
     {
+      "symbol": "UAL",
+      "setups": [
+        "orb"
+      ],
+      "price": 107.71,
+      "at": "12:00 PM",
+      "bar_start": "11:55",
+      "bar_index": 29,
+      "or_high": 107.69,
+      "or_low": 106.14,
+      "pct_over": 0.02
+    },
+    {
       "symbol": "CIEN",
       "setups": [
         "orb"
@@ -1510,6 +1523,19 @@
       "or_high": 68.94,
       "or_low": 67.54,
       "pct_over": 0.03
+    },
+    {
+      "symbol": "NVT",
+      "setups": [
+        "orb"
+      ],
+      "price": 113.12,
+      "at": "12:20 PM",
+      "bar_start": "12:15",
+      "bar_index": 33,
+      "or_high": 113.08,
+      "or_low": 110.55,
+      "pct_over": 0.04
     },
     {
       "symbol": "WDC",
