@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "RCL",
+  "symbol": "LMT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-11-30",
   "status": "triggered",
-  "time": "10:10 AM",
-  "bar_start": "10:05",
-  "bar_index": 7,
-  "price": 318.48,
-  "level": 318.27,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 609.41,
+  "level": 608.89,
   "interval": "5m",
   "opening_range": {
-    "high": 318.27,
-    "low": 314.81,
+    "high": 608.89,
+    "low": 604.09,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-30T17:46:58Z",
-  "reason": "the 10:05 bar closed above the range high"
+  "checked_at": "2026-11-30T17:58:44Z",
+  "reason": "the 9:45 bar closed above the range high"
 }

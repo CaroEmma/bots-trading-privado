@@ -44,12 +44,18 @@
    "ASML": "omitida: señal vieja (171 min)",
    "APO": "omitida: señal vieja (46 min)",
    "SMTC": "omitida: señal vieja (176 min)",
-   "RCL": "omitida: señal vieja (156 min)"
+   "RCL": "omitida: señal vieja (156 min)",
+   "SOFI": "omitida: señal vieja (57 min)",
+   "WDC": "omitida: señal vieja (32 min)",
+   "U": "omitida: señal vieja (182 min)",
+   "URI": "omitida: señal vieja (178 min)",
+   "MSFT": "omitida: señal vieja (138 min)",
+   "LMT": "omitida: señal vieja (188 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796060581.497351,
+  "ultimo_scan": 1796061291.071807,
   "sombra": {
    "vistos": [
     "AKAM",
