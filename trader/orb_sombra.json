@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-11-30T16:25:08Z",
+  "created_at": "2026-11-30T16:36:56Z",
   "mode": "orb",
-  "as_of": "2026-11-30 11:25 ET",
+  "as_of": "2026-11-30 11:36 ET",
   "universe": 5920,
-  "scanned": 1680,
+  "scanned": 1650,
   "failed": 0,
-  "unconfirmed": 793,
+  "unconfirmed": 775,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -589,19 +589,6 @@
       "pct_over": 0.45
     },
     {
-      "symbol": "SHAZ",
-      "setups": [
-        "orb"
-      ],
-      "price": 22.22,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 22.0,
-      "or_low": 19.05,
-      "pct_over": 0.98
-    },
-    {
       "symbol": "SMMT",
       "setups": [
         "orb"
@@ -810,19 +797,6 @@
       "pct_over": 0.2
     },
     {
-      "symbol": "NEM",
-      "setups": [
-        "orb"
-      ],
-      "price": 106.69,
-      "at": "10:10 AM",
-      "bar_start": "10:05",
-      "bar_index": 7,
-      "or_high": 106.64,
-      "or_low": 105.24,
-      "pct_over": 0.05
-    },
-    {
       "symbol": "PRAX",
       "setups": [
         "orb"
@@ -899,6 +873,19 @@
       "or_high": 283.72,
       "or_low": 278.4,
       "pct_over": 0.18
+    },
+    {
+      "symbol": "NTNX",
+      "setups": [
+        "orb"
+      ],
+      "price": 47.19,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 8,
+      "or_high": 47.05,
+      "or_low": 46.06,
+      "pct_over": 0.3
     },
     {
       "symbol": "ANF",
@@ -1161,19 +1148,6 @@
       "pct_over": 0.08
     },
     {
-      "symbol": "RBRK",
-      "setups": [
-        "orb"
-      ],
-      "price": 118.83,
-      "at": "10:40 AM",
-      "bar_start": "10:35",
-      "bar_index": 13,
-      "or_high": 118.78,
-      "or_low": 114.76,
-      "pct_over": 0.04
-    },
-    {
       "symbol": "ZM",
       "setups": [
         "orb"
@@ -1250,19 +1224,6 @@
       "or_high": 197.32,
       "or_low": 193.38,
       "pct_over": 0.14
-    },
-    {
-      "symbol": "RBC",
-      "setups": [
-        "orb"
-      ],
-      "price": 499.59,
-      "at": "10:50 AM",
-      "bar_start": "10:45",
-      "bar_index": 15,
-      "or_high": 499.17,
-      "or_low": 491.15,
-      "pct_over": 0.09
     },
     {
       "symbol": "BA",
@@ -1399,13 +1360,13 @@
       "setups": [
         "orb"
       ],
-      "price": 544.43,
+      "price": 544.37,
       "at": "11:15 AM",
       "bar_start": "11:10",
       "bar_index": 20,
       "or_high": 544.22,
       "or_low": 537.92,
-      "pct_over": 0.04
+      "pct_over": 0.03
     },
     {
       "symbol": "MU",
