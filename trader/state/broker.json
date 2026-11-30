@@ -797,6 +797,16 @@
       "qty": "1",
       "price": 77.37,
       "plain": "BUY 1 RIO at 77.37"
+    },
+    {
+      "at": "2026-11-30T15:40:04-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "RIO",
+      "side": "sell",
+      "qty": "1",
+      "price": 77.44,
+      "plain": "SELL 1 RIO at 77.44"
     }
   ]
 }
