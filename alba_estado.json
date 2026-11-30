@@ -215,7 +215,8 @@
     "MELI",
     "AFRM",
     "NVO",
-    "HWM"
+    "HWM",
+    "DE"
    ],
    "perdidos": [
     "AG",
@@ -277,7 +278,7 @@
     "PLD",
     "FTAI"
    ],
-   "ultimo_scan": 1796068952.853205,
+   "ultimo_scan": 1796069660.935571,
    "limitado": 0,
    "errores": 0
   }
