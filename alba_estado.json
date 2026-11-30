@@ -101,7 +101,21 @@
     "WPM",
     "PRAX",
     "GOOG",
-    "GOOGL"
+    "GOOGL",
+    "CTSH",
+    "TGT",
+    "ULTA",
+    "ANF",
+    "PANW",
+    "BSX",
+    "ENTG",
+    "ISRG",
+    "SNOW",
+    "AXON",
+    "S",
+    "CRWD",
+    "NET",
+    "ZS"
    ],
    "perdidos": [
     "AG",
@@ -146,7 +160,7 @@
     "LUNR",
     "GWRE"
    ],
-   "ultimo_scan": 1796051890.89281,
+   "ultimo_scan": 1796052601.057371,
    "limitado": 0,
    "errores": 0
   }
