@@ -26,12 +26,18 @@
    "MLM": "omitida: señal vieja (53 min)",
    "EL": "omitida: señal vieja (89 min)",
    "AMAT": "omitida: señal vieja (84 min)",
-   "NBIX": "omitida: señal vieja (64 min)"
+   "NBIX": "omitida: señal vieja (64 min)",
+   "RIVN": "omitida: señal vieja (54 min)",
+   "KEYS": "omitida: timemachine: R promedio simulado -0.037 no es > 0",
+   "AVGO": "omitida: timemachine: R promedio simulado -0.101 no es > 0",
+   "HOOD": "omitida: timemachine: R promedio simulado -0.178 no es > 0",
+   "JCI": "omitida: budget: No order: one share of JCI costs $140.42, more than your cash limit (cash $592.29 in trader/portfolio.json minus the $500 buffer = $92.29 / 140.42). No order.",
+   "IR": "omitida: señal vieja (154 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796058614.265262,
+  "ultimo_scan": 1796059219.387444,
   "sombra": {
    "vistos": [
     "AKAM",
@@ -151,7 +157,12 @@
     "NVDA",
     "ANT",
     "KEYS",
-    "CIEN"
+    "CIEN",
+    "AVGO",
+    "TXN",
+    "GE",
+    "HOOD",
+    "WDC"
    ],
    "perdidos": [
     "AG",
