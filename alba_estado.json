@@ -216,7 +216,10 @@
     "AFRM",
     "NVO",
     "HWM",
-    "DE"
+    "DE",
+    "UPS",
+    "SAIL",
+    "HUM"
    ],
    "perdidos": [
     "AG",
@@ -278,7 +281,7 @@
     "PLD",
     "FTAI"
    ],
-   "ultimo_scan": 1796069660.935571,
+   "ultimo_scan": 1796070365.870289,
    "limitado": 0,
    "errores": 0
   }
