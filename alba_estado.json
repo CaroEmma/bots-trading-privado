@@ -87,7 +87,21 @@
     "AEM",
     "NFLX",
     "MP",
-    "GFI"
+    "GFI",
+    "B",
+    "KKR",
+    "BILL",
+    "TME",
+    "RCL",
+    "NEM",
+    "WY",
+    "BMY",
+    "TMO",
+    "MRK",
+    "WPM",
+    "PRAX",
+    "GOOG",
+    "GOOGL"
    ],
    "perdidos": [
     "AG",
@@ -129,9 +143,10 @@
     "TER",
     "RIOT",
     "APLD",
-    "LUNR"
+    "LUNR",
+    "GWRE"
    ],
-   "ultimo_scan": 1796051214.649875,
+   "ultimo_scan": 1796051890.89281,
    "limitado": 0,
    "errores": 0
   }
