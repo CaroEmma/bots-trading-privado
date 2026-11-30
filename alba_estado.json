@@ -38,12 +38,18 @@
    "LNG": "omitida: señal vieja (80 min)",
    "MU": "omitida: señal vieja (79 min)",
    "TGT": "omitida: señal vieja (134 min)",
-   "ULTA": "omitida: señal vieja (134 min)"
+   "ULTA": "omitida: señal vieja (134 min)",
+   "APP": "omitida: señal vieja (120 min)",
+   "TXN": "omitida: señal vieja (26 min)",
+   "ASML": "omitida: señal vieja (171 min)",
+   "APO": "omitida: señal vieja (46 min)",
+   "SMTC": "omitida: señal vieja (176 min)",
+   "RCL": "omitida: señal vieja (156 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796059871.021382,
+  "ultimo_scan": 1796060581.497351,
   "sombra": {
    "vistos": [
     "AKAM",
@@ -219,7 +225,8 @@
     "EL",
     "AME",
     "NBIX",
-    "TTD"
+    "TTD",
+    "APO"
    ],
    "ultimo_scan": 1796056916.616793,
    "limitado": 0,
