@@ -210,7 +210,8 @@
     "PYPL",
     "TMUS",
     "BKNG",
-    "SLGL"
+    "SLGL",
+    "VRSN"
    ],
    "perdidos": [
     "AG",
@@ -263,9 +264,11 @@
     "NBIX",
     "TTD",
     "APO",
-    "LSCC"
+    "LSCC",
+    "FROG",
+    "TWLO"
    ],
-   "ultimo_scan": 1796064745.101104,
+   "ultimo_scan": 1796065445.738045,
    "limitado": 0,
    "errores": 0
   }
