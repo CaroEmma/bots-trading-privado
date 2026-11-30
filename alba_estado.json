@@ -20,12 +20,18 @@
    "BX": "omitida: señal vieja (41 min)",
    "EQT": "omitida: señal vieja (47 min)",
    "HPE": "omitida: señal vieja (132 min)",
-   "CME": "omitida: señal vieja (127 min)"
+   "CME": "omitida: señal vieja (127 min)",
+   "PAAS": "omitida: señal vieja (133 min)",
+   "SPOT": "omitida: señal vieja (73 min)",
+   "MLM": "omitida: señal vieja (53 min)",
+   "EL": "omitida: señal vieja (89 min)",
+   "AMAT": "omitida: señal vieja (84 min)",
+   "NBIX": "omitida: señal vieja (64 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796057905.837353,
+  "ultimo_scan": 1796058614.265262,
   "sombra": {
    "vistos": [
     "AKAM",
@@ -142,7 +148,10 @@
     "FSLR",
     "SOFI",
     "MPWR",
-    "NVDA"
+    "NVDA",
+    "ANT",
+    "KEYS",
+    "CIEN"
    ],
    "perdidos": [
     "AG",
@@ -191,7 +200,8 @@
     "NTNX",
     "CVNA",
     "EL",
-    "AME"
+    "AME",
+    "NBIX"
    ],
    "ultimo_scan": 1796056916.616793,
    "limitado": 0,
