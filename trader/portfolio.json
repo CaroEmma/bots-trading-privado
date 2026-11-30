@@ -1,5 +1,5 @@
 {
-  "cash": 504.63,
+  "cash": 592.29,
   "positions": [
     {
       "ticker": "SO",
@@ -22,18 +22,6 @@
           "date": "2026-11-27",
           "shares": 2.0,
           "cost": 669.37
-        }
-      ]
-    },
-    {
-      "ticker": "DVN",
-      "shares": 2.0,
-      "lots": [
-        {
-          "id": "DVN-1",
-          "date": "2026-11-30",
-          "shares": 2.0,
-          "cost": 87.0
         }
       ]
     }

@@ -761,6 +761,16 @@
       "qty": "2",
       "price": 43.5,
       "plain": "BUY 2 DVN at 43.50"
+    },
+    {
+      "at": "2026-11-30T11:46:41-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "DVN",
+      "side": "sell",
+      "qty": "2",
+      "price": 43.83,
+      "plain": "SELL 2 DVN at 43.83"
     }
   ]
 }

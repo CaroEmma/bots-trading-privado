@@ -465,3 +465,6 @@
 {"fecha": "2026-11-30", "hora": "09:56", "simbolo": "NVR", "accion": "omitir", "motivo": "ni una acción entra en la pérdida máxima (riesgo 56.37 por acción)"}
 {"fecha": "2026-11-30", "hora": "09:56", "simbolo": "TECH", "accion": "omitir", "motivo": "exit:  than 0.05% of the price ($0.04 on $72.86): too tight to survive the spread, normal wiggle would stop you out. Widen it."}
 {"fecha": "2026-11-30", "hora": "09:56", "simbolo": "DVN", "accion": "comprar", "motivo": "todas las skills en verde", "qty": 2, "fill": 43.5, "stop": 43.38, "target": 43.83, "tm": {"mc_avg_R": 0.028, "p_target": 0.3426, "p_stop": 0.6573, "hist_disparos": 32, "hist_avg_R": 0.148, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 34.3 % vs stop first 65.7 %)."}}
+{"fecha": "2026-11-30", "hora": "11:46", "simbolo": "NET", "accion": "omitir", "motivo": "señal vieja (90 min)"}
+{"fecha": "2026-11-30", "hora": "11:46", "simbolo": "COP", "accion": "omitir", "motivo": "señal vieja (110 min)"}
+{"fecha": "2026-11-30", "hora": "11:46", "simbolo": "EQIX", "accion": "omitir", "motivo": "señal vieja (110 min)"}
