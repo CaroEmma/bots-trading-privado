@@ -137,7 +137,19 @@
     "RKLB",
     "AMT",
     "SITM",
-    "LNG"
+    "LNG",
+    "EQT",
+    "MLM",
+    "MU",
+    "NOK",
+    "TPR",
+    "SKHY",
+    "COHR",
+    "BX",
+    "RIVN",
+    "ASX",
+    "INTC",
+    "FSLR"
    ],
    "perdidos": [
     "AG",
@@ -184,7 +196,7 @@
     "PINS",
     "NTAP"
    ],
-   "ultimo_scan": 1796055219.947844,
+   "ultimo_scan": 1796055908.056358,
    "limitado": 0,
    "errores": 0
   }
