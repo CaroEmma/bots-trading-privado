@@ -32,12 +32,18 @@
    "AVGO": "omitida: timemachine: R promedio simulado -0.101 no es > 0",
    "HOOD": "omitida: timemachine: R promedio simulado -0.178 no es > 0",
    "JCI": "omitida: budget: No order: one share of JCI costs $140.42, more than your cash limit (cash $592.29 in trader/portfolio.json minus the $500 buffer = $92.29 / 140.42). No order.",
-   "IR": "omitida: señal vieja (154 min)"
+   "IR": "omitida: señal vieja (154 min)",
+   "STM": "omitida: señal vieja (155 min)",
+   "FTNT": "omitida: señal vieja (115 min)",
+   "LNG": "omitida: señal vieja (80 min)",
+   "MU": "omitida: señal vieja (79 min)",
+   "TGT": "omitida: señal vieja (134 min)",
+   "ULTA": "omitida: señal vieja (134 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796059219.387444,
+  "ultimo_scan": 1796059871.021382,
   "sombra": {
    "vistos": [
     "AKAM",
@@ -212,7 +218,8 @@
     "CVNA",
     "EL",
     "AME",
-    "NBIX"
+    "NBIX",
+    "TTD"
    ],
    "ultimo_scan": 1796056916.616793,
    "limitado": 0,
