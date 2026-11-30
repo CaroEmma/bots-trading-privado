@@ -209,7 +209,8 @@
     "BE",
     "PYPL",
     "TMUS",
-    "BKNG"
+    "BKNG",
+    "SLGL"
    ],
    "perdidos": [
     "AG",
@@ -264,7 +265,7 @@
     "APO",
     "LSCC"
    ],
-   "ultimo_scan": 1796064058.09329,
+   "ultimo_scan": 1796064745.101104,
    "limitado": 0,
    "errores": 0
   }

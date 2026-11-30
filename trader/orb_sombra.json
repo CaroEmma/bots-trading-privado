@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-11-30T18:40:58Z",
+  "created_at": "2026-11-30T18:52:25Z",
   "mode": "orb",
-  "as_of": "2026-11-30 13:40 ET",
+  "as_of": "2026-11-30 13:52 ET",
   "universe": 5920,
-  "scanned": 1105,
+  "scanned": 1067,
   "failed": 0,
-  "unconfirmed": 556,
+  "unconfirmed": 531,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -1252,6 +1252,19 @@
       "pct_over": 0.05
     },
     {
+      "symbol": "NBIX",
+      "setups": [
+        "orb"
+      ],
+      "price": 165.77,
+      "at": "11:10 AM",
+      "bar_start": "11:05",
+      "bar_index": 19,
+      "or_high": 165.71,
+      "or_low": 163.48,
+      "pct_over": 0.04
+    },
+    {
       "symbol": "BX",
       "setups": [
         "orb"
@@ -1315,19 +1328,6 @@
       "or_high": 691.76,
       "or_low": 669.84,
       "pct_over": 0.05
-    },
-    {
-      "symbol": "NOK",
-      "setups": [
-        "orb"
-      ],
-      "price": 7.9,
-      "at": "11:15 AM",
-      "bar_start": "11:10",
-      "bar_index": 20,
-      "or_high": 7.89,
-      "or_low": 7.69,
-      "pct_over": 0.17
     },
     {
       "symbol": "SKHY",
@@ -1445,6 +1445,19 @@
       "or_high": 100.32,
       "or_low": 95.66,
       "pct_over": 0.45
+    },
+    {
+      "symbol": "APO",
+      "setups": [
+        "orb"
+      ],
+      "price": 124.81,
+      "at": "12:00 PM",
+      "bar_start": "11:55",
+      "bar_index": 29,
+      "or_high": 124.79,
+      "or_low": 123.47,
+      "pct_over": 0.02
     },
     {
       "symbol": "CIEN",
@@ -1640,6 +1653,19 @@
       "or_high": 149.68,
       "or_low": 147.01,
       "pct_over": 0.01
+    },
+    {
+      "symbol": "SLGL",
+      "setups": [
+        "orb"
+      ],
+      "price": 186.57,
+      "at": "1:50 PM",
+      "bar_start": "13:45",
+      "bar_index": 51,
+      "or_high": 184.99,
+      "or_low": 161.83,
+      "pct_over": 0.85
     }
   ]
 }
