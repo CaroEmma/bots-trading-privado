@@ -122,7 +122,14 @@
     "MSFT",
     "AMZN",
     "ZM",
-    "MDB"
+    "MDB",
+    "ODFL",
+    "KLAC",
+    "AMAT",
+    "RBC",
+    "CDNS",
+    "MKSI",
+    "P"
    ],
    "perdidos": [
     "AG",
@@ -167,7 +174,7 @@
     "LUNR",
     "GWRE"
    ],
-   "ultimo_scan": 1796053263.208,
+   "ultimo_scan": 1796053918.318385,
    "limitado": 0,
    "errores": 0
   }
