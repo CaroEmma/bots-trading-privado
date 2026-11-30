@@ -771,6 +771,32 @@
       "qty": "2",
       "price": 43.83,
       "plain": "SELL 2 DVN at 43.83"
+    },
+    {
+      "at": "2026-11-30T13:00-05:00",
+      "date": "2026-11-30",
+      "index": 1,
+      "fingerprint": "42994fc40677f694",
+      "symbol": "RIO",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.3,
+      "stop": 77.09,
+      "plain": "buy 1 RIO (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "8dd599f2-a3ad-4d74-a754-64f3e802bbac",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-11-30T13:04:38-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "RIO",
+      "side": "buy",
+      "qty": "1",
+      "price": 77.37,
+      "plain": "BUY 1 RIO at 77.37"
     }
   ]
 }

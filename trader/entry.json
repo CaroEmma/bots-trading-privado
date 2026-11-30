@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "LMT",
+  "symbol": "RIO",
   "setup": "orb",
   "side": "buy",
   "date": "2026-11-30",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 609.41,
-  "level": 608.89,
+  "time": "12:55 PM",
+  "bar_start": "12:50",
+  "bar_index": 40,
+  "price": 77.39,
+  "level": 77.33,
   "interval": "5m",
   "opening_range": {
-    "high": 608.89,
-    "low": 604.09,
+    "high": 77.33,
+    "low": 76.86,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-30T17:58:44Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-11-30T18:04:36Z",
+  "reason": "the 12:50 bar closed above the range high"
 }

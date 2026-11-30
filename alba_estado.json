@@ -1,8 +1,27 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "RIO": {
+   "orden_id": "8dd599f2-a3ad-4d74-a754-64f3e802bbac",
+   "qty": 1,
+   "entrada": 77.37,
+   "stop": 77.09,
+   "target": 77.99,
+   "fecha": "2026-11-30",
+   "hora": "13:00",
+   "max_loss": 0.3,
+   "tm": {
+    "mc_avg_R": 0.045,
+    "p_target": 0.1807,
+    "p_stop": 0.4694,
+    "hist_disparos": 33,
+    "hist_avg_R": -0.051,
+    "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 18.1 % vs stop first 46.9 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-11-30",
-  "entradas": 1,
+  "entradas": 2,
   "pnl": 0.6599999999999966,
   "r": 2.7500000000000444,
   "evaluados": {
@@ -50,12 +69,14 @@
    "U": "omitida: señal vieja (182 min)",
    "URI": "omitida: señal vieja (178 min)",
    "MSFT": "omitida: señal vieja (138 min)",
-   "LMT": "omitida: señal vieja (188 min)"
+   "LMT": "omitida: señal vieja (188 min)",
+   "ALAB": "omitida: timemachine: R promedio simulado -0.015 no es > 0",
+   "RIO": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796061291.071807,
+  "ultimo_scan": 1796061646.168273,
   "sombra": {
    "vistos": [
     "AKAM",
@@ -180,7 +201,12 @@
     "TXN",
     "GE",
     "HOOD",
-    "WDC"
+    "WDC",
+    "ALAB",
+    "RIO",
+    "TT",
+    "ADI",
+    "BE"
    ],
    "perdidos": [
     "AG",
@@ -234,7 +260,7 @@
     "TTD",
     "APO"
    ],
-   "ultimo_scan": 1796056916.616793,
+   "ultimo_scan": 1796061946.564523,
    "limitado": 0,
    "errores": 0
   }
