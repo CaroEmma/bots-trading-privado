@@ -807,7 +807,6 @@ BORR|Borr Drilling Limited Common Shares
 BOSC|B.O.S. Better Online Solutions - Ordinary Shares
 BOT|RoboStrategy, Inc. - Common Stock
 BOTJ|Bank of the James Financial Group, Inc. - Common Stock
-BOW|Bowhead Specialty Holdings Inc. Common Stock
 BOX|Box, Inc. Class A Common Stock
 BOXL|Boxlight Corporation - Class A Common Stock
 BP|BP p.l.c. Common Stock
@@ -1430,7 +1429,7 @@ CWEN|Clearway Energy, Inc. Class C Common Stock
 CWH|Camping World Holdings, Inc. Class A Common Stock
 CWK|Cushman & Wakefield Ltd. Common Shares
 CWST|Casella Waste Systems, Inc. - Class A Common Stock
-CWT|California Water Service Group Common Stock
+CWT|Watermark Utilities Common Stock
 CX|Cemex, S.A.B. de C.V. Sponsored ADR
 CXAI|CXApp Inc. - Class A Common Stock
 CXDO|Crexendo, Inc. - Common Stock
@@ -1628,7 +1627,6 @@ DUKR|DUKE Robotics Corp. - Common Stock
 DUO|Fangdd Network Group Ltd. - Class A Ordinary Shares
 DUOL|Duolingo, Inc. - Class A Common Stock
 DUOT|Duos Technologies Group, Inc. - Common Stock
-DV|DoubleVerify Holdings, Inc. Common Stock
 DVA|DaVita Inc. Common Stock
 DVN|Devon Energy Corporation Common Stock
 DWSN|Dawson Geophysical Company - Common Stock
@@ -1872,7 +1870,7 @@ EVO|Evotec SE - American Depositary Shares each representing 1/2 of one ordinary
 EVOX|Evolution Global Acquisition Corp - Class A Ordinary Shares
 EVR|Evercore Inc. Class A Common Stock
 EVRG|Evergy, Inc. - Common Stock
-EVRL|Everli Global Holdings - Class A Ordinary Shares
+EVRL|Everli Global Holdings - Class A Common Stock
 EVT|Eaton Vance Tax Advantaged Dividend Income Fund Common Shares of Beneficial Interest
 EVTC|Evertec, Inc. Common Stock
 EVTL|Vertical Aerospace Ltd. Ordinary Shares
@@ -3611,7 +3609,7 @@ NBTB|NBT Bancorp Inc. - Common Stock
 NBTX|Nanobiotix S.A. - ADSs
 NBXG|Neuberger Next Generation Connectivity Fund Inc. Common Stock
 NC|NACCO Industries, Inc. Common Stock
-NCA|Nuveen California Municipal Value Fund
+NCA|Nuveen California Municipal Income Fund Common Stock
 NCDL|Nuveen Churchill Direct Lending Corp. Common Stock
 NCEL|NewcelX Ltd. - Ordinary Shares
 NCEW|New Century Logistics (BVI) Limited - Ordinary Shares
@@ -3726,7 +3724,7 @@ NNN|NNN REIT, Inc. Common Stock
 NNNN|Anbio Biotechnology - Class A Ordinary Shares
 NNOX|NANO-X IMAGING LTD - Ordinary Shares
 NNVC|NanoViricides, Inc. Common Stock
-NNY|Nuveen New York Municipal Value Fund Common Stock
+NNY|Nuveen New York Municipal Income Fund Common Stock
 NOA|North American Construction Group Ltd. Common Shares (no par)
 NOAH|Noah Holdings Limited American Depositary Shares
 NOC|Northrop Grumman Corporation Common Stock
@@ -4079,7 +4077,6 @@ PBFS|Pioneer Bancorp, Inc. - Common Stock
 PBH|Prestige Consumer Healthcare Inc. Common Stock
 PBHC|Pathfinder Bancorp, Inc. - Common Stock
 PBI|Pitney Bowes Inc. Common Stock
-PBK|PowerBank Corporation - Common Stock
 PBLS|Parabilis Medicines, Inc. - Common Stock
 PBM|Psyence Biomedical Ltd. - Common Shares
 PBR|Petroleo Brasileiro S.A. Petrobras ADS
@@ -4256,6 +4253,7 @@ POOL|Pool Corporation - Common Stock
 POR|Portland General Electric Co Common Stock
 PORT|Southport Acquisition Corp. II Class A Ordinary Shares
 POST|Post Holdings, Inc. Common Stock
+POWB|PowerBank Corporation - Common Stock
 POWI|Power Integrations, Inc. - Common Stock
 POWL|Powell Industries, Inc. - Common Stock
 POWW|Outdoor Holding Company - Common Stock
