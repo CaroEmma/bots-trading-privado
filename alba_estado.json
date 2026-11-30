@@ -213,7 +213,9 @@
     "SLGL",
     "VRSN",
     "MELI",
-    "AFRM"
+    "AFRM",
+    "NVO",
+    "HWM"
    ],
    "perdidos": [
     "AG",
@@ -275,7 +277,7 @@
     "PLD",
     "FTAI"
    ],
-   "ultimo_scan": 1796067551.672201,
+   "ultimo_scan": 1796068254.119728,
    "limitado": 0,
    "errores": 0
   }
