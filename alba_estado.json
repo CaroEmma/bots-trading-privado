@@ -211,7 +211,9 @@
     "TMUS",
     "BKNG",
     "SLGL",
-    "VRSN"
+    "VRSN",
+    "MELI",
+    "AFRM"
    ],
    "perdidos": [
     "AG",
@@ -270,9 +272,10 @@
     "UAL",
     "NVT",
     "FFIV",
-    "PLD"
+    "PLD",
+    "FTAI"
    ],
-   "ultimo_scan": 1796066848.807703,
+   "ultimo_scan": 1796067551.672201,
    "limitado": 0,
    "errores": 0
   }

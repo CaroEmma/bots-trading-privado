@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-11-30T19:27:29Z",
+  "created_at": "2026-11-30T19:39:11Z",
   "mode": "orb",
-  "as_of": "2026-11-30 14:27 ET",
+  "as_of": "2026-11-30 14:39 ET",
   "universe": 5920,
-  "scanned": 993,
+  "scanned": 958,
   "failed": 0,
-  "unconfirmed": 486,
+  "unconfirmed": 461,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -28,6 +28,19 @@
       "or_high": 90.59,
       "or_low": 89.06,
       "pct_over": 0.01
+    },
+    {
+      "symbol": "AME",
+      "setups": [
+        "orb"
+      ],
+      "price": 234.85,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 234.12,
+      "or_low": 232.57,
+      "pct_over": 0.31
     },
     {
       "symbol": "APH",
@@ -132,6 +145,19 @@
       "or_high": 319.0,
       "or_low": 308.92,
       "pct_over": 0.29
+    },
+    {
+      "symbol": "FTAI",
+      "setups": [
+        "orb"
+      ],
+      "price": 171.06,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 170.75,
+      "or_low": 168.34,
+      "pct_over": 0.18
     },
     {
       "symbol": "HONA",
@@ -342,19 +368,6 @@
       "pct_over": 1.02
     },
     {
-      "symbol": "TLN",
-      "setups": [
-        "orb"
-      ],
-      "price": 373.86,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 372.0,
-      "or_low": 364.69,
-      "pct_over": 0.5
-    },
-    {
       "symbol": "TSM",
       "setups": [
         "orb"
@@ -431,6 +444,19 @@
       "or_high": 28.3,
       "or_low": 28.08,
       "pct_over": 0.26
+    },
+    {
+      "symbol": "CIFR",
+      "setups": [
+        "orb"
+      ],
+      "price": 6.29,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 6.25,
+      "or_low": 5.71,
+      "pct_over": 0.64
     },
     {
       "symbol": "CLS",
@@ -1640,6 +1666,32 @@
       "or_high": 322.23,
       "or_low": 313.69,
       "pct_over": 0.03
+    },
+    {
+      "symbol": "AFRM",
+      "setups": [
+        "orb"
+      ],
+      "price": 63.28,
+      "at": "2:35 PM",
+      "bar_start": "14:30",
+      "bar_index": 60,
+      "or_high": 63.18,
+      "or_low": 61.69,
+      "pct_over": 0.16
+    },
+    {
+      "symbol": "MELI",
+      "setups": [
+        "orb"
+      ],
+      "price": 1543.09,
+      "at": "2:35 PM",
+      "bar_start": "14:30",
+      "bar_index": 60,
+      "or_high": 1542.8,
+      "or_low": 1520.28,
+      "pct_over": 0.02
     }
   ]
 }
