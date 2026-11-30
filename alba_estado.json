@@ -206,7 +206,10 @@
     "RIO",
     "TT",
     "ADI",
-    "BE"
+    "BE",
+    "PYPL",
+    "TMUS",
+    "BKNG"
    ],
    "perdidos": [
     "AG",
@@ -258,9 +261,10 @@
     "AME",
     "NBIX",
     "TTD",
-    "APO"
+    "APO",
+    "LSCC"
    ],
-   "ultimo_scan": 1796062648.746338,
+   "ultimo_scan": 1796063351.104278,
    "limitado": 0,
    "errores": 0
   }
