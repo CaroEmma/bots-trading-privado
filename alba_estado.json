@@ -14,12 +14,18 @@
    "DVN": "COMPRADA",
    "NET": "omitida: señal vieja (90 min)",
    "COP": "omitida: señal vieja (110 min)",
-   "EQIX": "omitida: señal vieja (110 min)"
+   "EQIX": "omitida: señal vieja (110 min)",
+   "ISRG": "omitida: señal vieja (91 min)",
+   "KLAC": "omitida: señal vieja (66 min)",
+   "BX": "omitida: señal vieja (41 min)",
+   "EQT": "omitida: señal vieja (47 min)",
+   "HPE": "omitida: señal vieja (132 min)",
+   "CME": "omitida: señal vieja (127 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796057201.130689,
+  "ultimo_scan": 1796057905.837353,
   "sombra": {
    "vistos": [
     "AKAM",
@@ -133,7 +139,10 @@
     "RIVN",
     "ASX",
     "INTC",
-    "FSLR"
+    "FSLR",
+    "SOFI",
+    "MPWR",
+    "NVDA"
    ],
    "perdidos": [
     "AG",
@@ -180,7 +189,9 @@
     "PINS",
     "NTAP",
     "NTNX",
-    "CVNA"
+    "CVNA",
+    "EL",
+    "AME"
    ],
    "ultimo_scan": 1796056916.616793,
    "limitado": 0,

@@ -468,3 +468,9 @@
 {"fecha": "2026-11-30", "hora": "11:46", "simbolo": "NET", "accion": "omitir", "motivo": "señal vieja (90 min)"}
 {"fecha": "2026-11-30", "hora": "11:46", "simbolo": "COP", "accion": "omitir", "motivo": "señal vieja (110 min)"}
 {"fecha": "2026-11-30", "hora": "11:46", "simbolo": "EQIX", "accion": "omitir", "motivo": "señal vieja (110 min)"}
+{"fecha": "2026-11-30", "hora": "11:52", "simbolo": "ISRG", "accion": "omitir", "motivo": "señal vieja (91 min)"}
+{"fecha": "2026-11-30", "hora": "11:52", "simbolo": "KLAC", "accion": "omitir", "motivo": "señal vieja (66 min)"}
+{"fecha": "2026-11-30", "hora": "11:52", "simbolo": "BX", "accion": "omitir", "motivo": "señal vieja (41 min)"}
+{"fecha": "2026-11-30", "hora": "11:58", "simbolo": "EQT", "accion": "omitir", "motivo": "señal vieja (47 min)"}
+{"fecha": "2026-11-30", "hora": "11:58", "simbolo": "HPE", "accion": "omitir", "motivo": "señal vieja (132 min)"}
+{"fecha": "2026-11-30", "hora": "11:58", "simbolo": "CME", "accion": "omitir", "motivo": "señal vieja (127 min)"}
