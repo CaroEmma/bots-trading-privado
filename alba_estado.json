@@ -216,7 +216,8 @@
     "IQV",
     "NEM",
     "ASH",
-    "NTAP"
+    "NTAP",
+    "ASML"
    ],
    "perdidos": [
     "C",
@@ -307,9 +308,10 @@
     "HONA",
     "VIK",
     "HL",
-    "BHP"
+    "BHP",
+    "CTAS"
    ],
-   "ultimo_scan": 1796146308.04118,
+   "ultimo_scan": 1796147005.635907,
    "limitado": 0,
    "errores": 0
   }
