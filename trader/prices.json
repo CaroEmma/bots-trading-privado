@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T14:59:36Z",
+  "as_of": "2026-12-01T15:10:02Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -28,14 +28,16 @@
     "WMT": 131.32,
     "ENB": 46.41,
     "LNG": 296.49,
-    "TTWO": 229.754,
+    "TTWO": 240.878,
     "SYK": 334.53,
     "CBOE": 357.415,
     "DVN": 43.54,
     "JCI": 140.42,
     "RIO": 77.37,
     "SNPS": 430.87,
-    "MSCI": 643.32
+    "MSCI": 643.32,
+    "CP": 94.65,
+    "CDNS": 310.01
   },
   "detail": {
     "SPCX": {
@@ -189,10 +191,10 @@
       "fetched": "2026-11-25T14:54:15Z"
     },
     "TTWO": {
-      "prev_close": 227.34,
-      "time": "2026-11-27T14:54:34Z",
+      "prev_close": 237.61,
+      "time": "2026-12-01T15:09:52Z",
       "source": "yahoo",
-      "fetched": "2026-11-27T14:54:36Z"
+      "fetched": "2026-12-01T15:10:00Z"
     },
     "SYK": {
       "prev_close": 332.9,
@@ -235,6 +237,18 @@
       "time": "2026-12-01T14:54:09Z",
       "source": "yahoo",
       "fetched": "2026-12-01T14:54:29Z"
+    },
+    "CP": {
+      "prev_close": 93.18,
+      "time": "2026-12-01T15:04:52Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T15:04:52Z"
+    },
+    "CDNS": {
+      "prev_close": 306.92,
+      "time": "2026-12-01T15:09:48Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T15:10:02Z"
     }
   }
 }
