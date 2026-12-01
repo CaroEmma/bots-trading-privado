@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CME",
+  "symbol": "TSM",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-01",
@@ -8,15 +8,15 @@
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 317.92,
-  "level": 317.28,
+  "price": 372.8,
+  "level": 371.99,
   "interval": "5m",
   "opening_range": {
-    "high": 317.28,
-    "low": 315.57,
+    "high": 371.99,
+    "low": 368.04,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-01T19:29:07Z",
+  "checked_at": "2026-12-01T19:40:01Z",
   "reason": "the 9:45 bar closed above the range high"
 }

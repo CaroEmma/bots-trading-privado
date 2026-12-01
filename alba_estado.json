@@ -111,12 +111,18 @@
    "HLT": "omitida: señal vieja (269 min)",
    "GNRC": "omitida: señal vieja (229 min)",
    "PYPL": "omitida: señal vieja (274 min)",
-   "CME": "omitida: señal vieja (279 min)"
+   "CME": "omitida: señal vieja (279 min)",
+   "WWD": "omitida: señal vieja (269 min)",
+   "HWM": "omitida: señal vieja (239 min)",
+   "HOOD": "omitida: señal vieja (284 min)",
+   "CELH": "omitida: señal vieja (280 min)",
+   "CVNA": "omitida: señal vieja (290 min)",
+   "TSM": "omitida: señal vieja (290 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796153108.026258,
+  "ultimo_scan": 1796153764.091879,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -348,7 +354,9 @@
     "KYMR",
     "LSCC",
     "ODFL",
-    "TSEM"
+    "TSEM",
+    "WWD",
+    "HWM"
    ],
    "ultimo_scan": 1796148771.619025,
    "limitado": 0,
