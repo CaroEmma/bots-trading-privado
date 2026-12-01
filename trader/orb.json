@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-01T18:41:38Z",
+  "created_at": "2026-12-01T18:53:09Z",
   "mode": "orb",
-  "as_of": "2026-12-01 13:41 ET",
+  "as_of": "2026-12-01 13:53 ET",
   "universe": 5918,
-  "scanned": 1118,
+  "scanned": 1070,
   "failed": 0,
-  "unconfirmed": 632,
+  "unconfirmed": 597,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -80,19 +80,6 @@
       "or_high": 420.28,
       "or_low": 408.97,
       "pct_over": 0.65
-    },
-    {
-      "symbol": "ASTS",
-      "setups": [
-        "orb"
-      ],
-      "price": 30.17,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 29.92,
-      "or_low": 28.46,
-      "pct_over": 0.84
     },
     {
       "symbol": "ASX",
@@ -184,19 +171,6 @@
       "or_high": 119.8,
       "or_low": 118.71,
       "pct_over": 0.18
-    },
-    {
-      "symbol": "CEG",
-      "setups": [
-        "orb"
-      ],
-      "price": 245.52,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 244.47,
-      "or_low": 241.0,
-      "pct_over": 0.43
     },
     {
       "symbol": "CHYM",
@@ -327,6 +301,19 @@
       "or_high": 164.36,
       "or_low": 163.17,
       "pct_over": 0.24
+    },
+    {
+      "symbol": "ETN",
+      "setups": [
+        "orb"
+      ],
+      "price": 343.56,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 343.04,
+      "or_low": 337.27,
+      "pct_over": 0.15
     },
     {
       "symbol": "FAST",
@@ -990,6 +977,19 @@
       "or_high": 571.05,
       "or_low": 555.27,
       "pct_over": 0.44
+    },
+    {
+      "symbol": "LULU",
+      "setups": [
+        "orb"
+      ],
+      "price": 101.6,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 101.6,
+      "or_low": 100.12,
+      "pct_over": 0.0
     },
     {
       "symbol": "LYV",
@@ -2045,6 +2045,19 @@
       "pct_over": 0.01
     },
     {
+      "symbol": "ASH",
+      "setups": [
+        "orb"
+      ],
+      "price": 71.32,
+      "at": "12:20 PM",
+      "bar_start": "12:15",
+      "bar_index": 33,
+      "or_high": 71.31,
+      "or_low": 71.1,
+      "pct_over": 0.01
+    },
+    {
       "symbol": "NTAP",
       "setups": [
         "orb"
@@ -2173,6 +2186,32 @@
       "or_high": 109.5,
       "or_low": 108.76,
       "pct_over": 0.03
+    },
+    {
+      "symbol": "EQIX",
+      "setups": [
+        "orb"
+      ],
+      "price": 1005.62,
+      "at": "1:45 PM",
+      "bar_start": "13:40",
+      "bar_index": 50,
+      "or_high": 1005.03,
+      "or_low": 986.89,
+      "pct_over": 0.06
+    },
+    {
+      "symbol": "JPM",
+      "setups": [
+        "orb"
+      ],
+      "price": 325.95,
+      "at": "1:45 PM",
+      "bar_start": "13:40",
+      "bar_index": 50,
+      "or_high": 325.88,
+      "or_low": 323.95,
+      "pct_over": 0.02
     }
   ]
 }

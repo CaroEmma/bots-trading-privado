@@ -588,3 +588,9 @@
 {"fecha": "2026-12-01", "hora": "13:41", "simbolo": "ALAB", "accion": "omitir", "motivo": "señal vieja (230 min)"}
 {"fecha": "2026-12-01", "hora": "13:41", "simbolo": "AMZN", "accion": "omitir", "motivo": "señal vieja (235 min)"}
 {"fecha": "2026-12-01", "hora": "13:41", "simbolo": "VRSN", "accion": "omitir", "motivo": "señal vieja (235 min)"}
+{"fecha": "2026-12-01", "hora": "13:47", "simbolo": "JPM", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.158 no es > 0", "tm": {"mc_avg_R": -0.158, "p_target": 0.1591, "p_stop": 0.5938, "hist_disparos": 26, "hist_avg_R": -0.188, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 15.9 % vs stop first 59.4 %)."}}
+{"fecha": "2026-12-01", "hora": "13:47", "simbolo": "EQIX", "accion": "omitir", "motivo": "budget: No order: one share of EQIX costs $1,006, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 1006.00). No order.", "tm": {"mc_avg_R": 0.03, "p_target": 0.0263, "p_stop": 0.2459, "hist_disparos": 28, "hist_avg_R": -0.027, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 10 % (target first 2.6 % vs stop first 24.6 %)."}}
+{"fecha": "2026-12-01", "hora": "13:47", "simbolo": "ETN", "accion": "omitir", "motivo": "señal vieja (241 min)"}
+{"fecha": "2026-12-01", "hora": "13:53", "simbolo": "NOW", "accion": "omitir", "motivo": "señal vieja (237 min)"}
+{"fecha": "2026-12-01", "hora": "13:53", "simbolo": "LOW", "accion": "omitir", "motivo": "señal vieja (197 min)"}
+{"fecha": "2026-12-01", "hora": "13:53", "simbolo": "KDP", "accion": "omitir", "motivo": "señal vieja (232 min)"}
