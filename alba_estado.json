@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "ASH": {
-   "orden_id": "e12c4f1f-50bb-4f89-9e7e-78d34ca064bc",
-   "qty": 1,
-   "entrada": 71.33,
-   "stop": 71.2,
-   "target": 71.56,
-   "fecha": "2026-12-01",
-   "hora": "12:20",
-   "max_loss": 0.13,
-   "tm": {
-    "mc_avg_R": 0.084,
-    "p_target": 0.3612,
-    "p_stop": 0.6388,
-    "hist_disparos": 13,
-    "hist_avg_R": 0.227,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 36.1 % vs stop first 63.9 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-01",
   "entradas": 2,
-  "pnl": 0.3200000000000003,
-  "r": 1.1428571428571392,
+  "pnl": 0.5500000000000043,
+  "r": 2.912087912088001,
   "evaluados": {
    "PLTR": "omitida: timemachine: R promedio simulado -0.072 no es > 0",
    "SNPS": "omitida: budget: No order: one share of SNPS costs $432.10, more than your cash limit (cash $592.36 in trader/portfolio.json minus the $500 buffer = $92.36 / 432.10). No order.",
@@ -91,12 +72,15 @@
    "DELL": "omitida: señal vieja (117 min)",
    "DAL": "omitida: señal vieja (52 min)",
    "NEM": "omitida: budget: No order: one share of NEM costs $106.96, more than your cash limit (cash $592.68 in trader/portfolio.json minus the $500 buffer = $92.68 / 106.96). No order.",
-   "ASH": "COMPRADA"
+   "ASH": "COMPRADA",
+   "ASML": "omitida: señal vieja (47 min)",
+   "TMUS": "omitida: señal vieja (37 min)",
+   "SAP": "omitida: señal vieja (37 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796145601.991447,
+  "ultimo_scan": 1796149123.935832,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -221,7 +205,8 @@
     "TMUS",
     "SAP",
     "FSLR",
-    "STX"
+    "STX",
+    "SN"
    ],
    "perdidos": [
     "C",
@@ -317,7 +302,7 @@
     "DLR",
     "VRSN"
    ],
-   "ultimo_scan": 1796148419.313799,
+   "ultimo_scan": 1796148771.619025,
    "limitado": 0,
    "errores": 0
   }
