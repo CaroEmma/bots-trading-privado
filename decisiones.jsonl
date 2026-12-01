@@ -550,3 +550,9 @@
 {"fecha": "2026-12-01", "hora": "11:34", "simbolo": "CRH", "accion": "omitir", "motivo": "budget: No order: one share of CRH costs $96.78, more than your cash limit (cash $592.68 in trader/portfolio.json minus the $500 buffer = $92.68 / 96.78). No order.", "tm": {"mc_avg_R": 0.198, "p_target": 0.3897, "p_stop": 0.5898, "hist_disparos": 26, "hist_avg_R": -0.021, "veredicto": "Leans toward the target: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 40 % (target first 39.0 % vs stop first 59.0 %)."}}
 {"fecha": "2026-12-01", "hora": "11:34", "simbolo": "TRGP", "accion": "omitir", "motivo": "señal vieja (43 min)"}
 {"fecha": "2026-12-01", "hora": "11:34", "simbolo": "VST", "accion": "omitir", "motivo": "señal vieja (48 min)"}
+{"fecha": "2026-12-01", "hora": "11:39", "simbolo": "LMT", "accion": "omitir", "motivo": "señal vieja (63 min)"}
+{"fecha": "2026-12-01", "hora": "11:39", "simbolo": "FTNT", "accion": "omitir", "motivo": "señal vieja (68 min)"}
+{"fecha": "2026-12-01", "hora": "11:39", "simbolo": "FIX", "accion": "omitir", "motivo": "señal vieja (63 min)"}
+{"fecha": "2026-12-01", "hora": "11:45", "simbolo": "PH", "accion": "omitir", "motivo": "señal vieja (69 min)"}
+{"fecha": "2026-12-01", "hora": "11:45", "simbolo": "DVN", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.134 no es > 0", "tm": {"mc_avg_R": -0.134, "p_target": 0.1133, "p_stop": 0.503, "hist_disparos": 33, "hist_avg_R": 0.204, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 18 % (target first 11.3 % vs stop first 50.3 %)."}}
+{"fecha": "2026-12-01", "hora": "11:45", "simbolo": "VIK", "accion": "omitir", "motivo": "señal vieja (99 min)"}
