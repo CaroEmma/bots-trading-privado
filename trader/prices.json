@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T15:31:49Z",
+  "as_of": "2026-12-01T15:42:39Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -39,7 +39,11 @@
     "CP": 94.65,
     "CDNS": 310.01,
     "DIS": 128.893,
-    "IBM": 246.175
+    "IBM": 246.175,
+    "HD": 356.505,
+    "ULTA": 652.655,
+    "RTX": 200.38,
+    "CSX": 51.595
   },
   "detail": {
     "SPCX": {
@@ -263,6 +267,30 @@
       "time": "2026-12-01T15:31:45Z",
       "source": "yahoo",
       "fetched": "2026-12-01T15:31:49Z"
+    },
+    "HD": {
+      "prev_close": 355.29,
+      "time": "2026-12-01T15:36:35Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T15:36:37Z"
+    },
+    "ULTA": {
+      "prev_close": 649.79,
+      "time": "2026-12-01T15:36:36Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T15:36:40Z"
+    },
+    "RTX": {
+      "prev_close": 199.02,
+      "time": "2026-12-01T15:42:31Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T15:42:37Z"
+    },
+    "CSX": {
+      "prev_close": 51.26,
+      "time": "2026-12-01T15:42:30Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T15:42:39Z"
     }
   }
 }

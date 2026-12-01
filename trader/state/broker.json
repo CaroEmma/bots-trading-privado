@@ -807,6 +807,32 @@
       "qty": "1",
       "price": 77.44,
       "plain": "SELL 1 RIO at 77.44"
+    },
+    {
+      "at": "2026-12-01T10:38-05:00",
+      "date": "2026-12-01",
+      "index": 1,
+      "fingerprint": "0953c6a890a77b1d",
+      "symbol": "CSX",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.27,
+      "stop": 51.33,
+      "plain": "buy 1 CSX (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "9bd6911c-4752-416c-92be-603b0ef1d71f",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-01T10:42:40-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "CSX",
+      "side": "buy",
+      "qty": "1",
+      "price": 51.61,
+      "plain": "BUY 1 CSX at 51.61"
     }
   ]
 }

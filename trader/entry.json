@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "MELI",
+  "symbol": "CSX",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-01",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 1539.91,
-  "level": 1538.0,
+  "time": "10:35 AM",
+  "bar_start": "10:30",
+  "bar_index": 12,
+  "price": 51.53,
+  "level": 51.49,
   "interval": "5m",
   "opening_range": {
-    "high": 1538.0,
-    "low": 1525.56,
+    "high": 51.49,
+    "low": 51.17,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-01T15:31:50Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-01T15:42:38Z",
+  "reason": "the 10:30 bar closed above the range high"
 }
