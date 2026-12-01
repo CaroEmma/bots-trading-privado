@@ -123,12 +123,18 @@
    "BE": "omitida: señal vieja (296 min)",
    "FN": "omitida: señal vieja (301 min)",
    "GOOGL": "omitida: señal vieja (301 min)",
-   "PANW": "omitida: señal vieja (301 min)"
+   "PANW": "omitida: señal vieja (301 min)",
+   "NEE": "omitida: timemachine: R promedio simulado -0.225 no es > 0",
+   "KNTK": "omitida: señal vieja (302 min)",
+   "TGT": "omitida: señal vieja (227 min)",
+   "WDC": "omitida: budget: No order: one share of WDC costs $333.61, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 333.61). No order.",
+   "ADSK": "omitida: señal vieja (308 min)",
+   "EMR": "omitida: señal vieja (313 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796154480.593352,
+  "ultimo_scan": 1796155190.792044,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -260,7 +266,9 @@
     "INTU",
     "JPM",
     "EQIX",
-    "SE"
+    "SE",
+    "NEE",
+    "WDC"
    ],
    "perdidos": [
     "C",
@@ -363,7 +371,8 @@
     "TSEM",
     "WWD",
     "HWM",
-    "ALNY"
+    "ALNY",
+    "STRL"
    ],
    "ultimo_scan": 1796148771.619025,
    "limitado": 0,

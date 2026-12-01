@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T18:51:05Z",
+  "as_of": "2026-12-01T20:03:40Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -49,7 +49,8 @@
     "CRH": 96.6,
     "NEM": 106.64,
     "ASH": 71.33,
-    "EQIX": 1005.995
+    "EQIX": 1005.995,
+    "WDC": 333.606
   },
   "detail": {
     "SPCX": {
@@ -333,6 +334,12 @@
       "time": "2026-12-01T18:51:05Z",
       "source": "yahoo",
       "fetched": "2026-12-01T18:51:05Z"
+    },
+    "WDC": {
+      "prev_close": 321.63,
+      "time": "2026-12-01T20:03:39Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T20:03:40Z"
     }
   }
 }
