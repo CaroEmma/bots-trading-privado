@@ -215,7 +215,8 @@
     "PBR",
     "IQV",
     "NEM",
-    "ASH"
+    "ASH",
+    "NTAP"
    ],
    "perdidos": [
     "C",
@@ -305,9 +306,10 @@
     "CMI",
     "HONA",
     "VIK",
-    "HL"
+    "HL",
+    "BHP"
    ],
-   "ultimo_scan": 1796141264.788947,
+   "ultimo_scan": 1796146308.04118,
    "limitado": 0,
    "errores": 0
   }
