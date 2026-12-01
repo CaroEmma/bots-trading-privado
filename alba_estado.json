@@ -93,12 +93,18 @@
    "ETN": "omitida: señal vieja (241 min)",
    "NOW": "omitida: señal vieja (237 min)",
    "LOW": "omitida: señal vieja (197 min)",
-   "KDP": "omitida: señal vieja (232 min)"
+   "KDP": "omitida: señal vieja (232 min)",
+   "MAR": "omitida: señal vieja (237 min)",
+   "UNP": "omitida: señal vieja (207 min)",
+   "ZS": "omitida: señal vieja (167 min)",
+   "LSCC": "omitida: señal vieja (252 min)",
+   "B": "omitida: señal vieja (257 min)",
+   "LNG": "omitida: señal vieja (212 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796151189.508479,
+  "ultimo_scan": 1796151796.742781,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -326,7 +332,8 @@
     "VRSN",
     "FAST",
     "ENTG",
-    "KYMR"
+    "KYMR",
+    "LSCC"
    ],
    "ultimo_scan": 1796148771.619025,
    "limitado": 0,
