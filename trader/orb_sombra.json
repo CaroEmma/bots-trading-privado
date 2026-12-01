@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-01T17:55:20Z",
+  "created_at": "2026-12-01T18:06:59Z",
   "mode": "orb",
-  "as_of": "2026-12-01 12:55 ET",
+  "as_of": "2026-12-01 13:06 ET",
   "universe": 5918,
-  "scanned": 1252,
+  "scanned": 1236,
   "failed": 0,
-  "unconfirmed": 736,
+  "unconfirmed": 718,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -301,6 +301,19 @@
       "or_high": 72.34,
       "or_low": 70.49,
       "pct_over": 0.22
+    },
+    {
+      "symbol": "ECHO",
+      "setups": [
+        "orb"
+      ],
+      "price": 93.27,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 93.0,
+      "or_low": 90.72,
+      "pct_over": 0.28
     },
     {
       "symbol": "ETN",
@@ -769,6 +782,19 @@
       "or_high": 371.99,
       "or_low": 368.04,
       "pct_over": 0.22
+    },
+    {
+      "symbol": "VRSN",
+      "setups": [
+        "orb"
+      ],
+      "price": 324.89,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 324.41,
+      "or_low": 319.95,
+      "pct_over": 0.15
     },
     {
       "symbol": "VRT",
@@ -1694,19 +1720,6 @@
       "pct_over": 0.65
     },
     {
-      "symbol": "HPE",
-      "setups": [
-        "orb"
-      ],
-      "price": 46.14,
-      "at": "10:45 AM",
-      "bar_start": "10:40",
-      "bar_index": 14,
-      "or_high": 45.96,
-      "or_low": 45.0,
-      "pct_over": 0.39
-    },
-    {
       "symbol": "CAT",
       "setups": [
         "orb"
@@ -1837,19 +1850,6 @@
       "pct_over": 0.01
     },
     {
-      "symbol": "GM",
-      "setups": [
-        "orb"
-      ],
-      "price": 84.66,
-      "at": "11:05 AM",
-      "bar_start": "11:00",
-      "bar_index": 18,
-      "or_high": 84.57,
-      "or_low": 83.59,
-      "pct_over": 0.11
-    },
-    {
       "symbol": "UPS",
       "setups": [
         "orb"
@@ -1926,6 +1926,19 @@
       "or_high": 262.58,
       "or_low": 253.32,
       "pct_over": 0.16
+    },
+    {
+      "symbol": "DLR",
+      "setups": [
+        "orb"
+      ],
+      "price": 168.74,
+      "at": "11:20 AM",
+      "bar_start": "11:15",
+      "bar_index": 21,
+      "or_high": 168.58,
+      "or_low": 166.18,
+      "pct_over": 0.09
     },
     {
       "symbol": "DAL",
@@ -2114,13 +2127,13 @@
       "setups": [
         "orb"
       ],
-      "price": 206.96,
+      "price": 206.9,
       "at": "12:45 PM",
       "bar_start": "12:40",
       "bar_index": 38,
       "or_high": 206.83,
       "or_low": 204.68,
-      "pct_over": 0.06
+      "pct_over": 0.03
     },
     {
       "symbol": "TMUS",

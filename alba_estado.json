@@ -313,9 +313,11 @@
     "VIK",
     "HL",
     "BHP",
-    "CTAS"
+    "CTAS",
+    "DLR",
+    "VRSN"
    ],
-   "ultimo_scan": 1796147720.197918,
+   "ultimo_scan": 1796148419.313799,
    "limitado": 0,
    "errores": 0
   }
