@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "TSM",
+  "symbol": "PANW",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-01",
@@ -8,15 +8,15 @@
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 372.8,
-  "level": 371.99,
+  "price": 398.7,
+  "level": 397.8,
   "interval": "5m",
   "opening_range": {
-    "high": 371.99,
-    "low": 368.04,
+    "high": 397.8,
+    "low": 386.45,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-01T19:40:01Z",
+  "checked_at": "2026-12-01T19:51:54Z",
   "reason": "the 9:45 bar closed above the range high"
 }
