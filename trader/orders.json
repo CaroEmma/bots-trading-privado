@@ -1,0 +1,31 @@
+{
+  "created_by": "trader-budget",
+  "created_at": "2026-12-01T17:23:48Z",
+  "status": "proposed",
+  "paper": true,
+  "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
+  "source": "trader/plan.json (ASH orb 2026-12-01)",
+  "orders": [
+    {
+      "symbol": "ASH",
+      "side": "buy",
+      "qty": "1",
+      "type": "market",
+      "time_in_force": "day",
+      "order_class": "bracket",
+      "take_profit_limit_price": "71.56",
+      "stop_loss_stop_price": "71.20",
+      "why": "opening-range breakout on ASH: 1 shares, bound by your cash after the buffer (1 x 0.13 = $0.13 at the stop)",
+      "plan": {
+        "entry": 71.33,
+        "stop": 71.2,
+        "target": 71.56,
+        "risk_per_share": 0.13,
+        "max_loss": 0.13,
+        "setup": "orb",
+        "entry_time": "12:20 PM",
+        "flat_by": "15:55"
+      }
+    }
+  ]
+}

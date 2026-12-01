@@ -568,3 +568,8 @@
 {"fecha": "2026-12-01", "hora": "12:08", "simbolo": "CMI", "accion": "omitir", "motivo": "señal vieja (92 min)"}
 {"fecha": "2026-12-01", "hora": "12:08", "simbolo": "GOOG", "accion": "omitir", "motivo": "señal vieja (142 min)"}
 {"fecha": "2026-12-01", "hora": "12:08", "simbolo": "CRM", "accion": "omitir", "motivo": "señal vieja (132 min)"}
+{"fecha": "2026-12-01", "hora": "12:14", "simbolo": "DDOG", "accion": "omitir", "motivo": "señal vieja (137 min)"}
+{"fecha": "2026-12-01", "hora": "12:14", "simbolo": "DELL", "accion": "omitir", "motivo": "señal vieja (117 min)"}
+{"fecha": "2026-12-01", "hora": "12:14", "simbolo": "DAL", "accion": "omitir", "motivo": "señal vieja (52 min)"}
+{"fecha": "2026-12-01", "hora": "12:20", "simbolo": "NEM", "accion": "omitir", "motivo": "budget: No order: one share of NEM costs $106.96, more than your cash limit (cash $592.68 in trader/portfolio.json minus the $500 buffer = $92.68 / 106.96). No order.", "tm": {"mc_avg_R": 0.179, "p_target": 0.2869, "p_stop": 0.506, "hist_disparos": 34, "hist_avg_R": -0.275, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 28.7 % vs stop first 50.6 %)."}}
+{"fecha": "2026-12-01", "hora": "12:20", "simbolo": "ASH", "accion": "comprar", "motivo": "todas las skills en verde", "qty": 1, "fill": 71.33, "stop": 71.2, "target": 71.56, "tm": {"mc_avg_R": 0.084, "p_target": 0.3612, "p_stop": 0.6388, "hist_disparos": 13, "hist_avg_R": 0.227, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 36.1 % vs stop first 63.9 %)."}}

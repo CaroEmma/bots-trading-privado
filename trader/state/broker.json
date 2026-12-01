@@ -843,6 +843,32 @@
       "qty": "1",
       "price": 51.93,
       "plain": "SELL 1 CSX at 51.93"
+    },
+    {
+      "at": "2026-12-01T12:20-05:00",
+      "date": "2026-12-01",
+      "index": 1,
+      "fingerprint": "10b5f67c4d428ec1",
+      "symbol": "ASH",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.13,
+      "stop": 71.2,
+      "plain": "buy 1 ASH (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "e12c4f1f-50bb-4f89-9e7e-78d34ca064bc",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-01T12:23:50-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "ASH",
+      "side": "buy",
+      "qty": "1",
+      "price": 71.33,
+      "plain": "BUY 1 ASH at 71.33"
     }
   ]
 }

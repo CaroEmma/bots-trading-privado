@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T16:54:19Z",
+  "as_of": "2026-12-01T17:23:48Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -46,7 +46,9 @@
     "CSX": 51.595,
     "REGN": 983.08,
     "SHW": 358.3,
-    "CRH": 96.6
+    "CRH": 96.6,
+    "NEM": 106.64,
+    "ASH": 71.33
   },
   "detail": {
     "SPCX": {
@@ -312,6 +314,18 @@
       "time": "2026-12-01T16:38:23Z",
       "source": "yahoo",
       "fetched": "2026-12-01T16:38:27Z"
+    },
+    "NEM": {
+      "prev_close": 105.56,
+      "time": "2026-12-01T17:23:28Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T17:23:47Z"
+    },
+    "ASH": {
+      "prev_close": 70.88,
+      "time": "2026-12-01T17:22:00Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T17:23:48Z"
     }
   }
 }
