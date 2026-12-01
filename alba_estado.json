@@ -55,12 +55,18 @@
    "FIX": "omitida: señal vieja (63 min)",
    "PH": "omitida: señal vieja (69 min)",
    "DVN": "omitida: timemachine: R promedio simulado -0.134 no es > 0",
-   "VIK": "omitida: señal vieja (99 min)"
+   "VIK": "omitida: señal vieja (99 min)",
+   "JCI": "omitida: budget: No order: one share of JCI costs $142.58, more than your cash limit (cash $592.68 in trader/portfolio.json minus the $500 buffer = $92.68 / 142.58). No order.",
+   "SUNB": "omitida: señal vieja (74 min)",
+   "SHOP": "omitida: señal vieja (64 min)",
+   "KLAC": "omitida: timemachine: R promedio simulado -0.036 no es > 0",
+   "TXN": "omitida: señal vieja (50 min)",
+   "NSC": "omitida: señal vieja (85 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796143526.489416,
+  "ultimo_scan": 1796144183.110736,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -172,7 +178,11 @@
     "DAL",
     "CRH",
     "DVN",
-    "TLN"
+    "TLN",
+    "JCI",
+    "ARM",
+    "KLAC",
+    "PBR"
    ],
    "perdidos": [
     "C",

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T16:38:27Z",
+  "as_of": "2026-12-01T16:54:19Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -32,7 +32,7 @@
     "SYK": 334.53,
     "CBOE": 357.415,
     "DVN": 43.54,
-    "JCI": 140.42,
+    "JCI": 142.46,
     "RIO": 77.37,
     "SNPS": 430.87,
     "MSCI": 643.32,
@@ -224,10 +224,10 @@
       "fetched": "2026-11-30T15:00:15Z"
     },
     "JCI": {
-      "prev_close": 137.16,
-      "time": "2026-11-30T17:23:55Z",
+      "prev_close": 139.77,
+      "time": "2026-12-01T16:54:05Z",
       "source": "yahoo",
-      "fetched": "2026-11-30T17:24:05Z"
+      "fetched": "2026-12-01T16:54:19Z"
     },
     "RIO": {
       "prev_close": 76.47,
