@@ -146,7 +146,18 @@
     "GNRC",
     "FIX",
     "HPE",
-    "CIEN"
+    "CIEN",
+    "CAT",
+    "TRGP",
+    "MMM",
+    "GE",
+    "DASH",
+    "GS",
+    "UBER",
+    "VST",
+    "SHOP",
+    "TT",
+    "BKNG"
    ],
    "perdidos": [
     "C",
@@ -230,9 +241,10 @@
     "STM",
     "U",
     "CHTR",
-    "CME"
+    "CME",
+    "RKT"
    ],
-   "ultimo_scan": 1796140195.250143,
+   "ultimo_scan": 1796140907.270106,
    "limitado": 0,
    "errores": 0
   }
