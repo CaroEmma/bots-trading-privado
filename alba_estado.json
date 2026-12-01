@@ -135,12 +135,18 @@
    "BA": "omitida: señal vieja (299 min)",
    "DKS": "omitida: señal vieja (325 min)",
    "TLN": "omitida: señal vieja (215 min)",
-   "LRCX": "omitida: señal vieja (315 min)"
+   "LRCX": "omitida: señal vieja (315 min)",
+   "APO": "omitida: señal vieja (170 min)",
+   "RCL": "omitida: señal vieja (315 min)",
+   "STX": "omitida: señal vieja (150 min)",
+   "SE": "omitida: señal vieja (65 min)",
+   "FSLR": "omitida: señal vieja (160 min)",
+   "ECHO": "omitida: señal vieja (335 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796155898.108699,
+  "ultimo_scan": 1796156508.232843,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -379,7 +385,8 @@
     "HWM",
     "ALNY",
     "STRL",
-    "PRAX"
+    "PRAX",
+    "APO"
    ],
    "ultimo_scan": 1796148771.619025,
    "limitado": 0,
