@@ -524,3 +524,9 @@
 {"fecha": "2026-12-01", "hora": "10:16", "simbolo": "SPOT", "accion": "omitir", "motivo": "señal vieja (20 min)"}
 {"fecha": "2026-12-01", "hora": "10:16", "simbolo": "NFLX", "accion": "omitir", "motivo": "señal vieja (30 min)"}
 {"fecha": "2026-12-01", "hora": "10:16", "simbolo": "SKHY", "accion": "omitir", "motivo": "señal vieja (30 min)"}
+{"fecha": "2026-12-01", "hora": "10:22", "simbolo": "U", "accion": "omitir", "motivo": "señal vieja (20 min)"}
+{"fecha": "2026-12-01", "hora": "10:22", "simbolo": "AAOI", "accion": "omitir", "motivo": "señal vieja (35 min)"}
+{"fecha": "2026-12-01", "hora": "10:22", "simbolo": "MSI", "accion": "omitir", "motivo": "señal vieja (35 min)"}
+{"fecha": "2026-12-01", "hora": "10:27", "simbolo": "IBM", "accion": "omitir", "motivo": "budget: No order: one share of IBM costs $246.23, more than your cash limit (cash $592.36 in trader/portfolio.json minus the $500 buffer = $92.36 / 246.23). No order.", "tm": {"mc_avg_R": 0.074, "p_target": 0.3294, "p_stop": 0.6134, "hist_disparos": 33, "hist_avg_R": 0.142, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 35 % (target first 32.9 % vs stop first 61.3 %)."}}
+{"fecha": "2026-12-01", "hora": "10:27", "simbolo": "NET", "accion": "omitir", "motivo": "señal vieja (41 min)"}
+{"fecha": "2026-12-01", "hora": "10:27", "simbolo": "MELI", "accion": "omitir", "motivo": "señal vieja (36 min)"}

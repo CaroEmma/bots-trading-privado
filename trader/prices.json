@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T15:15:15Z",
+  "as_of": "2026-12-01T15:31:49Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -38,7 +38,8 @@
     "MSCI": 643.32,
     "CP": 94.65,
     "CDNS": 310.01,
-    "DIS": 128.893
+    "DIS": 128.893,
+    "IBM": 246.175
   },
   "detail": {
     "SPCX": {
@@ -256,6 +257,12 @@
       "time": "2026-12-01T15:15:13Z",
       "source": "yahoo",
       "fetched": "2026-12-01T15:15:15Z"
+    },
+    "IBM": {
+      "prev_close": 245.24,
+      "time": "2026-12-01T15:31:45Z",
+      "source": "yahoo",
+      "fetched": "2026-12-01T15:31:49Z"
     }
   }
 }
