@@ -61,12 +61,18 @@
    "SHOP": "omitida: señal vieja (64 min)",
    "KLAC": "omitida: timemachine: R promedio simulado -0.036 no es > 0",
    "TXN": "omitida: señal vieja (50 min)",
-   "NSC": "omitida: señal vieja (85 min)"
+   "NSC": "omitida: señal vieja (85 min)",
+   "RKT": "omitida: señal vieja (76 min)",
+   "TT": "omitida: señal vieja (71 min)",
+   "GM": "omitida: señal vieja (61 min)",
+   "CMI": "omitida: señal vieja (92 min)",
+   "GOOG": "omitida: señal vieja (142 min)",
+   "CRM": "omitida: señal vieja (132 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796144183.110736,
+  "ultimo_scan": 1796144893.101035,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -271,7 +277,8 @@
     "HLT",
     "CMI",
     "HONA",
-    "VIK"
+    "VIK",
+    "HL"
    ],
    "ultimo_scan": 1796141264.788947,
    "limitado": 0,
