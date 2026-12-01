@@ -75,12 +75,18 @@
    "ASH": "COMPRADA",
    "ASML": "omitida: señal vieja (47 min)",
    "TMUS": "omitida: señal vieja (37 min)",
-   "SAP": "omitida: señal vieja (37 min)"
+   "SAP": "omitida: señal vieja (37 min)",
+   "SN": "omitida: señal vieja (18 min)",
+   "CTAS": "omitida: señal vieja (138 min)",
+   "DE": "omitida: timemachine: R promedio simulado -0.06 no es > 0",
+   "SBUX": "omitida: timemachine: R promedio simulado -0.051 no es > 0",
+   "INTU": "omitida: timemachine: R promedio simulado -0.031 no es > 0",
+   "DLR": "omitida: señal vieja (134 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796149123.935832,
+  "ultimo_scan": 1796149841.968908,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -206,7 +212,10 @@
     "SAP",
     "FSLR",
     "STX",
-    "SN"
+    "SN",
+    "DE",
+    "SBUX",
+    "INTU"
    ],
    "perdidos": [
     "C",
@@ -300,7 +309,9 @@
     "BHP",
     "CTAS",
     "DLR",
-    "VRSN"
+    "VRSN",
+    "FAST",
+    "ENTG"
    ],
    "ultimo_scan": 1796148771.619025,
    "limitado": 0,

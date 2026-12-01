@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SAP",
+  "symbol": "DLR",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-01",
   "status": "triggered",
-  "time": "12:45 PM",
-  "bar_start": "12:40",
-  "bar_index": 38,
-  "price": 206.9,
-  "level": 206.83,
+  "time": "11:20 AM",
+  "bar_start": "11:15",
+  "bar_index": 21,
+  "price": 168.74,
+  "level": 168.58,
   "interval": "5m",
   "opening_range": {
-    "high": 206.83,
-    "low": 204.68,
+    "high": 168.58,
+    "low": 166.18,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-01T18:22:40Z",
-  "reason": "the 12:40 bar closed above the range high"
+  "checked_at": "2026-12-01T18:34:38Z",
+  "reason": "the 11:15 bar closed above the range high"
 }
