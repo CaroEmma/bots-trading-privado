@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "GS",
+  "symbol": "VST",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-01",
@@ -8,15 +8,15 @@
   "time": "10:50 AM",
   "bar_start": "10:45",
   "bar_index": 15,
-  "price": 842.77,
-  "level": 842.5,
+  "price": 130.06,
+  "level": 129.98,
   "interval": "5m",
   "opening_range": {
-    "high": 842.5,
-    "low": 833.0,
+    "high": 129.98,
+    "low": 127.8,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-01T16:27:25Z",
+  "checked_at": "2026-12-01T16:38:28Z",
   "reason": "the 10:45 bar closed above the range high"
 }

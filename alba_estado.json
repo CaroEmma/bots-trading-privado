@@ -43,12 +43,18 @@
    "DASH": "omitida: señal vieja (27 min)",
    "HON": "omitida: señal vieja (47 min)",
    "URI": "omitida: señal vieja (47 min)",
-   "GS": "omitida: señal vieja (37 min)"
+   "GS": "omitida: señal vieja (37 min)",
+   "REGN": "omitida: budget: No order: one share of REGN costs $983.08, more than your cash limit (cash $592.68 in trader/portfolio.json minus the $500 buffer = $92.68 / 983.08). No order.",
+   "SHW": "omitida: budget: No order: one share of SHW costs $359.10, more than your cash limit (cash $592.68 in trader/portfolio.json minus the $500 buffer = $92.68 / 359.10). No order.",
+   "UBER": "omitida: señal vieja (43 min)",
+   "CRH": "omitida: budget: No order: one share of CRH costs $96.78, more than your cash limit (cash $592.68 in trader/portfolio.json minus the $500 buffer = $92.68 / 96.78). No order.",
+   "TRGP": "omitida: señal vieja (43 min)",
+   "VST": "omitida: señal vieja (48 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796142226.60441,
+  "ultimo_scan": 1796142871.315984,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -154,7 +160,11 @@
     "TGT",
     "TER",
     "ZS",
-    "CRWD"
+    "CRWD",
+    "REGN",
+    "SHW",
+    "DAL",
+    "CRH"
    ],
    "perdidos": [
     "C",
@@ -241,7 +251,8 @@
     "CME",
     "RKT",
     "HLT",
-    "CMI"
+    "CMI",
+    "HONA"
    ],
    "ultimo_scan": 1796141264.788947,
    "limitado": 0,
