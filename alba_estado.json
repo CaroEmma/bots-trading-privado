@@ -37,12 +37,18 @@
    "CSX": "COMPRADA",
    "CAT": "omitida: señal vieja (26 min)",
    "MMM": "omitida: señal vieja (21 min)",
-   "GE": "omitida: señal vieja (21 min)"
+   "GE": "omitida: señal vieja (21 min)",
+   "BKNG": "omitida: señal vieja (22 min)",
+   "UPS": "omitida: señal vieja (17 min)",
+   "DASH": "omitida: señal vieja (27 min)",
+   "HON": "omitida: señal vieja (47 min)",
+   "URI": "omitida: señal vieja (47 min)",
+   "GS": "omitida: señal vieja (37 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796141565.697853,
+  "ultimo_scan": 1796142226.60441,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -146,7 +152,9 @@
     "GM",
     "TXN",
     "TGT",
-    "TER"
+    "TER",
+    "ZS",
+    "CRWD"
    ],
    "perdidos": [
     "C",
@@ -231,7 +239,9 @@
     "U",
     "CHTR",
     "CME",
-    "RKT"
+    "RKT",
+    "HLT",
+    "CMI"
    ],
    "ultimo_scan": 1796141264.788947,
    "limitado": 0,

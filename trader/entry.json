@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "GE",
+  "symbol": "GS",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-01",
   "status": "triggered",
-  "time": "10:55 AM",
-  "bar_start": "10:50",
-  "bar_index": 16,
-  "price": 333.19,
-  "level": 333.17,
+  "time": "10:50 AM",
+  "bar_start": "10:45",
+  "bar_index": 15,
+  "price": 842.77,
+  "level": 842.5,
   "interval": "5m",
   "opening_range": {
-    "high": 333.17,
-    "low": 329.16,
+    "high": 842.5,
+    "low": 833.0,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-01T16:16:38Z",
-  "reason": "the 10:50 bar closed above the range high"
+  "checked_at": "2026-12-01T16:27:25Z",
+  "reason": "the 10:45 bar closed above the range high"
 }
