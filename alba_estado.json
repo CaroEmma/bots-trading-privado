@@ -136,7 +136,17 @@
     "CSCO",
     "ADI",
     "ANET",
-    "HPQ"
+    "HPQ",
+    "HON",
+    "PH",
+    "URI",
+    "LMT",
+    "SUNB",
+    "LOW",
+    "GNRC",
+    "FIX",
+    "HPE",
+    "CIEN"
    ],
    "perdidos": [
     "C",
@@ -219,9 +229,10 @@
     "FN",
     "STM",
     "U",
-    "CHTR"
+    "CHTR",
+    "CME"
    ],
-   "ultimo_scan": 0,
+   "ultimo_scan": 1796140195.250143,
    "limitado": 0,
    "errores": 0
   }
