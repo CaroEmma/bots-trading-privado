@@ -2605,7 +2605,6 @@ HYPD|Hyperion DeFi, Inc. - Common Stock
 HYPR|Hyperfine, Inc. - Class A Common Stock
 HYT|Blackrock Corporate High Yield Fund, Inc. Common Stock
 HZN|Bright Horizon Energy Corporation Common Stock
-HZO|MarineMax, Inc. (FL) Common Stock
 IA|Innovative Solutions and Support, Inc. - Common Stock
 IACO|Idea Acquisition Corp. - Class A Ordinary Shares
 IACQ|Irenic Acquisition Corp. - Class A Ordinary Shares
@@ -3961,7 +3960,7 @@ OPCH|Option Care Health, Inc. - Common Stock
 OPEN|Opendoor Technologies Inc - Common Stock
 OPFI|OppFi Inc. Class A Common Stock
 OPHC|OptimumBank Holdings, Inc. Common Stock
-OPHI|CollPlant Biotechnologies Ltd. - Ordinary Shares
+OPHI|OptiPhi Computing Ltd. - Ordinary Shares
 OPI|Office Properties Income Trust - Common shares of beneficial interest
 OPK|Opko Health, Inc. - Common Stock
 OPLN|OPENLANE, Inc. Common Stock
@@ -5486,7 +5485,6 @@ V|Visa Inc.
 VABK|Virginia National Bankshares Corporation - Common Stock
 VAC|Marriott Vacations Worldwide Corporation Common Stock
 VAI|Valor Energy Incorporated - Common Stock
-VAL|Valaris Limited Common Shares
 VALE|VALE S.A. American Depositary Shares Each Representing one common share
 VALN|Valneva SE - American Depositary Shares
 VALU|Value Line, Inc. - Common Stock

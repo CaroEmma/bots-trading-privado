@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "RIO",
+  "symbol": "WFC",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "status": "triggered",
-  "time": "12:55 PM",
-  "bar_start": "12:50",
-  "bar_index": 40,
-  "price": 77.39,
-  "level": 77.33,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 82.63,
+  "level": 82.61,
   "interval": "5m",
   "opening_range": {
-    "high": 77.33,
-    "low": 76.86,
+    "high": 82.61,
+    "low": 81.89,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-30T18:04:36Z",
-  "reason": "the 12:50 bar closed above the range high"
+  "checked_at": "2026-12-01T14:59:38Z",
+  "reason": "the 9:50 bar closed above the range high"
 }

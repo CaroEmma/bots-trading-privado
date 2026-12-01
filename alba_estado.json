@@ -5,9 +5,55 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "PLTR": "omitida: timemachine: R promedio simulado -0.072 no es > 0",
+   "SNPS": "omitida: budget: No order: one share of SNPS costs $432.10, more than your cash limit (cash $592.36 in trader/portfolio.json minus the $500 buffer = $92.36 / 432.10). No order.",
+   "MSCI": "omitida: budget: No order: one share of MSCI costs $644.20, more than your cash limit (cash $592.36 in trader/portfolio.json minus the $500 buffer = $92.36 / 644.20). No order.",
+   "LULU": "omitida: budget: No order: one share of LULU costs $101.60, more than your cash limit (cash $592.36 in trader/portfolio.json minus the $500 buffer = $92.36 / 101.60). No order.",
+   "AKAM": "omitida: timemachine: R promedio simulado -0.06 no es > 0",
+   "WFC": "omitida: timemachine: R promedio simulado -0.26 no es > 0"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1796136947.602997,
+  "sombra": {
+   "vistos": [
+    "PLTR",
+    "SNPS",
+    "MSCI",
+    "VRTX",
+    "CW",
+    "CBOE",
+    "RIO",
+    "DKS",
+    "NFLX",
+    "SKHY",
+    "VRT",
+    "AAOI",
+    "AFRM",
+    "LYG",
+    "MSI",
+    "LULU",
+    "AKAM",
+    "WFC",
+    "PWR",
+    "TYL",
+    "CASY",
+    "NET",
+    "MELI",
+    "GOOG",
+    "NCLH",
+    "BABA",
+    "CRDO",
+    "ALAB",
+    "AMZN",
+    "B"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }
