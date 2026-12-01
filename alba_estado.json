@@ -129,12 +129,18 @@
    "TGT": "omitida: señal vieja (227 min)",
    "WDC": "omitida: budget: No order: one share of WDC costs $333.61, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 333.61). No order.",
    "ADSK": "omitida: señal vieja (308 min)",
-   "EMR": "omitida: señal vieja (313 min)"
+   "EMR": "omitida: señal vieja (313 min)",
+   "MCHP": "omitida: señal vieja (319 min)",
+   "UAL": "omitida: señal vieja (309 min)",
+   "BA": "omitida: señal vieja (299 min)",
+   "DKS": "omitida: señal vieja (325 min)",
+   "TLN": "omitida: señal vieja (215 min)",
+   "LRCX": "omitida: señal vieja (315 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796155190.792044,
+  "ultimo_scan": 1796155898.108699,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -372,7 +378,8 @@
     "WWD",
     "HWM",
     "ALNY",
-    "STRL"
+    "STRL",
+    "PRAX"
    ],
    "ultimo_scan": 1796148771.619025,
    "limitado": 0,

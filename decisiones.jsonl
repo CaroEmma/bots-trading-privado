@@ -630,3 +630,9 @@
 {"fecha": "2026-12-01", "hora": "14:59", "simbolo": "WDC", "accion": "omitir", "motivo": "budget: No order: one share of WDC costs $333.61, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 333.61). No order.", "tm": {"mc_avg_R": 0.004, "p_target": 0.0002, "p_stop": 0.0769, "hist_disparos": 34, "hist_avg_R": -0.128, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 0 % (target first 0.0 % vs stop first 7.7 %)."}}
 {"fecha": "2026-12-01", "hora": "14:59", "simbolo": "ADSK", "accion": "omitir", "motivo": "señal vieja (308 min)"}
 {"fecha": "2026-12-01", "hora": "14:59", "simbolo": "EMR", "accion": "omitir", "motivo": "señal vieja (313 min)"}
+{"fecha": "2026-12-01", "hora": "15:05", "simbolo": "MCHP", "accion": "omitir", "motivo": "señal vieja (319 min)"}
+{"fecha": "2026-12-01", "hora": "15:05", "simbolo": "UAL", "accion": "omitir", "motivo": "señal vieja (309 min)"}
+{"fecha": "2026-12-01", "hora": "15:05", "simbolo": "BA", "accion": "omitir", "motivo": "señal vieja (299 min)"}
+{"fecha": "2026-12-01", "hora": "15:11", "simbolo": "DKS", "accion": "omitir", "motivo": "señal vieja (325 min)"}
+{"fecha": "2026-12-01", "hora": "15:11", "simbolo": "TLN", "accion": "omitir", "motivo": "señal vieja (215 min)"}
+{"fecha": "2026-12-01", "hora": "15:11", "simbolo": "LRCX", "accion": "omitir", "motivo": "señal vieja (315 min)"}

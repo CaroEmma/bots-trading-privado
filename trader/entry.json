@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "EMR",
+  "symbol": "LRCX",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-01",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 164.75,
-  "level": 164.36,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 203.99,
+  "level": 203.49,
   "interval": "5m",
   "opening_range": {
-    "high": 164.36,
-    "low": 163.17,
+    "high": 203.49,
+    "low": 198.85,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-01T20:03:41Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-01T20:15:44Z",
+  "reason": "the 9:55 bar closed above the range high"
 }
