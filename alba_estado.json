@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "CSX": {
-   "orden_id": "9bd6911c-4752-416c-92be-603b0ef1d71f",
-   "qty": 1,
-   "entrada": 51.61,
-   "stop": 51.33,
-   "target": 51.93,
-   "fecha": "2026-12-01",
-   "hora": "10:38",
-   "max_loss": 0.27,
-   "tm": {
-    "mc_avg_R": 0.092,
-    "p_target": 0.3192,
-    "p_stop": 0.591,
-    "hist_disparos": 34,
-    "hist_avg_R": -0.066,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 35 % (target first 31.9 % vs stop first 59.1 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-01",
   "entradas": 1,
-  "pnl": 0.0,
-  "r": 0.0,
+  "pnl": 0.3200000000000003,
+  "r": 1.1428571428571392,
   "evaluados": {
    "PLTR": "omitida: timemachine: R promedio simulado -0.072 no es > 0",
    "SNPS": "omitida: budget: No order: one share of SNPS costs $432.10, more than your cash limit (cash $592.36 in trader/portfolio.json minus the $500 buffer = $92.36 / 432.10). No order.",
@@ -53,12 +34,15 @@
    "CHTR": "omitida: señal vieja (21 min)",
    "ULTA": "omitida: budget: No order: one share of ULTA costs $653.58, more than your cash limit (cash $592.36 in trader/portfolio.json minus the $500 buffer = $92.36 / 653.58). No order.",
    "RTX": "omitida: budget: No order: one share of RTX costs $200.38, more than your cash limit (cash $592.36 in trader/portfolio.json minus the $500 buffer = $92.36 / 200.38). No order.",
-   "CSX": "COMPRADA"
+   "CSX": "COMPRADA",
+   "CAT": "omitida: señal vieja (26 min)",
+   "MMM": "omitida: señal vieja (21 min)",
+   "GE": "omitida: señal vieja (21 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796139526.192842,
+  "ultimo_scan": 1796141565.697853,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -157,7 +141,12 @@
     "VST",
     "SHOP",
     "TT",
-    "BKNG"
+    "BKNG",
+    "UPS",
+    "GM",
+    "TXN",
+    "TGT",
+    "TER"
    ],
    "perdidos": [
     "C",
@@ -244,7 +233,7 @@
     "CME",
     "RKT"
    ],
-   "ultimo_scan": 1796140907.270106,
+   "ultimo_scan": 1796141264.788947,
    "limitado": 0,
    "errores": 0
   }

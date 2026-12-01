@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CSX",
+  "symbol": "GE",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-01",
   "status": "triggered",
-  "time": "10:35 AM",
-  "bar_start": "10:30",
-  "bar_index": 12,
-  "price": 51.53,
-  "level": 51.49,
+  "time": "10:55 AM",
+  "bar_start": "10:50",
+  "bar_index": 16,
+  "price": 333.19,
+  "level": 333.17,
   "interval": "5m",
   "opening_range": {
-    "high": 51.49,
-    "low": 51.17,
+    "high": 333.17,
+    "low": 329.16,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-01T15:42:38Z",
-  "reason": "the 10:30 bar closed above the range high"
+  "checked_at": "2026-12-01T16:16:38Z",
+  "reason": "the 10:50 bar closed above the range high"
 }
