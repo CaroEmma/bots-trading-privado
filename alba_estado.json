@@ -17,12 +17,18 @@
    "CP": "omitida: budget: No order: one share of CP costs $94.75, more than your cash limit (cash $592.36 in trader/portfolio.json minus the $500 buffer = $92.36 / 94.75). No order.",
    "TTWO": "omitida: budget: No order: one share of TTWO costs $240.88, more than your cash limit (cash $592.36 in trader/portfolio.json minus the $500 buffer = $92.36 / 240.88). No order.",
    "VRT": "omitida: señal vieja (20 min)",
-   "CDNS": "omitida: budget: No order: one share of CDNS costs $311.43, more than your cash limit (cash $592.36 in trader/portfolio.json minus the $500 buffer = $92.36 / 311.43). No order."
+   "CDNS": "omitida: budget: No order: one share of CDNS costs $311.43, more than your cash limit (cash $592.36 in trader/portfolio.json minus the $500 buffer = $92.36 / 311.43). No order.",
+   "RVMD": "omitida: señal vieja (15 min)",
+   "DIS": "omitida: budget: No order: one share of DIS costs $129.07, more than your cash limit (cash $592.36 in trader/portfolio.json minus the $500 buffer = $92.36 / 129.07). No order.",
+   "CBOE": "omitida: señal vieja (25 min)",
+   "SPOT": "omitida: señal vieja (20 min)",
+   "NFLX": "omitida: señal vieja (30 min)",
+   "SKHY": "omitida: señal vieja (30 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796137570.754744,
+  "ultimo_scan": 1796138179.709623,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -80,7 +86,10 @@
     "MU",
     "NVDA",
     "AXTI",
-    "JEM"
+    "JEM",
+    "DIS",
+    "EL",
+    "BA"
    ],
    "perdidos": [
     "C",
@@ -157,7 +166,11 @@
     "APLD",
     "CIFR",
     "NBIS",
-    "OMH"
+    "OMH",
+    "EMR",
+    "RGTI",
+    "FN",
+    "STM"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
