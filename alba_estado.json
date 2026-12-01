@@ -217,7 +217,11 @@
     "NEM",
     "ASH",
     "NTAP",
-    "ASML"
+    "ASML",
+    "TMUS",
+    "SAP",
+    "FSLR",
+    "STX"
    ],
    "perdidos": [
     "C",
@@ -311,7 +315,7 @@
     "BHP",
     "CTAS"
    ],
-   "ultimo_scan": 1796147005.635907,
+   "ultimo_scan": 1796147720.197918,
    "limitado": 0,
    "errores": 0
   }
