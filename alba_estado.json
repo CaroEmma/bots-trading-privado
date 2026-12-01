@@ -141,12 +141,15 @@
    "STX": "omitida: señal vieja (150 min)",
    "SE": "omitida: señal vieja (65 min)",
    "FSLR": "omitida: señal vieja (160 min)",
-   "ECHO": "omitida: señal vieja (335 min)"
+   "ECHO": "omitida: señal vieja (335 min)",
+   "FDX": "omitida: señal vieja (256 min)",
+   "MDB": "omitida: señal vieja (341 min)",
+   "HL": "omitida: señal vieja (336 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796156508.232843,
+  "ultimo_scan": 1796156863.025582,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -386,7 +389,9 @@
     "ALNY",
     "STRL",
     "PRAX",
-    "APO"
+    "APO",
+    "FDX",
+    "PINS"
    ],
    "ultimo_scan": 1796148771.619025,
    "limitado": 0,

@@ -642,3 +642,6 @@
 {"fecha": "2026-12-01", "hora": "15:21", "simbolo": "SE", "accion": "omitir", "motivo": "señal vieja (65 min)"}
 {"fecha": "2026-12-01", "hora": "15:21", "simbolo": "FSLR", "accion": "omitir", "motivo": "señal vieja (160 min)"}
 {"fecha": "2026-12-01", "hora": "15:21", "simbolo": "ECHO", "accion": "omitir", "motivo": "señal vieja (335 min)"}
+{"fecha": "2026-12-01", "hora": "15:27", "simbolo": "FDX", "accion": "omitir", "motivo": "señal vieja (256 min)"}
+{"fecha": "2026-12-01", "hora": "15:27", "simbolo": "MDB", "accion": "omitir", "motivo": "señal vieja (341 min)"}
+{"fecha": "2026-12-01", "hora": "15:27", "simbolo": "HL", "accion": "omitir", "motivo": "señal vieja (336 min)"}
