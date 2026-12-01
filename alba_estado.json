@@ -105,12 +105,18 @@
    "PBR": "omitida: señal vieja (138 min)",
    "ODFL": "omitida: señal vieja (234 min)",
    "C": "omitida: señal vieja (269 min)",
-   "AMAT": "omitida: señal vieja (259 min)"
+   "AMAT": "omitida: señal vieja (259 min)",
+   "NCLH": "omitida: señal vieja (274 min)",
+   "ABNB": "omitida: señal vieja (269 min)",
+   "HLT": "omitida: señal vieja (269 min)",
+   "GNRC": "omitida: señal vieja (229 min)",
+   "PYPL": "omitida: señal vieja (274 min)",
+   "CME": "omitida: señal vieja (279 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796152504.584767,
+  "ultimo_scan": 1796153108.026258,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -241,7 +247,8 @@
     "SBUX",
     "INTU",
     "JPM",
-    "EQIX"
+    "EQIX",
+    "SE"
    ],
    "perdidos": [
     "C",
@@ -340,7 +347,8 @@
     "ENTG",
     "KYMR",
     "LSCC",
-    "ODFL"
+    "ODFL",
+    "TSEM"
    ],
    "ultimo_scan": 1796148771.619025,
    "limitado": 0,
