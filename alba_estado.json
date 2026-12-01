@@ -99,12 +99,18 @@
    "ZS": "omitida: señal vieja (167 min)",
    "LSCC": "omitida: señal vieja (252 min)",
    "B": "omitida: señal vieja (257 min)",
-   "LNG": "omitida: señal vieja (212 min)"
+   "LNG": "omitida: señal vieja (212 min)",
+   "CRWD": "omitida: señal vieja (178 min)",
+   "ARM": "omitida: señal vieja (143 min)",
+   "PBR": "omitida: señal vieja (138 min)",
+   "ODFL": "omitida: señal vieja (234 min)",
+   "C": "omitida: señal vieja (269 min)",
+   "AMAT": "omitida: señal vieja (259 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796151796.742781,
+  "ultimo_scan": 1796152504.584767,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -333,7 +339,8 @@
     "FAST",
     "ENTG",
     "KYMR",
-    "LSCC"
+    "LSCC",
+    "ODFL"
    ],
    "ultimo_scan": 1796148771.619025,
    "limitado": 0,

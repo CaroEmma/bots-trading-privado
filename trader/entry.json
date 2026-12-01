@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "LNG",
+  "symbol": "AMAT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-01",
   "status": "triggered",
-  "time": "10:35 AM",
-  "bar_start": "10:30",
-  "bar_index": 12,
-  "price": 319.52,
-  "level": 318.97,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 340.7,
+  "level": 340.08,
   "interval": "5m",
   "opening_range": {
-    "high": 318.97,
-    "low": 314.11,
+    "high": 340.08,
+    "low": 332.63,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-01T19:07:13Z",
-  "reason": "the 10:30 bar closed above the range high"
+  "checked_at": "2026-12-01T19:19:03Z",
+  "reason": "the 9:55 bar closed above the range high"
 }
