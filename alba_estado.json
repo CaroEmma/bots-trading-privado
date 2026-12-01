@@ -81,12 +81,18 @@
    "DE": "omitida: timemachine: R promedio simulado -0.06 no es > 0",
    "SBUX": "omitida: timemachine: R promedio simulado -0.051 no es > 0",
    "INTU": "omitida: timemachine: R promedio simulado -0.031 no es > 0",
-   "DLR": "omitida: señal vieja (134 min)"
+   "DLR": "omitida: señal vieja (134 min)",
+   "FAST": "omitida: señal vieja (229 min)",
+   "BABA": "omitida: señal vieja (229 min)",
+   "CRDO": "omitida: señal vieja (229 min)",
+   "ALAB": "omitida: señal vieja (230 min)",
+   "AMZN": "omitida: señal vieja (235 min)",
+   "VRSN": "omitida: señal vieja (235 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796149841.968908,
+  "ultimo_scan": 1796150498.199786,
   "sombra": {
    "vistos": [
     "PLTR",
@@ -311,7 +317,8 @@
     "DLR",
     "VRSN",
     "FAST",
-    "ENTG"
+    "ENTG",
+    "KYMR"
    ],
    "ultimo_scan": 1796148771.619025,
    "limitado": 0,

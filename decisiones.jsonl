@@ -582,3 +582,9 @@
 {"fecha": "2026-12-01", "hora": "13:30", "simbolo": "SBUX", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.051 no es > 0", "tm": {"mc_avg_R": -0.051, "p_target": 0.2455, "p_stop": 0.6136, "hist_disparos": 33, "hist_avg_R": 0.134, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 24.6 % vs stop first 61.4 %)."}}
 {"fecha": "2026-12-01", "hora": "13:30", "simbolo": "INTU", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.031 no es > 0", "tm": {"mc_avg_R": -0.031, "p_target": 0.0608, "p_stop": 0.3815, "hist_disparos": 29, "hist_avg_R": -0.357, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 14 % (target first 6.1 % vs stop first 38.1 %)."}}
 {"fecha": "2026-12-01", "hora": "13:30", "simbolo": "DLR", "accion": "omitir", "motivo": "señal vieja (134 min)"}
+{"fecha": "2026-12-01", "hora": "13:35", "simbolo": "FAST", "accion": "omitir", "motivo": "señal vieja (229 min)"}
+{"fecha": "2026-12-01", "hora": "13:35", "simbolo": "BABA", "accion": "omitir", "motivo": "señal vieja (229 min)"}
+{"fecha": "2026-12-01", "hora": "13:35", "simbolo": "CRDO", "accion": "omitir", "motivo": "señal vieja (229 min)"}
+{"fecha": "2026-12-01", "hora": "13:41", "simbolo": "ALAB", "accion": "omitir", "motivo": "señal vieja (230 min)"}
+{"fecha": "2026-12-01", "hora": "13:41", "simbolo": "AMZN", "accion": "omitir", "motivo": "señal vieja (235 min)"}
+{"fecha": "2026-12-01", "hora": "13:41", "simbolo": "VRSN", "accion": "omitir", "motivo": "señal vieja (235 min)"}
