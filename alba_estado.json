@@ -59,12 +59,18 @@
    "FTNT": "omitida: señal vieja (71 min)",
    "KHC": "omitida: señal vieja (87 min)",
    "BMY": "omitida: señal vieja (77 min)",
-   "SU": "omitida: señal vieja (72 min)"
+   "SU": "omitida: señal vieja (72 min)",
+   "GILD": "omitida: budget: No order: one share of GILD costs $176.08, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 176.08). No order.",
+   "DHR": "omitida: señal vieja (97 min)",
+   "XEL": "omitida: señal vieja (97 min)",
+   "COO": "omitida: señal vieja (92 min)",
+   "IBM": "omitida: señal vieja (92 min)",
+   "VZ": "omitida: señal vieja (67 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796228334.600753,
+  "ultimo_scan": 1796228951.749211,
   "sombra": {
    "vistos": [
     "SO",
@@ -147,7 +153,8 @@
     "ICE",
     "KO",
     "UNH",
-    "PGR"
+    "PGR",
+    "GILD"
    ],
    "perdidos": [
     "BA",

@@ -699,3 +699,9 @@
 {"fecha": "2026-12-02", "hora": "11:18", "simbolo": "KHC", "accion": "omitir", "motivo": "señal vieja (87 min)"}
 {"fecha": "2026-12-02", "hora": "11:18", "simbolo": "BMY", "accion": "omitir", "motivo": "señal vieja (77 min)"}
 {"fecha": "2026-12-02", "hora": "11:18", "simbolo": "SU", "accion": "omitir", "motivo": "señal vieja (72 min)"}
+{"fecha": "2026-12-02", "hora": "11:24", "simbolo": "GILD", "accion": "omitir", "motivo": "budget: No order: one share of GILD costs $176.08, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 176.08). No order.", "tm": {"mc_avg_R": 0.087, "p_target": 0.1661, "p_stop": 0.4259, "hist_disparos": 30, "hist_avg_R": 0.129, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 16.6 % vs stop first 42.6 %)."}}
+{"fecha": "2026-12-02", "hora": "11:24", "simbolo": "DHR", "accion": "omitir", "motivo": "señal vieja (97 min)"}
+{"fecha": "2026-12-02", "hora": "11:24", "simbolo": "XEL", "accion": "omitir", "motivo": "señal vieja (97 min)"}
+{"fecha": "2026-12-02", "hora": "11:29", "simbolo": "COO", "accion": "omitir", "motivo": "señal vieja (92 min)"}
+{"fecha": "2026-12-02", "hora": "11:29", "simbolo": "IBM", "accion": "omitir", "motivo": "señal vieja (92 min)"}
+{"fecha": "2026-12-02", "hora": "11:29", "simbolo": "VZ", "accion": "omitir", "motivo": "señal vieja (67 min)"}
