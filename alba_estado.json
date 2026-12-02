@@ -185,12 +185,18 @@
    "NBIS": "omitida: señal vieja (315 min)",
    "PANW": "omitida: señal vieja (306 min)",
    "APLD": "omitida: señal vieja (321 min)",
-   "MTZ": "omitida: señal vieja (321 min)"
+   "MTZ": "omitida: señal vieja (321 min)",
+   "HWM": "omitida: señal vieja (327 min)",
+   "RIOT": "omitida: señal vieja (312 min)",
+   "MP": "omitida: señal vieja (327 min)",
+   "ADBE": "omitida: budget: No order: one share of ADBE costs $224.94, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 224.94). No order.",
+   "TLN": "omitida: señal vieja (333 min)",
+   "AEP": "omitida: señal vieja (333 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796242066.621693,
+  "ultimo_scan": 1796242784.433259,
   "sombra": {
    "vistos": [
     "SO",
@@ -298,7 +304,8 @@
     "CAH",
     "ACN",
     "MSFT",
-    "ORCL"
+    "ORCL",
+    "ADBE"
    ],
    "perdidos": [
     "BA",
@@ -443,7 +450,10 @@
     "CL",
     "AEM",
     "TEL",
-    "VSXY"
+    "VSXY",
+    "HWM",
+    "TLN",
+    "AEP"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
