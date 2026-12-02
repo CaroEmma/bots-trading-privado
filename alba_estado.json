@@ -161,12 +161,18 @@
    "ULTA": "omitida: señal vieja (270 min)",
    "BX": "omitida: señal vieja (271 min)",
    "SBUX": "omitida: señal vieja (276 min)",
-   "COF": "omitida: señal vieja (276 min)"
+   "COF": "omitida: señal vieja (276 min)",
+   "ISRG": "omitida: timemachine: R promedio simulado -0.094 no es > 0",
+   "MA": "omitida: timemachine: R promedio simulado -0.104 no es > 0",
+   "CL": "omitida: señal vieja (272 min)",
+   "CRDO": "omitida: budget: No order: one share of CRDO costs $113.07, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 113.07). No order.",
+   "CAH": "omitida: budget: No order: one share of CAH costs $267.99, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 267.99). No order.",
+   "AEM": "omitida: señal vieja (287 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796239369.547565,
+  "ultimo_scan": 1796240028.047099,
   "sombra": {
    "vistos": [
     "SO",
@@ -267,7 +273,11 @@
     "DIS",
     "BKNG",
     "HUM",
-    "ELV"
+    "ELV",
+    "ISRG",
+    "MA",
+    "CRDO",
+    "CAH"
    ],
    "perdidos": [
     "BA",
@@ -408,7 +418,9 @@
     "MAR",
     "ALL",
     "HON",
-    "DUK"
+    "DUK",
+    "CL",
+    "AEM"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
