@@ -123,7 +123,6 @@ AEP|American Electric Power Company, Inc. - Common Stock
 AER|AerCap Holdings N.V. Ordinary Shares
 AERO|Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)
 AERT|Aeries Technology, Inc. - Class A Ordinary Share
-AES|The AES Corporation Common Stock
 AESI|Atlas Energy Solutions Inc. Common Stock
 AESP|Aeon Acquisition I Corp. - Class A Ordinary Shares
 AETR|Aetherion Technologies Inc. - Common Shares
@@ -160,6 +159,7 @@ AGPU|Axe Compute Inc. - Common Stock
 AGRO|Adecoagro S.A. Common Shares
 AGRZ|Agroz Inc. - Class A Ordinary Shares
 AGX|Argan, Inc. Common Stock
+AGXI|Ace Green Holdings, Inc. - Common stock
 AGYS|Agilysys, Inc. - Common Stock
 AHCO|AdaptHealth Corp. - Common Stock
 AHG|Akso Health Group - American Depositary Shares
@@ -1330,7 +1330,6 @@ CRM|Salesforce, Inc. Common Stock
 CRMD|CorMedix Inc. - Common Stock
 CRML|Critical Metals Corp. - Ordinary Shares
 CRMN|Skyline Builders Group Holding Limited - Class A Ordinary Shares
-CRMT|America's Car-Mart, Inc. - Common Stock
 CRNC|Cerence Inc. - Common Stock
 CRNT|Ceragon Networks Ltd. - Ordinary Shares
 CRON|Cronos Group Inc. - Common Share
@@ -1602,7 +1601,6 @@ DRVN|Driven Brands Holdings Inc. - Common Stock
 DSAC|Daedalus Special Acquisition Corp. - Class A Ordinary Shares
 DSC|DSC Holdings Ltd. - American Depositary Shares
 DSGN|Design Therapeutics, Inc. - Common Stock
-DSGR|Distribution Solutions Group, Inc. - Common Stock
 DSGX|The Descartes Systems Group Inc. - Common Stock
 DSL|DoubleLine Income Solutions Fund Common Shares of Beneficial Interests
 DSM|BNY Mellon Strategic Municipal Bond Fund, Inc. Common Stock
@@ -3658,7 +3656,6 @@ NFG|National Fuel Gas Company Common Stock
 NFGC|New Found Gold Corp Common Shares
 NFJ|Virtus Dividend, Interest & Premium Strategy Fund Common Shares of Beneficial Interest
 NFLX|Netflix, Inc. - Common Stock
-NG|Novagold Resources Inc.
 NGEN|NervGen Pharma Corp. - Common stock
 NGG|National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares
 NGL|NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests
@@ -3695,6 +3692,7 @@ NKTX|Nkarta, Inc. - Common Stock
 NKX|Nuveen California AMT-Free Quality Municipal Income Fund
 NL|NLI Holdings, Inc. Common Stock
 NLOP|Net Lease Office Properties Common Shares of Beneficial Interest
+NLST|Netlist, Inc. - Common Stock
 NLY|Annaly Capital Management Inc. Common Stock
 NMAD|Nomad Power Solutions, Inc. - Common Stock
 NMAI|Nuveen Multi-Asset Income Fund Common Shares of Beneficial Interest
@@ -4080,7 +4078,6 @@ PBLS|Parabilis Medicines, Inc. - Common Stock
 PBM|Psyence Biomedical Ltd. - Common Shares
 PBR|Petroleo Brasileiro S.A. Petrobras ADS
 PBR.A|Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares
-PBT|Permian Basin Royalty Trust Common Stock
 PBYI|Puma Biotechnology Inc - Common Stock
 PC|Premium Catering (Holdings) Limited - Ordinary Shares
 PCAP|ProCap Acquisition Corp - Class A Ordinary Shares
@@ -4315,7 +4312,6 @@ PSIG|PS International Group Ltd. - Ordinary Shares
 PSIX|Power Solutions International, Inc. - Common Stock
 PSMT|PriceSmart, Inc. - Common Stock
 PSN|Parsons Corporation Common Stock
-PSNL|Personalis, Inc. - Common Stock
 PSNY|Polestar Automotive Holding UK Limited - Class A ADS
 PSNYW|Polestar Automotive Holding UK Limited - Class C-1 ADS (ADW)
 PSO|Pearson, Plc Common Stock
@@ -4410,6 +4406,7 @@ RAC|Rithm Acquisition Corp. Class A Ordinary Shares
 RACC|Research Alliance Corporation III - Class A Ordinary Shares
 RACD|Research Alliance Corporation IV - Class A Ordinary Shares
 RACE|Ferrari N.V. Common Shares
+RACV|Research Alliance Corporation V - Ordinary Shares
 RADX|Radiopharm Theranostics Limited - American Depositary Shares
 RAIL|Freightcar America, Inc. - Common Stock
 RAIN|Rain Enhancement Technologies Holdco, Inc. - Class A Common Stock
@@ -4988,7 +4985,6 @@ SSMR|Sunshine Silver Mining & Refining Company Common Stock
 SSNC|SS&C Technologies Holdings, Inc. - Common Stock
 SSP|E.W. Scripps Company (The) - Class A Common Stock
 SSRM|SSR Mining Inc. - Common Stock
-SST|System1, Inc. Class A Common Stock
 SSTK|Shutterstock, Inc. Common Stock
 SSYS|Stratasys, Ltd. - Common Stock
 ST|Sensata Technologies Holding plc Ordinary Shares

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T20:03:40Z",
+  "as_of": "2026-12-02T14:53:40Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -22,7 +22,7 @@
     "WELL": 245.86,
     "BIIB": 250.18,
     "UNP": 294.175,
-    "SO": 94.32,
+    "SO": 94.77,
     "CME": 307.17,
     "BSX": 42.585,
     "WMT": 131.32,
@@ -50,7 +50,8 @@
     "NEM": 106.64,
     "ASH": 71.33,
     "EQIX": 1005.995,
-    "WDC": 333.606
+    "WDC": 333.606,
+    "ECL": 308.74
   },
   "detail": {
     "SPCX": {
@@ -168,10 +169,10 @@
       "fetched": "2026-11-20T15:42:39Z"
     },
     "SO": {
-      "prev_close": 93.29,
-      "time": "2026-11-20T17:19:10Z",
+      "prev_close": 94.08,
+      "time": "2026-12-02T14:52:53Z",
       "source": "yahoo",
-      "fetched": "2026-11-20T17:19:43Z"
+      "fetched": "2026-12-02T14:53:39Z"
     },
     "CME": {
       "prev_close": 307.56,
@@ -340,6 +341,12 @@
       "time": "2026-12-01T20:03:39Z",
       "source": "yahoo",
       "fetched": "2026-12-01T20:03:40Z"
+    },
+    "ECL": {
+      "prev_close": 307.925,
+      "time": "2026-12-02T14:53:19Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T14:53:40Z"
     }
   }
 }

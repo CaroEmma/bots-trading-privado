@@ -5,9 +5,55 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "SO": "omitida: budget: No order: one share of SO costs $95.13, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 95.13). No order.",
+   "ECL": "omitida: budget: No order: one share of ECL costs $310.02, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 310.02). No order.",
+   "GLW": "omitida: timemachine: R promedio simulado -0.057 no es > 0",
+   "MS": "omitida: timemachine: R promedio simulado -0.274 no es > 0",
+   "HPE": "omitida: timemachine: R promedio simulado -0.136 no es > 0",
+   "LOW": "omitida: timemachine: R promedio simulado -0.05 no es > 0"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1796223356.494123,
+  "sombra": {
+   "vistos": [
+    "SO",
+    "ECL",
+    "GLW",
+    "GMAB",
+    "RGTI",
+    "MS",
+    "HPE",
+    "LOW",
+    "COIN",
+    "LLY",
+    "MMM",
+    "NOC",
+    "SUNB",
+    "ABBV",
+    "ASX",
+    "CMI",
+    "TRV",
+    "RIVN",
+    "EL",
+    "RCL",
+    "SPGI",
+    "NEM",
+    "CEG",
+    "JPM",
+    "PCG",
+    "IBN",
+    "KHC",
+    "AMGN",
+    "KLAC",
+    "XEL"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }
