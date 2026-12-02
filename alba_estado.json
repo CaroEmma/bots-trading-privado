@@ -101,12 +101,18 @@
    "PPL": "omitida: señal vieja (158 min)",
    "SAP": "omitida: timemachine: R promedio simulado -0.196 no es > 0",
    "CME": "omitida: señal vieja (78 min)",
-   "VRTX": "omitida: señal vieja (163 min)"
+   "VRTX": "omitida: señal vieja (163 min)",
+   "ASML": "omitida: timemachine: R promedio simulado -0.254 no es > 0",
+   "AVGO": "omitida: timemachine: R promedio simulado -0.188 no es > 0",
+   "WST": "omitida: señal vieja (169 min)",
+   "PLTR": "omitida: timemachine: R promedio simulado -0.01 no es > 0",
+   "CSCO": "omitida: budget: No order: one share of CSCO costs $101.82, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 101.82). No order.",
+   "NXPI": "omitida: budget: No order: one share of NXPI costs $268.24, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 268.24). No order."
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796232653.176649,
+  "ultimo_scan": 1796233273.059873,
   "sombra": {
    "vistos": [
     "SO",
@@ -198,7 +204,12 @@
     "DDOG",
     "ZS",
     "CRWD",
-    "SAP"
+    "SAP",
+    "ASML",
+    "AVGO",
+    "PLTR",
+    "CSCO",
+    "NXPI"
    ],
    "perdidos": [
     "BA",
@@ -322,7 +333,8 @@
     "KR",
     "TMUS",
     "PPL",
-    "CME"
+    "CME",
+    "PRAX"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

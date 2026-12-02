@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "VRTX",
+  "symbol": "NXPI",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-02",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 536.16,
-  "level": 534.98,
+  "time": "12:40 PM",
+  "bar_start": "12:35",
+  "bar_index": 37,
+  "price": 268.24,
+  "level": 267.88,
   "interval": "5m",
   "opening_range": {
-    "high": 534.98,
-    "low": 524.18,
+    "high": 267.88,
+    "low": 263.01,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T17:33:59Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-02T17:44:22Z",
+  "reason": "the 12:35 bar closed above the range high"
 }

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T16:37:26Z",
+  "as_of": "2026-12-02T17:44:23Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -61,7 +61,9 @@
     "PGR": 230.485,
     "GILD": 176.075,
     "PEP": 143.025,
-    "SPOT": 631.705
+    "SPOT": 631.705,
+    "CSCO": 101.71,
+    "NXPI": 267.99
   },
   "detail": {
     "SPCX": {
@@ -417,6 +419,18 @@
       "time": "2026-12-02T16:37:11Z",
       "source": "yahoo",
       "fetched": "2026-12-02T16:37:24Z"
+    },
+    "CSCO": {
+      "prev_close": 101.68,
+      "time": "2026-12-02T17:44:21Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T17:44:21Z"
+    },
+    "NXPI": {
+      "prev_close": 270.27,
+      "time": "2026-12-02T17:43:28Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T17:44:23Z"
     }
   }
 }
