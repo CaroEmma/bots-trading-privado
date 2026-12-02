@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T15:09:48Z",
+  "as_of": "2026-12-02T15:20:21Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -53,7 +53,8 @@
     "WDC": 333.606,
     "ECL": 308.74,
     "COST": 1084.59,
-    "ASND": 278.72
+    "ASND": 278.72,
+    "ABNB": 184.5
   },
   "detail": {
     "SPCX": {
@@ -361,6 +362,12 @@
       "time": "2026-12-02T15:03:48Z",
       "source": "yahoo",
       "fetched": "2026-12-02T15:04:26Z"
+    },
+    "ABNB": {
+      "prev_close": 184.54,
+      "time": "2026-12-02T15:20:11Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T15:20:21Z"
     }
   }
 }

@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "COIN",
+  "symbol": "ABNB",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-02",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 109.25,
-  "level": 109.2,
+  "time": "10:15 AM",
+  "bar_start": "10:10",
+  "bar_index": 8,
+  "price": 185.04,
+  "level": 184.96,
   "interval": "5m",
   "opening_range": {
-    "high": 109.2,
-    "low": 106.82,
+    "high": 184.96,
+    "low": 183.02,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T15:09:48Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-02T15:20:19Z",
+  "reason": "the 10:10 bar closed above the range high"
 }
