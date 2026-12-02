@@ -137,12 +137,18 @@
    "VST": "omitida: señal vieja (223 min)",
    "MSI": "omitida: señal vieja (209 min)",
    "KMB": "omitida: señal vieja (219 min)",
-   "CPAY": "omitida: señal vieja (224 min)"
+   "CPAY": "omitida: señal vieja (224 min)",
+   "HUM": "omitida: timemachine: R promedio simulado -0.046 no es > 0",
+   "WFC": "omitida: señal vieja (230 min)",
+   "BABA": "omitida: señal vieja (235 min)",
+   "CDNS": "omitida: señal vieja (236 min)",
+   "MAR": "omitida: señal vieja (241 min)",
+   "IQV": "omitida: señal vieja (236 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796236519.210648,
+  "ultimo_scan": 1796237230.984446,
   "sombra": {
    "vistos": [
     "SO",
@@ -241,7 +247,8 @@
     "CSCO",
     "NXPI",
     "DIS",
-    "BKNG"
+    "BKNG",
+    "HUM"
    ],
    "perdidos": [
     "BA",
@@ -376,7 +383,10 @@
     "RVMD",
     "ROST",
     "MSI",
-    "CPAY"
+    "CPAY",
+    "LII",
+    "CDNS",
+    "MAR"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

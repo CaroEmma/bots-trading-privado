@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CPAY",
+  "symbol": "IQV",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-02",
@@ -8,15 +8,15 @@
   "time": "9:55 AM",
   "bar_start": "09:50",
   "bar_index": 4,
-  "price": 455.46,
-  "level": 454.82,
+  "price": 265.54,
+  "level": 264.98,
   "interval": "5m",
   "opening_range": {
-    "high": 454.82,
-    "low": 449.49,
+    "high": 264.98,
+    "low": 254.69,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T18:39:13Z",
+  "checked_at": "2026-12-02T18:51:05Z",
   "reason": "the 9:50 bar closed above the range high"
 }
