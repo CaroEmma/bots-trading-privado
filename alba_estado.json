@@ -149,12 +149,18 @@
    "WAT": "omitida: señal vieja (247 min)",
    "HON": "omitida: señal vieja (252 min)",
    "SNDK": "omitida: señal vieja (252 min)",
-   "AAOI": "omitida: señal vieja (247 min)"
+   "AAOI": "omitida: señal vieja (247 min)",
+   "LII": "omitida: señal vieja (258 min)",
+   "TECK": "omitida: señal vieja (258 min)",
+   "VRT": "omitida: señal vieja (258 min)",
+   "DUK": "omitida: señal vieja (234 min)",
+   "SOFI": "omitida: señal vieja (264 min)",
+   "NTRA": "omitida: señal vieja (264 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796237941.839197,
+  "ultimo_scan": 1796238655.000863,
   "sombra": {
    "vistos": [
     "SO",
@@ -394,7 +400,8 @@
     "CDNS",
     "MAR",
     "ALL",
-    "HON"
+    "HON",
+    "DUK"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
