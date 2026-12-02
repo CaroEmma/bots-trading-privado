@@ -77,12 +77,18 @@
    "PYPL": "omitida: señal vieja (112 min)",
    "GS": "omitida: señal vieja (122 min)",
    "TJX": "omitida: señal vieja (122 min)",
-   "MELI": "omitida: señal vieja (117 min)"
+   "MELI": "omitida: señal vieja (117 min)",
+   "SE": "omitida: señal vieja (122 min)",
+   "SCCO": "omitida: señal vieja (122 min)",
+   "ETN": "omitida: señal vieja (127 min)",
+   "SHW": "omitida: señal vieja (118 min)",
+   "URI": "omitida: señal vieja (133 min)",
+   "ANET": "omitida: señal vieja (128 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796230185.9058,
+  "ultimo_scan": 1796230799.352331,
   "sombra": {
    "vistos": [
     "SO",
@@ -287,7 +293,8 @@
     "EQIX",
     "NTRA",
     "STM",
-    "WST"
+    "WST",
+    "SHW"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

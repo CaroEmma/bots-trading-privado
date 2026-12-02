@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "MELI",
+  "symbol": "ANET",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-02",
@@ -8,15 +8,15 @@
   "time": "9:55 AM",
   "bar_start": "09:50",
   "bar_index": 4,
-  "price": 1556.93,
-  "level": 1554.5,
+  "price": 197.1,
+  "level": 196.77,
   "interval": "5m",
   "opening_range": {
-    "high": 1554.5,
-    "low": 1542.67,
+    "high": 196.77,
+    "low": 193.87,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T16:52:50Z",
+  "checked_at": "2026-12-02T17:03:09Z",
   "reason": "the 9:50 bar closed above the range high"
 }
