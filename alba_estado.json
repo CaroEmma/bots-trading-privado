@@ -29,12 +29,18 @@
    "TSLA": "omitida: timemachine: R promedio simulado -0.066 no es > 0",
    "LLY": "omitida: señal vieja (40 min)",
    "DE": "omitida: señal vieja (30 min)",
-   "PG": "omitida: señal vieja (25 min)"
+   "PG": "omitida: señal vieja (25 min)",
+   "ICE": "omitida: budget: No order: one share of ICE costs $181.29, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 181.29). No order.",
+   "ABBV": "omitida: señal vieja (45 min)",
+   "LMT": "omitida: señal vieja (35 min)",
+   "KO": "omitida: budget: No order: one share of KO costs $95.39, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 95.39). No order.",
+   "ABT": "omitida: señal vieja (41 min)",
+   "NEE": "omitida: señal vieja (31 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796225258.6398,
+  "ultimo_scan": 1796225876.245672,
   "sombra": {
    "vistos": [
     "SO",
@@ -113,7 +119,9 @@
     "VZ",
     "AZN",
     "PDD",
-    "MO"
+    "MO",
+    "ICE",
+    "KO"
    ],
    "perdidos": [
     "BA",
@@ -222,7 +230,10 @@
     "ILMN",
     "FTNT",
     "ADSK",
-    "CHTR"
+    "CHTR",
+    "KNTK",
+    "SU",
+    "WELL"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
