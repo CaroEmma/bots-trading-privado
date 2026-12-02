@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-02T17:10:21Z",
+  "created_at": "2026-12-02T17:20:36Z",
   "mode": "orb",
-  "as_of": "2026-12-02 12:10 ET",
+  "as_of": "2026-12-02 12:20 ET",
   "universe": 5914,
-  "scanned": 1395,
+  "scanned": 1352,
   "failed": 0,
-  "unconfirmed": 1047,
+  "unconfirmed": 1015,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -496,6 +496,19 @@
       "or_high": 150.79,
       "or_low": 149.0,
       "pct_over": 0.12
+    },
+    {
+      "symbol": "KR",
+      "setups": [
+        "orb"
+      ],
+      "price": 66.73,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 66.6,
+      "or_low": 66.03,
+      "pct_over": 0.19
     },
     {
       "symbol": "LLY",
@@ -1122,6 +1135,19 @@
       "pct_over": 1.2
     },
     {
+      "symbol": "BAC",
+      "setups": [
+        "orb"
+      ],
+      "price": 49.29,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 49.2,
+      "or_low": 48.73,
+      "pct_over": 0.18
+    },
+    {
       "symbol": "BLK",
       "setups": [
         "orb"
@@ -1525,6 +1551,19 @@
       "pct_over": 0.87
     },
     {
+      "symbol": "PFE",
+      "setups": [
+        "orb"
+      ],
+      "price": 28.86,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 28.82,
+      "or_low": 28.44,
+      "pct_over": 0.14
+    },
+    {
       "symbol": "RTX",
       "setups": [
         "orb"
@@ -1731,19 +1770,6 @@
       "or_high": 95.14,
       "or_low": 94.28,
       "pct_over": 0.02
-    },
-    {
-      "symbol": "NEE",
-      "setups": [
-        "orb"
-      ],
-      "price": 86.97,
-      "at": "10:10 AM",
-      "bar_start": "10:05",
-      "bar_index": 7,
-      "or_high": 86.91,
-      "or_low": 86.18,
-      "pct_over": 0.07
     },
     {
       "symbol": "PM",
@@ -1954,17 +1980,17 @@
       "pct_over": 0.02
     },
     {
-      "symbol": "GILD",
+      "symbol": "TMUS",
       "setups": [
         "orb"
       ],
-      "price": 176.04,
-      "at": "11:20 AM",
-      "bar_start": "11:15",
-      "bar_index": 21,
-      "or_high": 175.96,
-      "or_low": 173.78,
-      "pct_over": 0.04
+      "price": 172.07,
+      "at": "11:10 AM",
+      "bar_start": "11:05",
+      "bar_index": 19,
+      "or_high": 171.92,
+      "or_low": 170.62,
+      "pct_over": 0.09
     },
     {
       "symbol": "PEP",

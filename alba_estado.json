@@ -89,12 +89,18 @@
    "WELL": "omitida: señal vieja (138 min)",
    "DDOG": "omitida: timemachine: R promedio simulado -0.03 no es > 0",
    "CMG": "omitida: señal vieja (143 min)",
-   "CIEN": "omitida: señal vieja (138 min)"
+   "CIEN": "omitida: señal vieja (138 min)",
+   "BAC": "omitida: señal vieja (143 min)",
+   "KR": "omitida: señal vieja (148 min)",
+   "RBRK": "omitida: señal vieja (133 min)",
+   "TMUS": "omitida: señal vieja (73 min)",
+   "AZN": "omitida: señal vieja (118 min)",
+   "NKE": "omitida: señal vieja (153 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796231420.75175,
+  "ultimo_scan": 1796232036.344244,
   "sombra": {
    "vistos": [
     "SO",
@@ -303,7 +309,9 @@
     "STM",
     "WST",
     "SHW",
-    "CMG"
+    "CMG",
+    "KR",
+    "TMUS"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

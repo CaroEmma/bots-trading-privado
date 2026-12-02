@@ -729,3 +729,9 @@
 {"fecha": "2026-12-02", "hora": "12:10", "simbolo": "DDOG", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.03 no es > 0", "tm": {"mc_avg_R": -0.03, "p_target": 0.0254, "p_stop": 0.2385, "hist_disparos": 33, "hist_avg_R": -0.016, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 10 % (target first 2.5 % vs stop first 23.8 %)."}}
 {"fecha": "2026-12-02", "hora": "12:10", "simbolo": "CMG", "accion": "omitir", "motivo": "señal vieja (143 min)"}
 {"fecha": "2026-12-02", "hora": "12:10", "simbolo": "CIEN", "accion": "omitir", "motivo": "señal vieja (138 min)"}
+{"fecha": "2026-12-02", "hora": "12:15", "simbolo": "BAC", "accion": "omitir", "motivo": "señal vieja (143 min)"}
+{"fecha": "2026-12-02", "hora": "12:15", "simbolo": "KR", "accion": "omitir", "motivo": "señal vieja (148 min)"}
+{"fecha": "2026-12-02", "hora": "12:15", "simbolo": "RBRK", "accion": "omitir", "motivo": "señal vieja (133 min)"}
+{"fecha": "2026-12-02", "hora": "12:20", "simbolo": "TMUS", "accion": "omitir", "motivo": "señal vieja (73 min)"}
+{"fecha": "2026-12-02", "hora": "12:20", "simbolo": "AZN", "accion": "omitir", "motivo": "señal vieja (118 min)"}
+{"fecha": "2026-12-02", "hora": "12:20", "simbolo": "NKE", "accion": "omitir", "motivo": "señal vieja (153 min)"}
