@@ -687,3 +687,9 @@
 {"fecha": "2026-12-02", "hora": "10:58", "simbolo": "MCD", "accion": "omitir", "motivo": "señal vieja (61 min)"}
 {"fecha": "2026-12-02", "hora": "10:58", "simbolo": "UNH", "accion": "omitir", "motivo": "señal vieja (16 min)"}
 {"fecha": "2026-12-02", "hora": "10:58", "simbolo": "IBN", "accion": "omitir", "motivo": "señal vieja (71 min)"}
+{"fecha": "2026-12-02", "hora": "11:03", "simbolo": "CSX", "accion": "omitir", "motivo": "señal vieja (76 min)"}
+{"fecha": "2026-12-02", "hora": "11:03", "simbolo": "NSC", "accion": "omitir", "motivo": "señal vieja (71 min)"}
+{"fecha": "2026-12-02", "hora": "11:03", "simbolo": "NEM", "accion": "omitir", "motivo": "señal vieja (66 min)"}
+{"fecha": "2026-12-02", "hora": "11:08", "simbolo": "PGR", "accion": "omitir", "motivo": "budget: No order: one share of PGR costs $230.49, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 230.49). No order.", "tm": {"mc_avg_R": 0.261, "p_target": 0.3417, "p_stop": 0.5045, "hist_disparos": 33, "hist_avg_R": 0.219, "veredicto": "Leans toward the target: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 40 % (target first 34.2 % vs stop first 50.4 %)."}}
+{"fecha": "2026-12-02", "hora": "11:08", "simbolo": "AMGN", "accion": "omitir", "motivo": "señal vieja (81 min)"}
+{"fecha": "2026-12-02", "hora": "11:08", "simbolo": "KLAC", "accion": "omitir", "motivo": "señal vieja (81 min)"}

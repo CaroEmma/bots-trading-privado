@@ -47,12 +47,18 @@
    "CEG": "omitida: señal vieja (66 min)",
    "MCD": "omitida: señal vieja (61 min)",
    "UNH": "omitida: señal vieja (16 min)",
-   "IBN": "omitida: señal vieja (71 min)"
+   "IBN": "omitida: señal vieja (71 min)",
+   "CSX": "omitida: señal vieja (76 min)",
+   "NSC": "omitida: señal vieja (71 min)",
+   "NEM": "omitida: señal vieja (66 min)",
+   "PGR": "omitida: budget: No order: one share of PGR costs $230.49, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 230.49). No order.",
+   "AMGN": "omitida: señal vieja (81 min)",
+   "KLAC": "omitida: señal vieja (81 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796227104.630436,
+  "ultimo_scan": 1796227720.46107,
   "sombra": {
    "vistos": [
     "SO",
@@ -134,7 +140,8 @@
     "MO",
     "ICE",
     "KO",
-    "UNH"
+    "UNH",
+    "PGR"
    ],
    "perdidos": [
     "BA",
@@ -247,7 +254,10 @@
     "KNTK",
     "SU",
     "WELL",
-    "ORLY"
+    "ORLY",
+    "CSX",
+    "EQIX",
+    "NTRA"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

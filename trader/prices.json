@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T15:41:01Z",
+  "as_of": "2026-12-02T16:11:44Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -57,7 +57,8 @@
     "ABNB": 184.5,
     "MRSH": 214.385,
     "ICE": 181.084,
-    "KO": 95.35
+    "KO": 95.35,
+    "PGR": 230.485
   },
   "detail": {
     "SPCX": {
@@ -389,6 +390,12 @@
       "time": "2026-12-02T15:40:59Z",
       "source": "yahoo",
       "fetched": "2026-12-02T15:41:01Z"
+    },
+    "PGR": {
+      "prev_close": 226.57,
+      "time": "2026-12-02T16:11:21Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T16:11:44Z"
     }
   }
 }
