@@ -119,12 +119,18 @@
    "EMR": "omitida: señal vieja (184 min)",
    "PH": "omitida: señal vieja (194 min)",
    "PSX": "omitida: señal vieja (179 min)",
-   "EQIX": "omitida: señal vieja (194 min)"
+   "EQIX": "omitida: señal vieja (194 min)",
+   "CTAS": "omitida: señal vieja (200 min)",
+   "QCOM": "omitida: señal vieja (200 min)",
+   "TMO": "omitida: señal vieja (200 min)",
+   "MDLN": "omitida: señal vieja (205 min)",
+   "RTX": "omitida: señal vieja (195 min)",
+   "LITE": "omitida: señal vieja (200 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796234511.311872,
+  "ultimo_scan": 1796235125.427914,
   "sombra": {
    "vistos": [
     "SO",
@@ -352,7 +358,8 @@
     "OXY",
     "ADP",
     "AFRM",
-    "PH"
+    "PH",
+    "MDLN"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

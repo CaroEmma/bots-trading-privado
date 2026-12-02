@@ -759,3 +759,9 @@
 {"fecha": "2026-12-02", "hora": "13:01", "simbolo": "PH", "accion": "omitir", "motivo": "señal vieja (194 min)"}
 {"fecha": "2026-12-02", "hora": "13:01", "simbolo": "PSX", "accion": "omitir", "motivo": "señal vieja (179 min)"}
 {"fecha": "2026-12-02", "hora": "13:01", "simbolo": "EQIX", "accion": "omitir", "motivo": "señal vieja (194 min)"}
+{"fecha": "2026-12-02", "hora": "13:06", "simbolo": "CTAS", "accion": "omitir", "motivo": "señal vieja (200 min)"}
+{"fecha": "2026-12-02", "hora": "13:06", "simbolo": "QCOM", "accion": "omitir", "motivo": "señal vieja (200 min)"}
+{"fecha": "2026-12-02", "hora": "13:06", "simbolo": "TMO", "accion": "omitir", "motivo": "señal vieja (200 min)"}
+{"fecha": "2026-12-02", "hora": "13:12", "simbolo": "MDLN", "accion": "omitir", "motivo": "señal vieja (205 min)"}
+{"fecha": "2026-12-02", "hora": "13:12", "simbolo": "RTX", "accion": "omitir", "motivo": "señal vieja (195 min)"}
+{"fecha": "2026-12-02", "hora": "13:12", "simbolo": "LITE", "accion": "omitir", "motivo": "señal vieja (200 min)"}
