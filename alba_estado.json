@@ -143,12 +143,18 @@
    "BABA": "omitida: señal vieja (235 min)",
    "CDNS": "omitida: señal vieja (236 min)",
    "MAR": "omitida: señal vieja (241 min)",
-   "IQV": "omitida: señal vieja (236 min)"
+   "IQV": "omitida: señal vieja (236 min)",
+   "ALL": "omitida: señal vieja (236 min)",
+   "LNG": "omitida: señal vieja (242 min)",
+   "WAT": "omitida: señal vieja (247 min)",
+   "HON": "omitida: señal vieja (252 min)",
+   "SNDK": "omitida: señal vieja (252 min)",
+   "AAOI": "omitida: señal vieja (247 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796237230.984446,
+  "ultimo_scan": 1796237941.839197,
   "sombra": {
    "vistos": [
     "SO",
@@ -386,7 +392,9 @@
     "CPAY",
     "LII",
     "CDNS",
-    "MAR"
+    "MAR",
+    "ALL",
+    "HON"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
