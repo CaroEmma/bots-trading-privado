@@ -831,3 +831,9 @@
 {"fecha": "2026-12-02", "hora": "15:19", "simbolo": "ADBE", "accion": "omitir", "motivo": "budget: No order: one share of ADBE costs $224.94, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 224.94). No order.", "tm": {"mc_avg_R": 0.039, "p_target": 0.0188, "p_stop": 0.2219, "hist_disparos": 34, "hist_avg_R": -0.378, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 8 % (target first 1.9 % vs stop first 22.2 %)."}}
 {"fecha": "2026-12-02", "hora": "15:19", "simbolo": "TLN", "accion": "omitir", "motivo": "señal vieja (333 min)"}
 {"fecha": "2026-12-02", "hora": "15:19", "simbolo": "AEP", "accion": "omitir", "motivo": "señal vieja (333 min)"}
+{"fecha": "2026-12-02", "hora": "15:24", "simbolo": "AXON", "accion": "omitir", "motivo": "señal vieja (123 min)"}
+{"fecha": "2026-12-02", "hora": "15:24", "simbolo": "OKTA", "accion": "omitir", "motivo": "señal vieja (328 min)"}
+{"fecha": "2026-12-02", "hora": "15:24", "simbolo": "SHOP", "accion": "omitir", "motivo": "señal vieja (338 min)"}
+{"fecha": "2026-12-02", "hora": "15:30", "simbolo": "TRGP", "accion": "omitir", "motivo": "señal vieja (329 min)"}
+{"fecha": "2026-12-02", "hora": "15:30", "simbolo": "MSTR", "accion": "omitir", "motivo": "señal vieja (339 min)"}
+{"fecha": "2026-12-02", "hora": "15:30", "simbolo": "CLS", "accion": "omitir", "motivo": "señal vieja (344 min)"}
