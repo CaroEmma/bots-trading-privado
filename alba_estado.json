@@ -23,12 +23,18 @@
    "ASX": "omitida: señal vieja (25 min)",
    "COR": "omitida: señal vieja (20 min)",
    "INSM": "omitida: timemachine: R promedio simulado -0.29 no es > 0",
-   "ABNB": "omitida: budget: No order: one share of ABNB costs $185.04, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 185.04). No order."
+   "ABNB": "omitida: budget: No order: one share of ABNB costs $185.04, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 185.04). No order.",
+   "MRSH": "omitida: budget: No order: one share of MRSH costs $214.39, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 214.39). No order.",
+   "NVS": "omitida: timemachine: R promedio simulado -0.078 no es > 0",
+   "TSLA": "omitida: timemachine: R promedio simulado -0.066 no es > 0",
+   "LLY": "omitida: señal vieja (40 min)",
+   "DE": "omitida: señal vieja (30 min)",
+   "PG": "omitida: señal vieja (25 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796224635.203564,
+  "ultimo_scan": 1796225258.6398,
   "sombra": {
    "vistos": [
     "SO",
@@ -102,7 +108,12 @@
     "NVS",
     "TSLA",
     "PINS",
-    "ARGX"
+    "ARGX",
+    "MRSH",
+    "VZ",
+    "AZN",
+    "PDD",
+    "MO"
    ],
    "perdidos": [
     "BA",
@@ -205,7 +216,13 @@
     "IREN",
     "CIFR",
     "USAR",
-    "LYV"
+    "LYV",
+    "NSC",
+    "IQV",
+    "ILMN",
+    "FTNT",
+    "ADSK",
+    "CHTR"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

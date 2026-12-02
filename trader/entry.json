@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ABNB",
+  "symbol": "PG",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-02",
   "status": "triggered",
-  "time": "10:15 AM",
-  "bar_start": "10:10",
-  "bar_index": 8,
-  "price": 185.04,
-  "level": 184.96,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 172.68,
+  "level": 172.6,
   "interval": "5m",
   "opening_range": {
-    "high": 184.96,
-    "low": 183.02,
+    "high": 172.6,
+    "low": 172.04,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T15:20:19Z",
-  "reason": "the 10:10 bar closed above the range high"
+  "checked_at": "2026-12-02T15:30:43Z",
+  "reason": "the 10:00 bar closed above the range high"
 }
