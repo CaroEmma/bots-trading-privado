@@ -41,12 +41,18 @@
    "JPM": "omitida: señal vieja (56 min)",
    "ORLY": "omitida: señal vieja (36 min)",
    "RCL": "omitida: señal vieja (61 min)",
-   "SPGI": "omitida: señal vieja (61 min)"
+   "SPGI": "omitida: señal vieja (61 min)",
+   "KNTK": "omitida: señal vieja (51 min)",
+   "PM": "omitida: señal vieja (46 min)",
+   "CEG": "omitida: señal vieja (66 min)",
+   "MCD": "omitida: señal vieja (61 min)",
+   "UNH": "omitida: señal vieja (16 min)",
+   "IBN": "omitida: señal vieja (71 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796226490.767419,
+  "ultimo_scan": 1796227104.630436,
   "sombra": {
    "vistos": [
     "SO",
