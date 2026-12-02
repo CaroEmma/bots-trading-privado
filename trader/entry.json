@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ANET",
+  "symbol": "CIEN",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-02",
@@ -8,15 +8,15 @@
   "time": "9:55 AM",
   "bar_start": "09:50",
   "bar_index": 4,
-  "price": 197.1,
-  "level": 196.77,
+  "price": 295.51,
+  "level": 294.96,
   "interval": "5m",
   "opening_range": {
-    "high": 196.77,
-    "low": 193.87,
+    "high": 294.96,
+    "low": 287.98,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T17:03:09Z",
+  "checked_at": "2026-12-02T17:13:26Z",
   "reason": "the 9:50 bar closed above the range high"
 }

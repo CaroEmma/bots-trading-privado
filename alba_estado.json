@@ -83,12 +83,18 @@
    "ETN": "omitida: señal vieja (127 min)",
    "SHW": "omitida: señal vieja (118 min)",
    "URI": "omitida: señal vieja (133 min)",
-   "ANET": "omitida: señal vieja (128 min)"
+   "ANET": "omitida: señal vieja (128 min)",
+   "SMMT": "omitida: timemachine: R promedio simulado -0.038 no es > 0",
+   "ADSK": "omitida: señal vieja (128 min)",
+   "WELL": "omitida: señal vieja (138 min)",
+   "DDOG": "omitida: timemachine: R promedio simulado -0.03 no es > 0",
+   "CMG": "omitida: señal vieja (143 min)",
+   "CIEN": "omitida: señal vieja (138 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796230799.352331,
+  "ultimo_scan": 1796231420.75175,
   "sombra": {
    "vistos": [
     "SO",
@@ -175,7 +181,9 @@
     "GILD",
     "PEP",
     "SPOT",
-    "V"
+    "V",
+    "SMMT",
+    "DDOG"
    ],
    "perdidos": [
     "BA",
@@ -294,7 +302,8 @@
     "NTRA",
     "STM",
     "WST",
-    "SHW"
+    "SHW",
+    "CMG"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
