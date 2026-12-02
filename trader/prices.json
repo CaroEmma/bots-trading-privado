@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T16:27:08Z",
+  "as_of": "2026-12-02T16:37:26Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -14,7 +14,7 @@
     "RIVN": 12.225,
     "LUV": 46.45,
     "CHRW": 134.58,
-    "V": 424.48,
+    "V": 432.13,
     "NOC": 548.51,
     "FERG": 251.075,
     "GME": 26.69,
@@ -59,7 +59,9 @@
     "ICE": 181.084,
     "KO": 95.35,
     "PGR": 230.485,
-    "GILD": 176.075
+    "GILD": 176.075,
+    "PEP": 143.025,
+    "SPOT": 631.705
   },
   "detail": {
     "SPCX": {
@@ -129,10 +131,10 @@
       "fetched": "2026-11-16T19:19:31Z"
     },
     "V": {
-      "prev_close": 426.46,
-      "time": "2026-11-17T14:59:12Z",
+      "prev_close": 424.97,
+      "time": "2026-12-02T16:37:21Z",
       "source": "yahoo",
-      "fetched": "2026-11-17T14:59:14Z"
+      "fetched": "2026-12-02T16:37:26Z"
     },
     "NOC": {
       "prev_close": 545.65,
@@ -403,6 +405,18 @@
       "time": "2026-12-02T16:26:52Z",
       "source": "yahoo",
       "fetched": "2026-12-02T16:27:08Z"
+    },
+    "PEP": {
+      "prev_close": 141.28,
+      "time": "2026-12-02T16:37:21Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T16:37:23Z"
+    },
+    "SPOT": {
+      "prev_close": 625.15,
+      "time": "2026-12-02T16:37:11Z",
+      "source": "yahoo",
+      "fetched": "2026-12-02T16:37:24Z"
     }
   }
 }

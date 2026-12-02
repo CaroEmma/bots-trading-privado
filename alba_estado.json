@@ -65,12 +65,18 @@
    "XEL": "omitida: señal vieja (97 min)",
    "COO": "omitida: señal vieja (92 min)",
    "IBM": "omitida: señal vieja (92 min)",
-   "VZ": "omitida: señal vieja (67 min)"
+   "VZ": "omitida: señal vieja (67 min)",
+   "PEP": "omitida: budget: No order: one share of PEP costs $143.05, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 143.05). No order.",
+   "SPOT": "omitida: budget: No order: one share of SPOT costs $632.63, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 632.63). No order.",
+   "V": "omitida: budget: No order: one share of V costs $432.48, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 432.48). No order.",
+   "BA": "omitida: señal vieja (112 min)",
+   "EL": "omitida: señal vieja (112 min)",
+   "UPS": "omitida: señal vieja (112 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796228951.749211,
+  "ultimo_scan": 1796229570.189377,
   "sombra": {
    "vistos": [
     "SO",
@@ -154,7 +160,10 @@
     "KO",
     "UNH",
     "PGR",
-    "GILD"
+    "GILD",
+    "PEP",
+    "SPOT",
+    "V"
    ],
    "perdidos": [
     "BA",
@@ -270,7 +279,8 @@
     "ORLY",
     "CSX",
     "EQIX",
-    "NTRA"
+    "NTRA",
+    "STM"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
