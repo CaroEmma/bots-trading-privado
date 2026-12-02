@@ -795,3 +795,9 @@
 {"fecha": "2026-12-02", "hora": "14:10", "simbolo": "DUK", "accion": "omitir", "motivo": "señal vieja (234 min)"}
 {"fecha": "2026-12-02", "hora": "14:10", "simbolo": "SOFI", "accion": "omitir", "motivo": "señal vieja (264 min)"}
 {"fecha": "2026-12-02", "hora": "14:10", "simbolo": "NTRA", "accion": "omitir", "motivo": "señal vieja (264 min)"}
+{"fecha": "2026-12-02", "hora": "14:16", "simbolo": "ELV", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.083 no es > 0", "tm": {"mc_avg_R": -0.083, "p_target": 0.0996, "p_stop": 0.4608, "hist_disparos": 24, "hist_avg_R": 0.033, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 18 % (target first 10.0 % vs stop first 46.1 %)."}}
+{"fecha": "2026-12-02", "hora": "14:16", "simbolo": "SPCX", "accion": "omitir", "motivo": "señal vieja (270 min)"}
+{"fecha": "2026-12-02", "hora": "14:16", "simbolo": "ULTA", "accion": "omitir", "motivo": "señal vieja (270 min)"}
+{"fecha": "2026-12-02", "hora": "14:22", "simbolo": "BX", "accion": "omitir", "motivo": "señal vieja (271 min)"}
+{"fecha": "2026-12-02", "hora": "14:22", "simbolo": "SBUX", "accion": "omitir", "motivo": "señal vieja (276 min)"}
+{"fecha": "2026-12-02", "hora": "14:22", "simbolo": "COF", "accion": "omitir", "motivo": "señal vieja (276 min)"}

@@ -155,12 +155,18 @@
    "VRT": "omitida: señal vieja (258 min)",
    "DUK": "omitida: señal vieja (234 min)",
    "SOFI": "omitida: señal vieja (264 min)",
-   "NTRA": "omitida: señal vieja (264 min)"
+   "NTRA": "omitida: señal vieja (264 min)",
+   "ELV": "omitida: timemachine: R promedio simulado -0.083 no es > 0",
+   "SPCX": "omitida: señal vieja (270 min)",
+   "ULTA": "omitida: señal vieja (270 min)",
+   "BX": "omitida: señal vieja (271 min)",
+   "SBUX": "omitida: señal vieja (276 min)",
+   "COF": "omitida: señal vieja (276 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796238655.000863,
+  "ultimo_scan": 1796239369.547565,
   "sombra": {
    "vistos": [
     "SO",
@@ -260,7 +266,8 @@
     "NXPI",
     "DIS",
     "BKNG",
-    "HUM"
+    "HUM",
+    "ELV"
    ],
    "perdidos": [
     "BA",
