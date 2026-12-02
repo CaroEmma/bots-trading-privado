@@ -179,12 +179,18 @@
    "AMD": "omitida: señal vieja (304 min)",
    "CVNA": "omitida: señal vieja (310 min)",
    "GEV": "omitida: señal vieja (310 min)",
-   "B": "omitida: señal vieja (310 min)"
+   "B": "omitida: señal vieja (310 min)",
+   "CAT": "omitida: señal vieja (315 min)",
+   "FIX": "omitida: señal vieja (315 min)",
+   "NBIS": "omitida: señal vieja (315 min)",
+   "PANW": "omitida: señal vieja (306 min)",
+   "APLD": "omitida: señal vieja (321 min)",
+   "MTZ": "omitida: señal vieja (321 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796241410.000696,
+  "ultimo_scan": 1796242066.621693,
   "sombra": {
    "vistos": [
     "SO",
@@ -436,7 +442,8 @@
     "DUK",
     "CL",
     "AEM",
-    "TEL"
+    "TEL",
+    "VSXY"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
