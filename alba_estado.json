@@ -113,12 +113,18 @@
    "ARGX": "omitida: señal vieja (154 min)",
    "DIS": "omitida: timemachine: R promedio simulado -0.018 no es > 0",
    "ADP": "omitida: señal vieja (84 min)",
-   "PDD": "omitida: señal vieja (149 min)"
+   "PDD": "omitida: señal vieja (149 min)",
+   "APH": "omitida: señal vieja (189 min)",
+   "BLK": "omitida: señal vieja (184 min)",
+   "EMR": "omitida: señal vieja (184 min)",
+   "PH": "omitida: señal vieja (194 min)",
+   "PSX": "omitida: señal vieja (179 min)",
+   "EQIX": "omitida: señal vieja (194 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796233894.739704,
+  "ultimo_scan": 1796234511.311872,
   "sombra": {
    "vistos": [
     "SO",
@@ -345,7 +351,8 @@
     "GM",
     "OXY",
     "ADP",
-    "AFRM"
+    "AFRM",
+    "PH"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

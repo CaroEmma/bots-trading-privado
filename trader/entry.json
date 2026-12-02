@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "PDD",
+  "symbol": "EQIX",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-02",
   "status": "triggered",
-  "time": "10:25 AM",
-  "bar_start": "10:20",
-  "bar_index": 10,
-  "price": 88.65,
-  "level": 88.46,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 1018.86,
+  "level": 1016.2,
   "interval": "5m",
   "opening_range": {
-    "high": 88.46,
-    "low": 86.95,
+    "high": 1016.2,
+    "low": 1001.76,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T17:54:40Z",
-  "reason": "the 10:20 bar closed above the range high"
+  "checked_at": "2026-12-02T18:04:56Z",
+  "reason": "the 9:45 bar closed above the range high"
 }
