@@ -107,12 +107,18 @@
    "WST": "omitida: señal vieja (169 min)",
    "PLTR": "omitida: timemachine: R promedio simulado -0.01 no es > 0",
    "CSCO": "omitida: budget: No order: one share of CSCO costs $101.82, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 101.82). No order.",
-   "NXPI": "omitida: budget: No order: one share of NXPI costs $268.24, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 268.24). No order."
+   "NXPI": "omitida: budget: No order: one share of NXPI costs $268.24, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 268.24). No order.",
+   "GM": "omitida: señal vieja (164 min)",
+   "OXY": "omitida: señal vieja (169 min)",
+   "ARGX": "omitida: señal vieja (154 min)",
+   "DIS": "omitida: timemachine: R promedio simulado -0.018 no es > 0",
+   "ADP": "omitida: señal vieja (84 min)",
+   "PDD": "omitida: señal vieja (149 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796233273.059873,
+  "ultimo_scan": 1796233894.739704,
   "sombra": {
    "vistos": [
     "SO",
@@ -209,7 +215,8 @@
     "AVGO",
     "PLTR",
     "CSCO",
-    "NXPI"
+    "NXPI",
+    "DIS"
    ],
    "perdidos": [
     "BA",
@@ -334,7 +341,11 @@
     "TMUS",
     "PPL",
     "CME",
-    "PRAX"
+    "PRAX",
+    "GM",
+    "OXY",
+    "ADP",
+    "AFRM"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

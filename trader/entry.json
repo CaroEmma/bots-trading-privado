@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "NXPI",
+  "symbol": "PDD",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-02",
   "status": "triggered",
-  "time": "12:40 PM",
-  "bar_start": "12:35",
-  "bar_index": 37,
-  "price": 268.24,
-  "level": 267.88,
+  "time": "10:25 AM",
+  "bar_start": "10:20",
+  "bar_index": 10,
+  "price": 88.65,
+  "level": 88.46,
   "interval": "5m",
   "opening_range": {
-    "high": 267.88,
-    "low": 263.01,
+    "high": 88.46,
+    "low": 86.95,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T17:44:22Z",
-  "reason": "the 12:35 bar closed above the range high"
+  "checked_at": "2026-12-02T17:54:40Z",
+  "reason": "the 10:20 bar closed above the range high"
 }
