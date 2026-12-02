@@ -173,12 +173,18 @@
    "BE": "omitida: señal vieja (293 min)",
    "ACN": "omitida: timemachine: R promedio simulado -0.011 no es > 0",
    "MSFT": "omitida: timemachine: R promedio simulado -0.109 no es > 0",
-   "XYZ": "omitida: señal vieja (299 min)"
+   "XYZ": "omitida: señal vieja (299 min)",
+   "ORCL": "omitida: timemachine: R promedio simulado -0.115 no es > 0",
+   "TEL": "omitida: señal vieja (299 min)",
+   "AMD": "omitida: señal vieja (304 min)",
+   "CVNA": "omitida: señal vieja (310 min)",
+   "GEV": "omitida: señal vieja (310 min)",
+   "B": "omitida: señal vieja (310 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796240744.49385,
+  "ultimo_scan": 1796241410.000696,
   "sombra": {
    "vistos": [
     "SO",
@@ -285,7 +291,8 @@
     "CRDO",
     "CAH",
     "ACN",
-    "MSFT"
+    "MSFT",
+    "ORCL"
    ],
    "perdidos": [
     "BA",
@@ -428,7 +435,8 @@
     "HON",
     "DUK",
     "CL",
-    "AEM"
+    "AEM",
+    "TEL"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
