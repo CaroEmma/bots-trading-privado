@@ -71,12 +71,18 @@
    "V": "omitida: budget: No order: one share of V costs $432.48, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 432.48). No order.",
    "BA": "omitida: señal vieja (112 min)",
    "EL": "omitida: señal vieja (112 min)",
-   "UPS": "omitida: señal vieja (112 min)"
+   "UPS": "omitida: señal vieja (112 min)",
+   "PFE": "omitida: señal vieja (107 min)",
+   "PINS": "omitida: señal vieja (92 min)",
+   "PYPL": "omitida: señal vieja (112 min)",
+   "GS": "omitida: señal vieja (122 min)",
+   "TJX": "omitida: señal vieja (122 min)",
+   "MELI": "omitida: señal vieja (117 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796229570.189377,
+  "ultimo_scan": 1796230185.9058,
   "sombra": {
    "vistos": [
     "SO",
@@ -280,7 +286,8 @@
     "CSX",
     "EQIX",
     "NTRA",
-    "STM"
+    "STM",
+    "WST"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
