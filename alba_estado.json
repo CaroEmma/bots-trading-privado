@@ -125,12 +125,18 @@
    "TMO": "omitida: señal vieja (200 min)",
    "MDLN": "omitida: señal vieja (205 min)",
    "RTX": "omitida: señal vieja (195 min)",
-   "LITE": "omitida: señal vieja (200 min)"
+   "LITE": "omitida: señal vieja (200 min)",
+   "RVMD": "omitida: señal vieja (211 min)",
+   "ROIV": "omitida: señal vieja (211 min)",
+   "HONA": "omitida: señal vieja (211 min)",
+   "BKNG": "omitida: timemachine: R promedio simulado -0.098 no es > 0",
+   "VLO": "omitida: señal vieja (207 min)",
+   "PRAX": "omitida: señal vieja (212 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796235125.427914,
+  "ultimo_scan": 1796235804.983148,
   "sombra": {
    "vistos": [
     "SO",
@@ -228,7 +234,8 @@
     "PLTR",
     "CSCO",
     "NXPI",
-    "DIS"
+    "DIS",
+    "BKNG"
    ],
    "perdidos": [
     "BA",
@@ -359,7 +366,8 @@
     "ADP",
     "AFRM",
     "PH",
-    "MDLN"
+    "MDLN",
+    "RVMD"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "LITE",
+  "symbol": "PRAX",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-02",
@@ -8,15 +8,15 @@
   "time": "9:55 AM",
   "bar_start": "09:50",
   "bar_index": 4,
-  "price": 588.11,
-  "level": 586.41,
+  "price": 398.19,
+  "level": 396.86,
   "interval": "5m",
   "opening_range": {
-    "high": 586.41,
-    "low": 548.0,
+    "high": 396.86,
+    "low": 390.64,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T18:15:10Z",
+  "checked_at": "2026-12-02T18:27:19Z",
   "reason": "the 9:50 bar closed above the range high"
 }
