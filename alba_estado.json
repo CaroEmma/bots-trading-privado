@@ -35,12 +35,18 @@
    "LMT": "omitida: señal vieja (35 min)",
    "KO": "omitida: budget: No order: one share of KO costs $95.39, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 95.39). No order.",
    "ABT": "omitida: señal vieja (41 min)",
-   "NEE": "omitida: señal vieja (31 min)"
+   "NEE": "omitida: señal vieja (31 min)",
+   "NVO": "omitida: señal vieja (41 min)",
+   "CMI": "omitida: señal vieja (56 min)",
+   "JPM": "omitida: señal vieja (56 min)",
+   "ORLY": "omitida: señal vieja (36 min)",
+   "RCL": "omitida: señal vieja (61 min)",
+   "SPGI": "omitida: señal vieja (61 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796225876.245672,
+  "ultimo_scan": 1796226490.767419,
   "sombra": {
    "vistos": [
     "SO",
@@ -121,7 +127,8 @@
     "PDD",
     "MO",
     "ICE",
-    "KO"
+    "KO",
+    "UNH"
    ],
    "perdidos": [
     "BA",
@@ -233,7 +240,8 @@
     "CHTR",
     "KNTK",
     "SU",
-    "WELL"
+    "WELL",
+    "ORLY"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
