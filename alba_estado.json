@@ -95,12 +95,18 @@
    "RBRK": "omitida: señal vieja (133 min)",
    "TMUS": "omitida: señal vieja (73 min)",
    "AZN": "omitida: señal vieja (118 min)",
-   "NKE": "omitida: señal vieja (153 min)"
+   "NKE": "omitida: señal vieja (153 min)",
+   "C": "omitida: señal vieja (153 min)",
+   "AXP": "omitida: señal vieja (158 min)",
+   "PPL": "omitida: señal vieja (158 min)",
+   "SAP": "omitida: timemachine: R promedio simulado -0.196 no es > 0",
+   "CME": "omitida: señal vieja (78 min)",
+   "VRTX": "omitida: señal vieja (163 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796232036.344244,
+  "ultimo_scan": 1796232653.176649,
   "sombra": {
    "vistos": [
     "SO",
@@ -189,7 +195,10 @@
     "SPOT",
     "V",
     "SMMT",
-    "DDOG"
+    "DDOG",
+    "ZS",
+    "CRWD",
+    "SAP"
    ],
    "perdidos": [
     "BA",
@@ -311,7 +320,9 @@
     "SHW",
     "CMG",
     "KR",
-    "TMUS"
+    "TMUS",
+    "PPL",
+    "CME"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
