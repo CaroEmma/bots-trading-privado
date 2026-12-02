@@ -53,12 +53,18 @@
    "NEM": "omitida: señal vieja (66 min)",
    "PGR": "omitida: budget: No order: one share of PGR costs $230.49, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 230.49). No order.",
    "AMGN": "omitida: señal vieja (81 min)",
-   "KLAC": "omitida: señal vieja (81 min)"
+   "KLAC": "omitida: señal vieja (81 min)",
+   "MSCI": "omitida: señal vieja (76 min)",
+   "CVX": "omitida: señal vieja (71 min)",
+   "FTNT": "omitida: señal vieja (71 min)",
+   "KHC": "omitida: señal vieja (87 min)",
+   "BMY": "omitida: señal vieja (77 min)",
+   "SU": "omitida: señal vieja (72 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796227720.46107,
+  "ultimo_scan": 1796228334.600753,
   "sombra": {
    "vistos": [
     "SO",

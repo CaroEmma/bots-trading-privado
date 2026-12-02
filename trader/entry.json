@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "KLAC",
+  "symbol": "SU",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-02",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 150.96,
-  "level": 150.79,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 68.06,
+  "level": 67.98,
   "interval": "5m",
   "opening_range": {
-    "high": 150.79,
-    "low": 149.0,
+    "high": 67.98,
+    "low": 67.44,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-02T16:11:45Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-02T16:22:00Z",
+  "reason": "the 10:05 bar closed above the range high"
 }
