@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CRM",
+  "symbol": "RIOT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
   "status": "triggered",
-  "time": "10:40 AM",
-  "bar_start": "10:35",
-  "bar_index": 13,
-  "price": 174.21,
-  "level": 173.25,
+  "time": "10:30 AM",
+  "bar_start": "10:25",
+  "bar_index": 11,
+  "price": 20.56,
+  "level": 20.42,
   "interval": "5m",
   "opening_range": {
-    "high": 173.25,
-    "low": 167.88,
+    "high": 20.42,
+    "low": 19.94,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T19:43:48Z",
-  "reason": "the 10:35 bar closed above the range high"
+  "checked_at": "2026-12-03T19:55:35Z",
+  "reason": "the 10:25 bar closed above the range high"
 }

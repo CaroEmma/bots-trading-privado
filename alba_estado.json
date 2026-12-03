@@ -159,12 +159,18 @@
    "AAOI": "omitida: señal vieja (272 min)",
    "WDC": "omitida: señal vieja (218 min)",
    "CRS": "omitida: señal vieja (288 min)",
-   "CRM": "omitida: señal vieja (243 min)"
+   "CRM": "omitida: señal vieja (243 min)",
+   "RTX": "omitida: budget: No order: one share of RTX costs $206.14, more than your cash limit (cash $592.56 in trader/portfolio.json minus the $500 buffer = $92.56 / 206.14). No order.",
+   "VIK": "omitida: señal vieja (299 min)",
+   "MRVL": "omitida: señal vieja (269 min)",
+   "KDP": "omitida: señal vieja (305 min)",
+   "ISRG": "omitida: señal vieja (305 min)",
+   "RIOT": "omitida: señal vieja (265 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796326800.032316,
+  "ultimo_scan": 1796327504.207877,
   "sombra": {
    "vistos": [
     "AZO",
@@ -334,7 +340,8 @@
     "INTU",
     "BKNG",
     "BRK.B",
-    "BA"
+    "BA",
+    "RTX"
    ],
    "perdidos": [
     "NKE",

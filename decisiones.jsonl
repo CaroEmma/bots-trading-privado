@@ -991,3 +991,9 @@
 {"fecha": "2026-12-03", "hora": "14:40", "simbolo": "WDC", "accion": "omitir", "motivo": "señal vieja (218 min)"}
 {"fecha": "2026-12-03", "hora": "14:40", "simbolo": "CRS", "accion": "omitir", "motivo": "señal vieja (288 min)"}
 {"fecha": "2026-12-03", "hora": "14:40", "simbolo": "CRM", "accion": "omitir", "motivo": "señal vieja (243 min)"}
+{"fecha": "2026-12-03", "hora": "14:45", "simbolo": "RTX", "accion": "omitir", "motivo": "budget: No order: one share of RTX costs $206.14, more than your cash limit (cash $592.56 in trader/portfolio.json minus the $500 buffer = $92.56 / 206.14). No order.", "tm": {"mc_avg_R": 0.048, "p_target": 0.0027, "p_stop": 0.1336, "hist_disparos": 33, "hist_avg_R": -0.023, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 2 % (target first 0.3 % vs stop first 13.4 %)."}}
+{"fecha": "2026-12-03", "hora": "14:45", "simbolo": "VIK", "accion": "omitir", "motivo": "señal vieja (299 min)"}
+{"fecha": "2026-12-03", "hora": "14:45", "simbolo": "MRVL", "accion": "omitir", "motivo": "señal vieja (269 min)"}
+{"fecha": "2026-12-03", "hora": "14:51", "simbolo": "KDP", "accion": "omitir", "motivo": "señal vieja (305 min)"}
+{"fecha": "2026-12-03", "hora": "14:51", "simbolo": "ISRG", "accion": "omitir", "motivo": "señal vieja (305 min)"}
+{"fecha": "2026-12-03", "hora": "14:51", "simbolo": "RIOT", "accion": "omitir", "motivo": "señal vieja (265 min)"}

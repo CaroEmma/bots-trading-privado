@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-03T19:40:00Z",
+  "created_at": "2026-12-03T19:51:44Z",
   "mode": "orb",
-  "as_of": "2026-12-03 14:40 ET",
+  "as_of": "2026-12-03 14:51 ET",
   "universe": 5914,
-  "scanned": 986,
+  "scanned": 976,
   "failed": 0,
-  "unconfirmed": 687,
+  "unconfirmed": 677,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -925,19 +925,6 @@
       "or_high": 277.4,
       "or_low": 275.31,
       "pct_over": 0.01
-    },
-    {
-      "symbol": "NEM",
-      "setups": [
-        "orb"
-      ],
-      "price": 113.46,
-      "at": "10:05 AM",
-      "bar_start": "10:00",
-      "bar_index": 6,
-      "or_high": 112.98,
-      "or_low": 111.38,
-      "pct_over": 0.42
     },
     {
       "symbol": "NOC",
@@ -2121,6 +2108,19 @@
       "or_high": 173.29,
       "or_low": 171.8,
       "pct_over": 0.04
+    },
+    {
+      "symbol": "RTX",
+      "setups": [
+        "orb"
+      ],
+      "price": 206.14,
+      "at": "2:45 PM",
+      "bar_start": "14:40",
+      "bar_index": 62,
+      "or_high": 206.04,
+      "or_low": 203.2,
+      "pct_over": 0.05
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T16:32:53Z",
+  "as_of": "2026-12-03T19:49:41Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -42,7 +42,7 @@
     "IBM": 246.175,
     "HD": 353.85,
     "ULTA": 652.655,
-    "RTX": 200.38,
+    "RTX": 205.875,
     "CSX": 51.595,
     "REGN": 983.08,
     "SHW": 358.3,
@@ -311,10 +311,10 @@
       "fetched": "2026-12-01T15:36:40Z"
     },
     "RTX": {
-      "prev_close": 199.02,
-      "time": "2026-12-01T15:42:31Z",
+      "prev_close": 203.76,
+      "time": "2026-12-03T19:49:39Z",
       "source": "yahoo",
-      "fetched": "2026-12-01T15:42:37Z"
+      "fetched": "2026-12-03T19:49:41Z"
     },
     "CSX": {
       "prev_close": 51.26,
