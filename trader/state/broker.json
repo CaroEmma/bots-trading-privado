@@ -905,6 +905,16 @@
       "qty": "1",
       "price": 66.62,
       "plain": "BUY 1 MDLZ at 66.62"
+    },
+    {
+      "at": "2026-12-03T10:53:21-05:00",
+      "date": "2026-12-03",
+      "status": "filled",
+      "symbol": "MDLZ",
+      "side": "sell",
+      "qty": "1",
+      "price": 66.27,
+      "plain": "SELL 1 MDLZ at 66.27"
     }
   ]
 }
