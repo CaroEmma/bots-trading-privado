@@ -165,7 +165,16 @@
     "PANW",
     "CHKP",
     "HWM",
-    "RIOT"
+    "RIOT",
+    "TSM",
+    "PDD",
+    "CRWV",
+    "TOST",
+    "BMNR",
+    "CIFR",
+    "CRWD",
+    "FTNT",
+    "CRM"
    ],
    "perdidos": [
     "NKE",
@@ -219,7 +228,7 @@
     "TEM",
     "AKAM"
    ],
-   "ultimo_scan": 1796312022.432523,
+   "ultimo_scan": 1796312645.919612,
    "limitado": 0,
    "errores": 0
   }
