@@ -997,3 +997,9 @@
 {"fecha": "2026-12-03", "hora": "14:51", "simbolo": "KDP", "accion": "omitir", "motivo": "señal vieja (305 min)"}
 {"fecha": "2026-12-03", "hora": "14:51", "simbolo": "ISRG", "accion": "omitir", "motivo": "señal vieja (305 min)"}
 {"fecha": "2026-12-03", "hora": "14:51", "simbolo": "RIOT", "accion": "omitir", "motivo": "señal vieja (265 min)"}
+{"fecha": "2026-12-03", "hora": "14:57", "simbolo": "BMNR", "accion": "omitir", "motivo": "señal vieja (266 min)"}
+{"fecha": "2026-12-03", "hora": "14:57", "simbolo": "NET", "accion": "omitir", "motivo": "señal vieja (251 min)"}
+{"fecha": "2026-12-03", "hora": "14:57", "simbolo": "RKLB", "accion": "omitir", "motivo": "señal vieja (296 min)"}
+{"fecha": "2026-12-03", "hora": "15:03", "simbolo": "HSY", "accion": "omitir", "motivo": "budget: No order: one share of HSY costs $176.16, more than your cash limit (cash $592.56 in trader/portfolio.json minus the $500 buffer = $92.56 / 176.16). No order.", "tm": {"mc_avg_R": 0.072, "p_target": 0.0081, "p_stop": 0.1215, "hist_disparos": 36, "hist_avg_R": -0.101, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 6 % (target first 0.8 % vs stop first 12.2 %)."}}
+{"fecha": "2026-12-03", "hora": "15:03", "simbolo": "DOCU", "accion": "omitir", "motivo": "señal vieja (162 min)"}
+{"fecha": "2026-12-03", "hora": "15:03", "simbolo": "CAH", "accion": "omitir", "motivo": "señal vieja (317 min)"}
