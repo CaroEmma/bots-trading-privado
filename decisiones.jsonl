@@ -928,3 +928,9 @@
 {"fecha": "2026-12-03", "hora": "12:46", "simbolo": "SHOP", "accion": "omitir", "motivo": "señal vieja (114 min)"}
 {"fecha": "2026-12-03", "hora": "12:46", "simbolo": "DG", "accion": "omitir", "motivo": "señal vieja (164 min)"}
 {"fecha": "2026-12-03", "hora": "12:46", "simbolo": "MU", "accion": "omitir", "motivo": "señal vieja (114 min)"}
+{"fecha": "2026-12-03", "hora": "12:51", "simbolo": "AVGO", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.156 no es > 0", "tm": {"mc_avg_R": -0.156, "p_target": 0.0761, "p_stop": 0.4724, "hist_disparos": 35, "hist_avg_R": -0.151, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 14 % (target first 7.6 % vs stop first 47.2 %)."}}
+{"fecha": "2026-12-03", "hora": "12:51", "simbolo": "BE", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.123 no es > 0", "tm": {"mc_avg_R": -0.123, "p_target": 0.1475, "p_stop": 0.554, "hist_disparos": 36, "hist_avg_R": -0.228, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 14.8 % vs stop first 55.4 %)."}}
+{"fecha": "2026-12-03", "hora": "12:51", "simbolo": "MPC", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.048 no es > 0", "tm": {"mc_avg_R": -0.048, "p_target": 0.09, "p_stop": 0.4327, "hist_disparos": 37, "hist_avg_R": -0.164, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 17 % (target first 9.0 % vs stop first 43.3 %)."}}
+{"fecha": "2026-12-03", "hora": "12:57", "simbolo": "CEG", "accion": "omitir", "motivo": "señal vieja (190 min)"}
+{"fecha": "2026-12-03", "hora": "12:57", "simbolo": "TMUS", "accion": "omitir", "motivo": "señal vieja (190 min)"}
+{"fecha": "2026-12-03", "hora": "12:57", "simbolo": "GS", "accion": "omitir", "motivo": "señal vieja (175 min)"}

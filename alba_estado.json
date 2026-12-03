@@ -96,12 +96,18 @@
    "SMMT": "omitida: señal vieja (134 min)",
    "SHOP": "omitida: señal vieja (114 min)",
    "DG": "omitida: señal vieja (164 min)",
-   "MU": "omitida: señal vieja (114 min)"
+   "MU": "omitida: señal vieja (114 min)",
+   "AVGO": "omitida: timemachine: R promedio simulado -0.156 no es > 0",
+   "BE": "omitida: timemachine: R promedio simulado -0.123 no es > 0",
+   "MPC": "omitida: timemachine: R promedio simulado -0.048 no es > 0",
+   "CEG": "omitida: señal vieja (190 min)",
+   "TMUS": "omitida: señal vieja (190 min)",
+   "GS": "omitida: señal vieja (175 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796320008.079209,
+  "ultimo_scan": 1796320627.294103,
   "sombra": {
    "vistos": [
     "AZO",
@@ -263,7 +269,10 @@
     "PLTR",
     "ANET",
     "CIEN",
-    "SPOT"
+    "SPOT",
+    "AVGO",
+    "BE",
+    "MPC"
    ],
    "perdidos": [
     "NKE",

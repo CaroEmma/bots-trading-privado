@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "MU",
+  "symbol": "GS",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
   "status": "triggered",
-  "time": "10:55 AM",
-  "bar_start": "10:50",
-  "bar_index": 16,
-  "price": 757.52,
-  "level": 756.06,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 841.09,
+  "level": 839.39,
   "interval": "5m",
   "opening_range": {
-    "high": 756.06,
-    "low": 737.89,
+    "high": 839.39,
+    "low": 830.8,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T17:49:53Z",
-  "reason": "the 10:50 bar closed above the range high"
+  "checked_at": "2026-12-03T18:00:12Z",
+  "reason": "the 10:00 bar closed above the range high"
 }
