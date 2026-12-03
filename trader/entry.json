@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CDNS",
+  "symbol": "APH",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 307.59,
-  "level": 307.25,
+  "time": "11:00 AM",
+  "bar_start": "10:55",
+  "bar_index": 17,
+  "price": 83.32,
+  "level": 83.21,
   "interval": "5m",
   "opening_range": {
-    "high": 307.25,
-    "low": 302.57,
+    "high": 83.21,
+    "low": 82.36,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T16:58:38Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-03T17:08:53Z",
+  "reason": "the 10:55 bar closed above the range high"
 }

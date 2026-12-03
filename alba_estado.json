@@ -66,12 +66,18 @@
    "DE": "omitida: señal vieja (123 min)",
    "XEL": "omitida: señal vieja (128 min)",
    "ASML": "omitida: señal vieja (113 min)",
-   "CDNS": "omitida: señal vieja (113 min)"
+   "CDNS": "omitida: señal vieja (113 min)",
+   "PH": "omitida: señal vieja (133 min)",
+   "C": "omitida: señal vieja (118 min)",
+   "ARM": "omitida: señal vieja (78 min)",
+   "CIEN": "omitida: señal vieja (18 min)",
+   "ZS": "omitida: señal vieja (83 min)",
+   "APH": "omitida: señal vieja (68 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796316932.94859,
+  "ultimo_scan": 1796317547.510666,
   "sombra": {
    "vistos": [
     "AZO",
@@ -287,7 +293,8 @@
     "AKAM",
     "MTZ",
     "URI",
-    "SN"
+    "SN",
+    "P"
    ],
    "ultimo_scan": 1796312953.604027,
    "limitado": 0,

@@ -898,3 +898,9 @@
 {"fecha": "2026-12-03", "hora": "11:55", "simbolo": "XEL", "accion": "omitir", "motivo": "señal vieja (128 min)"}
 {"fecha": "2026-12-03", "hora": "11:55", "simbolo": "ASML", "accion": "omitir", "motivo": "señal vieja (113 min)"}
 {"fecha": "2026-12-03", "hora": "11:55", "simbolo": "CDNS", "accion": "omitir", "motivo": "señal vieja (113 min)"}
+{"fecha": "2026-12-03", "hora": "12:00", "simbolo": "PH", "accion": "omitir", "motivo": "señal vieja (133 min)"}
+{"fecha": "2026-12-03", "hora": "12:00", "simbolo": "C", "accion": "omitir", "motivo": "señal vieja (118 min)"}
+{"fecha": "2026-12-03", "hora": "12:00", "simbolo": "ARM", "accion": "omitir", "motivo": "señal vieja (78 min)"}
+{"fecha": "2026-12-03", "hora": "12:05", "simbolo": "CIEN", "accion": "omitir", "motivo": "señal vieja (18 min)"}
+{"fecha": "2026-12-03", "hora": "12:05", "simbolo": "ZS", "accion": "omitir", "motivo": "señal vieja (83 min)"}
+{"fecha": "2026-12-03", "hora": "12:05", "simbolo": "APH", "accion": "omitir", "motivo": "señal vieja (68 min)"}
