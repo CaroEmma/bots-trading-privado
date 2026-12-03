@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "HD",
+  "symbol": "JCI",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
@@ -8,15 +8,15 @@
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 353.2,
-  "level": 353.16,
+  "price": 146.87,
+  "level": 146.84,
   "interval": "5m",
   "opening_range": {
-    "high": 353.16,
-    "low": 350.5,
+    "high": 146.84,
+    "low": 144.37,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T14:53:58Z",
+  "checked_at": "2026-12-03T15:04:48Z",
   "reason": "the 9:45 bar closed above the range high"
 }
