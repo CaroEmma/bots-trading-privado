@@ -1,0 +1,31 @@
+{
+  "created_by": "trader-budget",
+  "created_at": "2026-12-03T15:31:30Z",
+  "status": "proposed",
+  "paper": true,
+  "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
+  "source": "trader/plan.json (MDLZ orb 2026-12-03)",
+  "orders": [
+    {
+      "symbol": "MDLZ",
+      "side": "buy",
+      "qty": "1",
+      "type": "market",
+      "time_in_force": "day",
+      "order_class": "bracket",
+      "take_profit_limit_price": "67.02",
+      "stop_loss_stop_price": "66.27",
+      "why": "opening-range breakout on MDLZ: 1 shares, bound by your cash after the buffer (1 x 0.34 = $0.34 at the stop)",
+      "plan": {
+        "entry": 66.61,
+        "stop": 66.27,
+        "target": 67.02,
+        "risk_per_share": 0.34,
+        "max_loss": 0.34,
+        "setup": "orb",
+        "entry_time": "10:25 AM",
+        "flat_by": "15:55"
+      }
+    }
+  ]
+}

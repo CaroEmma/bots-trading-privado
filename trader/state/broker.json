@@ -879,6 +879,32 @@
       "qty": "1",
       "price": 71.56,
       "plain": "SELL 1 ASH at 71.56"
+    },
+    {
+      "at": "2026-12-03T10:28-05:00",
+      "date": "2026-12-03",
+      "index": 1,
+      "fingerprint": "e0bdc988d46bf25f",
+      "symbol": "MDLZ",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.34,
+      "stop": 66.27,
+      "plain": "buy 1 MDLZ (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "cc67c31a-206f-415c-8953-5926bfe33fa8",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-03T10:31:32-05:00",
+      "date": "2026-12-03",
+      "status": "filled",
+      "symbol": "MDLZ",
+      "side": "buy",
+      "qty": "1",
+      "price": 66.62,
+      "plain": "BUY 1 MDLZ at 66.62"
     }
   ]
 }

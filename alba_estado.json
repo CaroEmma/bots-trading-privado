@@ -1,8 +1,27 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "MDLZ": {
+   "orden_id": "cc67c31a-206f-415c-8953-5926bfe33fa8",
+   "qty": 1,
+   "entrada": 66.62,
+   "stop": 66.27,
+   "target": 67.02,
+   "fecha": "2026-12-03",
+   "hora": "10:28",
+   "max_loss": 0.34,
+   "tm": {
+    "mc_avg_R": 0.112,
+    "p_target": 0.3257,
+    "p_stop": 0.5844,
+    "hist_disparos": 37,
+    "hist_avg_R": -0.186,
+    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 32.6 % vs stop first 58.4 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-03",
-  "entradas": 0,
+  "entradas": 1,
   "pnl": 0.0,
   "r": 0.0,
   "evaluados": {
@@ -26,12 +45,13 @@
    "WMT": "omitida: budget: No order: one share of WMT costs $126.11, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 126.11). No order.",
    "MCHP": "omitida: timemachine: R promedio simulado -0.053 no es > 0",
    "AMD": "omitida: timemachine: R promedio simulado -0.069 no es > 0",
-   "JMKE": "omitida: señal vieja (36 min)"
+   "JMKE": "omitida: señal vieja (36 min)",
+   "MDLZ": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796311382.720245,
+  "ultimo_scan": 1796311705.624677,
   "sombra": {
    "vistos": [
     "AZO",
@@ -130,7 +150,22 @@
     "IREN",
     "GLW",
     "QBTS",
-    "TER"
+    "TER",
+    "MDLZ",
+    "VLO",
+    "QCOM",
+    "KMB",
+    "VZ",
+    "COHR",
+    "QNT",
+    "RGTI",
+    "PM",
+    "S",
+    "SMMT",
+    "PANW",
+    "CHKP",
+    "HWM",
+    "RIOT"
    ],
    "perdidos": [
     "NKE",
@@ -184,7 +219,7 @@
     "TEM",
     "AKAM"
    ],
-   "ultimo_scan": 0,
+   "ultimo_scan": 1796312022.432523,
    "limitado": 0,
    "errores": 0
   }
