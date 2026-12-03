@@ -979,3 +979,9 @@
 {"fecha": "2026-12-03", "hora": "14:16", "simbolo": "ACN", "accion": "omitir", "motivo": "señal vieja (270 min)"}
 {"fecha": "2026-12-03", "hora": "14:16", "simbolo": "RBRK", "accion": "omitir", "motivo": "señal vieja (260 min)"}
 {"fecha": "2026-12-03", "hora": "14:16", "simbolo": "NEM", "accion": "omitir", "motivo": "señal vieja (255 min)"}
+{"fecha": "2026-12-03", "hora": "14:22", "simbolo": "LIN", "accion": "omitir", "motivo": "señal vieja (276 min)"}
+{"fecha": "2026-12-03", "hora": "14:22", "simbolo": "EQIX", "accion": "omitir", "motivo": "señal vieja (276 min)"}
+{"fecha": "2026-12-03", "hora": "14:22", "simbolo": "HPE", "accion": "omitir", "motivo": "señal vieja (196 min)"}
+{"fecha": "2026-12-03", "hora": "14:28", "simbolo": "BA", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.217 no es > 0", "tm": {"mc_avg_R": -0.217, "p_target": 0.122, "p_stop": 0.5743, "hist_disparos": 35, "hist_avg_R": -0.109, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 18 % (target first 12.2 % vs stop first 57.4 %)."}}
+{"fecha": "2026-12-03", "hora": "14:28", "simbolo": "AXON", "accion": "omitir", "motivo": "señal vieja (127 min)"}
+{"fecha": "2026-12-03", "hora": "14:28", "simbolo": "ENTG", "accion": "omitir", "motivo": "señal vieja (277 min)"}

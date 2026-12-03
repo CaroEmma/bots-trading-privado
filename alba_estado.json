@@ -147,12 +147,18 @@
    "SMCI": "omitida: señal vieja (259 min)",
    "ACN": "omitida: señal vieja (270 min)",
    "RBRK": "omitida: señal vieja (260 min)",
-   "NEM": "omitida: señal vieja (255 min)"
+   "NEM": "omitida: señal vieja (255 min)",
+   "LIN": "omitida: señal vieja (276 min)",
+   "EQIX": "omitida: señal vieja (276 min)",
+   "HPE": "omitida: señal vieja (196 min)",
+   "BA": "omitida: timemachine: R promedio simulado -0.217 no es > 0",
+   "AXON": "omitida: señal vieja (127 min)",
+   "ENTG": "omitida: señal vieja (277 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796325394.773392,
+  "ultimo_scan": 1796326095.906224,
   "sombra": {
    "vistos": [
     "AZO",
@@ -321,7 +327,8 @@
     "GE",
     "INTU",
     "BKNG",
-    "BRK.B"
+    "BRK.B",
+    "BA"
    ],
    "perdidos": [
     "NKE",
@@ -384,7 +391,9 @@
     "FITB",
     "NOC",
     "CRH",
-    "ULTA"
+    "ULTA",
+    "AXON",
+    "ENTG"
    ],
    "ultimo_scan": 1796312953.604027,
    "limitado": 0,
