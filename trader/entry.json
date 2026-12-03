@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "APH",
+  "symbol": "INTC",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
   "status": "triggered",
-  "time": "11:00 AM",
-  "bar_start": "10:55",
-  "bar_index": 17,
-  "price": 83.32,
-  "level": 83.21,
+  "time": "10:20 AM",
+  "bar_start": "10:15",
+  "bar_index": 9,
+  "price": 62.48,
+  "level": 62.39,
   "interval": "5m",
   "opening_range": {
-    "high": 83.21,
-    "low": 82.36,
+    "high": 62.39,
+    "low": 60.95,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T17:08:53Z",
-  "reason": "the 10:55 bar closed above the range high"
+  "checked_at": "2026-12-03T17:19:10Z",
+  "reason": "the 10:15 bar closed above the range high"
 }

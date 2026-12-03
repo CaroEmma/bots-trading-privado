@@ -72,12 +72,18 @@
    "ARM": "omitida: señal vieja (78 min)",
    "CIEN": "omitida: señal vieja (18 min)",
    "ZS": "omitida: señal vieja (83 min)",
-   "APH": "omitida: señal vieja (68 min)"
+   "APH": "omitida: señal vieja (68 min)",
+   "ASTS": "omitida: señal vieja (69 min)",
+   "NKE": "omitida: señal vieja (144 min)",
+   "NXPI": "omitida: señal vieja (134 min)",
+   "ALAB": "omitida: señal vieja (134 min)",
+   "CBRS": "omitida: señal vieja (119 min)",
+   "INTC": "omitida: señal vieja (119 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796317547.510666,
+  "ultimo_scan": 1796318164.416211,
   "sombra": {
    "vistos": [
     "AZO",
