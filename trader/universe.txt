@@ -778,7 +778,7 @@ BMRA|Biomerica, Inc. - Common Stock
 BMRC|Bank of Marin Bancorp - Common Stock
 BMRN|BioMarin Pharmaceutical Inc. - Common Stock
 BMY|Bristol-Myers Squibb Company Common Stock
-BN|Brookfield Corporation Class A Limited Voting Shares
+BN|Brookfield Corporation Ltd. Class A Limited Voting Shares
 BNAI|Brand Engagement Network Inc. - Common Stock
 BNC|BNB Standard Corporation - Common Stock
 BNED|Barnes & Noble Education, Inc Common Stock
@@ -787,7 +787,6 @@ BNKK|Bonk, Inc. - Common Stock
 BNL|Broadstone Net Lease, Inc. Common Stock
 BNR|Burning Rock Biotech Limited - American Depositary Shares
 BNS|Bank Nova Scotia Halifax Pfd 3 Ordinary Shares
-BNT|Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares
 BNTC|Benitec Biopharma Inc. - Common Stock
 BNTX|BioNTech SE - American Depositary Shares
 BNY|The Bank of New York Mellon Corporation Common Stock
@@ -1728,6 +1727,7 @@ ELOG|Eastern International Ltd. - Ordinary Shares
 ELOX|Eloxx Pharmaceuticals, Inc. - Common Stock
 ELPC|Companhia Paranaense de Energia (COPEL) American Depositary Shares (each representing four (4) Common Shares)
 ELPW|Elong Power Holding Limited - Class A Ordinary Shares
+ELRY|Elroy Air, Inc. - Common Stock
 ELS|Equity Lifestyle Properties, Inc. Common Stock
 ELTK|Eltek Ltd. - Ordinary Shares
 ELTX|Elicio Therapeutics, Inc. - Common Stock
@@ -2776,7 +2776,6 @@ IPVV|InterPrivate Investment Partners V, Inc. - Class A Ordinary Shares
 IPW|iPower Inc. - Common Stock
 IPWR|Ideal Power Inc. - Common Stock
 IPX|IperionX Limited - American Depositary Share
-IPXG|Inection Point Acquisition Corp. VII - Class A Ordinary Shares
 IQ|iQIYI, Inc. - American Depositary Shares
 IQI|Invesco Quality Municipal Income Trust Common Stock
 IQMX|IQM Quantum Computers Oyj - American Depositary Shares
@@ -3656,6 +3655,7 @@ NFG|National Fuel Gas Company Common Stock
 NFGC|New Found Gold Corp Common Shares
 NFJ|Virtus Dividend, Interest & Premium Strategy Fund Common Shares of Beneficial Interest
 NFLX|Netflix, Inc. - Common Stock
+NG|NovaGold Corp Voting Common Stock
 NGEN|NervGen Pharma Corp. - Common stock
 NGG|National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares
 NGL|NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests
@@ -3810,7 +3810,7 @@ NVCT|Nuvectis Pharma, Inc. - Common Stock
 NVDA|NVIDIA Corporation - Common Stock
 NVEC|NVE Corporation - Common Stock
 NVG|Nuveen AMT-Free Municipal Credit Income Fund
-NVGS|Navigator Holdings Ltd. Ordinary Shares (Marshall Islands)
+NVGS|Navigator Gas plc Ordinary Shares
 NVMI|Nova Ltd. - Ordinary Shares
 NVNO|enVVeno Medical Corporation - Common Stock
 NVO|Novo Nordisk A/S Common Stock
@@ -4078,6 +4078,7 @@ PBLS|Parabilis Medicines, Inc. - Common Stock
 PBM|Psyence Biomedical Ltd. - Common Shares
 PBR|Petroleo Brasileiro S.A. Petrobras ADS
 PBR.A|Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares
+PBT|PBT Land and Minerals, Inc. Class A Common Stock
 PBYI|Puma Biotechnology Inc - Common Stock
 PC|Premium Catering (Holdings) Limited - Ordinary Shares
 PCAP|ProCap Acquisition Corp - Class A Ordinary Shares
@@ -4831,7 +4832,6 @@ SLBT|SL Science Holding Limited - Ordinary Shares
 SLDB|Solid Biosciences Inc. - Common Stock
 SLDE|Slide Insurance Holdings, Inc. - Common Stock
 SLDP|Solid Power, Inc. - Class A Common Stock
-SLE|Super League Enterprise, Inc. - Common Stock
 SLF|Sun Life Financial Inc. Common Stock
 SLG|SL Green Realty Corp Common Stock
 SLGB|Smart Logistics Global Limited - Class A Ordinary Shares
@@ -5043,6 +5043,7 @@ SUNB|Sunbelt Rentals Holdings, Inc. Common Stock
 SUNC|SunocoCorp LLC Common Units, representing limited liability company interests
 SUNE|SUNation Energy, Inc. - Common Stock
 SUNS|Sunrise Realty Trust, Inc. - Common Stock
+SUPA|Superplanet, Inc. - Common Stock
 SUPN|Supernus, Inc. - Common Stock
 SUPV|Grupo Supervielle S.A. American Depositary Shares each Representing five Class B shares
 SUPX|SuperX AI Technology Limited - Ordinary Shares
@@ -5144,7 +5145,6 @@ TDY|Teledyne Technologies Incorporated Common Stock
 TE|T1 Energy Inc. Common Stock
 TEAD|Teads Holding Co. - Common Stock
 TEAM|Atlassian Corporation - Class A Common Stock
-TECH|Bio-Techne Corp - Common Stock
 TECK|Teck Resources Ltd Ordinary Shares
 TECX|Tectonic Therapeutic, Inc. - Common Stock
 TEI|Templeton Emerging Markets Income Fund, Inc. Common Stock

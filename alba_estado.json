@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "AZO": "omitida: budget: No order: one share of AZO costs $3,168.85, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 3168.85). No order",
+   "CSCO": "omitida: timemachine: R promedio simulado -0.096 no es > 0",
+   "HD": "omitida: budget: No order: one share of HD costs $353.85, more than your cash limit (cash $592.91 in trader/portfolio.json minus the $500 buffer = $92.91 / 353.85). No order."
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1796309451.044637,
+  "sombra": {
+   "vistos": [
+    "AZO",
+    "CSCO",
+    "HD",
+    "TSLA",
+    "ONON",
+    "ECL",
+    "IBN",
+    "UPS",
+    "FER",
+    "GRFS",
+    "ITW",
+    "ALLE",
+    "REF",
+    "ABNB",
+    "AZN"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }
