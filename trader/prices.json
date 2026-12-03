@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T15:15:31Z",
+  "as_of": "2026-12-03T15:20:55Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -25,7 +25,7 @@
     "SO": 94.77,
     "CME": 307.17,
     "BSX": 42.585,
-    "WMT": 131.32,
+    "WMT": 125.83,
     "ENB": 46.41,
     "LNG": 296.49,
     "TTWO": 240.878,
@@ -206,10 +206,10 @@
       "fetched": "2026-11-23T18:27:34Z"
     },
     "WMT": {
-      "prev_close": 129.58,
-      "time": "2026-11-24T14:59:32Z",
+      "prev_close": 126.64,
+      "time": "2026-12-03T15:20:53Z",
       "source": "yahoo",
-      "fetched": "2026-11-24T14:59:33Z"
+      "fetched": "2026-12-03T15:20:55Z"
     },
     "ENB": {
       "prev_close": 46.24,
