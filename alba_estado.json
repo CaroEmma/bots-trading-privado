@@ -54,12 +54,18 @@
    "VLO": "omitida: señal vieja (67 min)",
    "MCK": "omitida: señal vieja (88 min)",
    "CRWD": "omitida: señal vieja (58 min)",
-   "NTAP": "omitida: señal vieja (48 min)"
+   "NTAP": "omitida: señal vieja (48 min)",
+   "ABNB": "omitida: señal vieja (113 min)",
+   "T": "omitida: señal vieja (93 min)",
+   "TMO": "omitida: señal vieja (88 min)",
+   "DDOG": "omitida: timemachine: R promedio simulado -0.017 no es > 0",
+   "COST": "omitida: señal vieja (118 min)",
+   "WMB": "omitida: señal vieja (103 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796315696.564751,
+  "ultimo_scan": 1796316309.972843,
   "sombra": {
    "vistos": [
     "AZO",
@@ -214,7 +220,11 @@
     "FFIV",
     "HPE",
     "LNG",
-    "MA"
+    "MA",
+    "DDOG",
+    "UNP",
+    "NU",
+    "PLTR"
    ],
    "perdidos": [
     "NKE",
@@ -267,7 +277,9 @@
     "LSCC",
     "TEM",
     "AKAM",
-    "MTZ"
+    "MTZ",
+    "URI",
+    "SN"
    ],
    "ultimo_scan": 1796312953.604027,
    "limitado": 0,
