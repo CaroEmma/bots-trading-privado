@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-03T20:15:19Z",
+  "created_at": "2026-12-03T20:27:25Z",
   "mode": "orb",
-  "as_of": "2026-12-03 15:15 ET",
+  "as_of": "2026-12-03 15:27 ET",
   "universe": 5914,
-  "scanned": 930,
+  "scanned": 914,
   "failed": 0,
-  "unconfirmed": 645,
+  "unconfirmed": 630,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -613,19 +613,6 @@
       "or_high": 141.07,
       "or_low": 138.51,
       "pct_over": 0.22
-    },
-    {
-      "symbol": "TEM",
-      "setups": [
-        "orb"
-      ],
-      "price": 64.3,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 63.36,
-      "or_low": 61.86,
-      "pct_over": 1.48
     },
     {
       "symbol": "TXN",
@@ -1564,19 +1551,6 @@
       "pct_over": 0.13
     },
     {
-      "symbol": "MTZ",
-      "setups": [
-        "orb"
-      ],
-      "price": 197.52,
-      "at": "10:50 AM",
-      "bar_start": "10:45",
-      "bar_index": 15,
-      "or_high": 197.43,
-      "or_low": 190.38,
-      "pct_over": 0.05
-    },
-    {
       "symbol": "NET",
       "setups": [
         "orb"
@@ -1601,6 +1575,19 @@
       "or_high": 172.35,
       "or_low": 168.6,
       "pct_over": 0.08
+    },
+    {
+      "symbol": "FIX",
+      "setups": [
+        "orb"
+      ],
+      "price": 1264.16,
+      "at": "10:55 AM",
+      "bar_start": "10:50",
+      "bar_index": 16,
+      "or_high": 1263.38,
+      "or_low": 1249.6,
+      "pct_over": 0.06
     },
     {
       "symbol": "MU",
@@ -2173,6 +2160,32 @@
       "or_high": 78.04,
       "or_low": 75.32,
       "pct_over": 0.01
+    },
+    {
+      "symbol": "BABA",
+      "setups": [
+        "orb"
+      ],
+      "price": 87.32,
+      "at": "3:25 PM",
+      "bar_start": "15:20",
+      "bar_index": 70,
+      "or_high": 87.3,
+      "or_low": 86.31,
+      "pct_over": 0.02
+    },
+    {
+      "symbol": "REGN",
+      "setups": [
+        "orb"
+      ],
+      "price": 1000.34,
+      "at": "3:25 PM",
+      "bar_start": "15:20",
+      "bar_index": 70,
+      "or_high": 999.0,
+      "or_low": 985.01,
+      "pct_over": 0.13
     }
   ]
 }

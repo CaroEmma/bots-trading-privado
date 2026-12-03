@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "COIN",
+  "symbol": "NTSK",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
   "status": "triggered",
-  "time": "11:00 AM",
-  "bar_start": "10:55",
-  "bar_index": 17,
-  "price": 100.6,
-  "level": 99.79,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 36.04,
+  "level": 35.7,
   "interval": "5m",
   "opening_range": {
-    "high": 99.79,
-    "low": 95.43,
+    "high": 35.7,
+    "low": 31.51,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T20:19:11Z",
-  "reason": "the 10:55 bar closed above the range high"
+  "checked_at": "2026-12-03T20:31:19Z",
+  "reason": "the 9:45 bar closed above the range high"
 }

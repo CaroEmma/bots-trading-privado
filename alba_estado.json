@@ -177,12 +177,18 @@
    "CLS": "omitida: señal vieja (248 min)",
    "XYZ": "omitida: timemachine: R promedio simulado -0.012 no es > 0",
    "RF": "omitida: señal vieja (234 min)",
-   "COIN": "omitida: señal vieja (259 min)"
+   "COIN": "omitida: señal vieja (259 min)",
+   "NBIS": "omitida: señal vieja (330 min)",
+   "WULF": "omitida: señal vieja (305 min)",
+   "IREN": "omitida: señal vieja (305 min)",
+   "BABA": "omitida: timemachine: R promedio simulado -0.097 no es > 0",
+   "REGN": "omitida: timemachine: R promedio simulado -0.015 no es > 0",
+   "NTSK": "omitida: señal vieja (341 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796328919.025194,
+  "ultimo_scan": 1796329627.628209,
   "sombra": {
    "vistos": [
     "AZO",
@@ -355,7 +361,9 @@
     "BA",
     "RTX",
     "HSY",
-    "XYZ"
+    "XYZ",
+    "BABA",
+    "REGN"
    ],
    "perdidos": [
     "NKE",
