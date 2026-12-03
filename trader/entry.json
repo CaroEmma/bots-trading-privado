@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SPOT",
+  "symbol": "KLAC",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
   "status": "triggered",
-  "time": "12:20 PM",
-  "bar_start": "12:15",
-  "bar_index": 33,
-  "price": 630.31,
-  "level": 629.33,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 151.14,
+  "level": 150.87,
   "interval": "5m",
   "opening_range": {
-    "high": 629.33,
-    "low": 618.26,
+    "high": 150.87,
+    "low": 147.98,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T17:29:26Z",
-  "reason": "the 12:15 bar closed above the range high"
+  "checked_at": "2026-12-03T17:39:40Z",
+  "reason": "the 9:55 bar closed above the range high"
 }

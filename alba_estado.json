@@ -84,12 +84,18 @@
    "GMAB": "omitida: señal vieja (144 min)",
    "ORLY": "omitida: señal vieja (139 min)",
    "CRCL": "omitida: señal vieja (84 min)",
-   "SPOT": "omitida: timemachine: R promedio simulado -0.011 no es > 0"
+   "SPOT": "omitida: timemachine: R promedio simulado -0.011 no es > 0",
+   "PYPL": "omitida: señal vieja (159 min)",
+   "LITE": "omitida: señal vieja (134 min)",
+   "UNP": "omitida: señal vieja (49 min)",
+   "IBM": "omitida: señal vieja (164 min)",
+   "NOK": "omitida: señal vieja (164 min)",
+   "KLAC": "omitida: señal vieja (159 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796318781.649296,
+  "ultimo_scan": 1796319395.100186,
   "sombra": {
    "vistos": [
     "AZO",
