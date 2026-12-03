@@ -187,7 +187,7 @@
   },
   "universo": true,
   "sesion": true,
-  "informe": false,
+  "informe": true,
   "ultimo_scan": 1796329627.628209,
   "sombra": {
    "vistos": [
@@ -436,6 +436,7 @@
    "ultimo_scan": 1796312953.604027,
    "limitado": 0,
    "errores": 0
-  }
+  },
+  "sombra_resuelto": true
  }
 }
