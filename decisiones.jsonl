@@ -964,3 +964,6 @@
 {"fecha": "2026-12-03", "hora": "13:48", "simbolo": "BRK.B", "accion": "omitir", "motivo": "exit: ader/plan.json.\nNext: /trader-timemachine replays it, then /trader-budget sizes it to your max loss. Nothing was placed."}
 {"fecha": "2026-12-03", "hora": "13:48", "simbolo": "URI", "accion": "omitir", "motivo": "señal vieja (241 min)"}
 {"fecha": "2026-12-03", "hora": "13:48", "simbolo": "WELL", "accion": "omitir", "motivo": "señal vieja (241 min)"}
+{"fecha": "2026-12-03", "hora": "13:53", "simbolo": "ULTA", "accion": "omitir", "motivo": "señal vieja (226 min)"}
+{"fecha": "2026-12-03", "hora": "13:53", "simbolo": "VST", "accion": "omitir", "motivo": "señal vieja (171 min)"}
+{"fecha": "2026-12-03", "hora": "13:53", "simbolo": "IONQ", "accion": "omitir", "motivo": "señal vieja (231 min)"}

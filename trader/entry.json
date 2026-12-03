@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "WELL",
+  "symbol": "IONQ",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 247.41,
-  "level": 246.63,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 32.53,
+  "level": 32.43,
   "interval": "5m",
   "opening_range": {
-    "high": 246.63,
-    "low": 242.22,
+    "high": 32.43,
+    "low": 30.41,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T18:51:35Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-03T18:56:46Z",
+  "reason": "the 10:00 bar closed above the range high"
 }
