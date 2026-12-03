@@ -153,12 +153,18 @@
    "HPE": "omitida: señal vieja (196 min)",
    "BA": "omitida: timemachine: R promedio simulado -0.217 no es > 0",
    "AXON": "omitida: señal vieja (127 min)",
-   "ENTG": "omitida: señal vieja (277 min)"
+   "ENTG": "omitida: señal vieja (277 min)",
+   "ON": "omitida: señal vieja (257 min)",
+   "AAL": "omitida: señal vieja (282 min)",
+   "AAOI": "omitida: señal vieja (272 min)",
+   "WDC": "omitida: señal vieja (218 min)",
+   "CRS": "omitida: señal vieja (288 min)",
+   "CRM": "omitida: señal vieja (243 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796326095.906224,
+  "ultimo_scan": 1796326800.032316,
   "sombra": {
    "vistos": [
     "AZO",

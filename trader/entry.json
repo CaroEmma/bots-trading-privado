@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ENTG",
+  "symbol": "CRM",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 158.74,
-  "level": 158.12,
+  "time": "10:40 AM",
+  "bar_start": "10:35",
+  "bar_index": 13,
+  "price": 174.21,
+  "level": 173.25,
   "interval": "5m",
   "opening_range": {
-    "high": 158.12,
-    "low": 155.48,
+    "high": 173.25,
+    "low": 167.88,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T19:32:06Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-03T19:43:48Z",
+  "reason": "the 10:35 bar closed above the range high"
 }

@@ -985,3 +985,9 @@
 {"fecha": "2026-12-03", "hora": "14:28", "simbolo": "BA", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.217 no es > 0", "tm": {"mc_avg_R": -0.217, "p_target": 0.122, "p_stop": 0.5743, "hist_disparos": 35, "hist_avg_R": -0.109, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 18 % (target first 12.2 % vs stop first 57.4 %)."}}
 {"fecha": "2026-12-03", "hora": "14:28", "simbolo": "AXON", "accion": "omitir", "motivo": "señal vieja (127 min)"}
 {"fecha": "2026-12-03", "hora": "14:28", "simbolo": "ENTG", "accion": "omitir", "motivo": "señal vieja (277 min)"}
+{"fecha": "2026-12-03", "hora": "14:34", "simbolo": "ON", "accion": "omitir", "motivo": "señal vieja (257 min)"}
+{"fecha": "2026-12-03", "hora": "14:34", "simbolo": "AAL", "accion": "omitir", "motivo": "señal vieja (282 min)"}
+{"fecha": "2026-12-03", "hora": "14:34", "simbolo": "AAOI", "accion": "omitir", "motivo": "señal vieja (272 min)"}
+{"fecha": "2026-12-03", "hora": "14:40", "simbolo": "WDC", "accion": "omitir", "motivo": "señal vieja (218 min)"}
+{"fecha": "2026-12-03", "hora": "14:40", "simbolo": "CRS", "accion": "omitir", "motivo": "señal vieja (288 min)"}
+{"fecha": "2026-12-03", "hora": "14:40", "simbolo": "CRM", "accion": "omitir", "motivo": "señal vieja (243 min)"}
