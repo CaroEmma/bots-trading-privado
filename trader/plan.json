@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "SPOT",
+  "side": "buy",
+  "date": "2026-12-03",
+  "setup": "orb",
+  "entry": 630.31,
+  "entry_time": "12:20 PM",
+  "entry_bar": 33,
+  "interval": "5m",
+  "opening_range": {
+    "high": 629.33,
+    "low": 618.26,
+    "minutes": 15
+  },
+  "stop": 623.79,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 643.35,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 6.52,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($629.33 + $618.26) / 2 = $623.795, rounded down",
+  "created_at": "2026-12-03T17:29:26Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

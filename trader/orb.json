@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-03T17:16:04Z",
+  "created_at": "2026-12-03T17:26:21Z",
   "mode": "orb",
-  "as_of": "2026-12-03 12:16 ET",
+  "as_of": "2026-12-03 12:26 ET",
   "universe": 5914,
-  "scanned": 1434,
+  "scanned": 1401,
   "failed": 0,
-  "unconfirmed": 1025,
+  "unconfirmed": 996,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -745,19 +745,6 @@
       "pct_over": 0.37
     },
     {
-      "symbol": "STM",
-      "setups": [
-        "orb"
-      ],
-      "price": 43.4,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 43.31,
-      "or_low": 42.88,
-      "pct_over": 0.22
-    },
-    {
       "symbol": "TENB",
       "setups": [
         "orb"
@@ -1135,6 +1122,19 @@
       "pct_over": 0.05
     },
     {
+      "symbol": "ORLY",
+      "setups": [
+        "orb"
+      ],
+      "price": 92.49,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 92.46,
+      "or_low": 92.0,
+      "pct_over": 0.03
+    },
+    {
       "symbol": "PG",
       "setups": [
         "orb"
@@ -1250,19 +1250,6 @@
       "or_high": 62.39,
       "or_low": 60.95,
       "pct_over": 0.14
-    },
-    {
-      "symbol": "IREN",
-      "setups": [
-        "orb"
-      ],
-      "price": 16.36,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 16.21,
-      "or_low": 15.62,
-      "pct_over": 0.96
     },
     {
       "symbol": "LITE",
@@ -1419,6 +1406,19 @@
       "or_high": 356.4,
       "or_low": 350.52,
       "pct_over": 0.08
+    },
+    {
+      "symbol": "HWM",
+      "setups": [
+        "orb"
+      ],
+      "price": 230.68,
+      "at": "10:30 AM",
+      "bar_start": "10:25",
+      "bar_index": 11,
+      "or_high": 229.89,
+      "or_low": 227.36,
+      "pct_over": 0.34
     },
     {
       "symbol": "PANW",
@@ -1850,19 +1850,6 @@
       "pct_over": 0.25
     },
     {
-      "symbol": "SN",
-      "setups": [
-        "orb"
-      ],
-      "price": 255.62,
-      "at": "11:05 AM",
-      "bar_start": "11:00",
-      "bar_index": 18,
-      "or_high": 255.0,
-      "or_low": 251.27,
-      "pct_over": 0.24
-    },
-    {
       "symbol": "SPCX",
       "setups": [
         "orb"
@@ -2069,6 +2056,19 @@
       "or_high": 302.47,
       "or_low": 294.53,
       "pct_over": 0.07
+    },
+    {
+      "symbol": "SPOT",
+      "setups": [
+        "orb"
+      ],
+      "price": 630.31,
+      "at": "12:20 PM",
+      "bar_start": "12:15",
+      "bar_index": 33,
+      "or_high": 629.33,
+      "or_low": 618.26,
+      "pct_over": 0.16
     }
   ]
 }

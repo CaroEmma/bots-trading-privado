@@ -78,12 +78,18 @@
    "NXPI": "omitida: señal vieja (134 min)",
    "ALAB": "omitida: señal vieja (134 min)",
    "CBRS": "omitida: señal vieja (119 min)",
-   "INTC": "omitida: señal vieja (119 min)"
+   "INTC": "omitida: señal vieja (119 min)",
+   "TXN": "omitida: señal vieja (149 min)",
+   "TT": "omitida: señal vieja (154 min)",
+   "GMAB": "omitida: señal vieja (144 min)",
+   "ORLY": "omitida: señal vieja (139 min)",
+   "CRCL": "omitida: señal vieja (84 min)",
+   "SPOT": "omitida: timemachine: R promedio simulado -0.011 no es > 0"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796318164.416211,
+  "ultimo_scan": 1796318781.649296,
   "sombra": {
    "vistos": [
     "AZO",
@@ -244,7 +250,8 @@
     "NU",
     "PLTR",
     "ANET",
-    "CIEN"
+    "CIEN",
+    "SPOT"
    ],
    "perdidos": [
     "NKE",
@@ -300,7 +307,8 @@
     "MTZ",
     "URI",
     "SN",
-    "P"
+    "P",
+    "ORLY"
    ],
    "ultimo_scan": 1796312953.604027,
    "limitado": 0,
