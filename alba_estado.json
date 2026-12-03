@@ -90,12 +90,18 @@
    "UNP": "omitida: señal vieja (49 min)",
    "IBM": "omitida: señal vieja (164 min)",
    "NOK": "omitida: señal vieja (164 min)",
-   "KLAC": "omitida: señal vieja (159 min)"
+   "KLAC": "omitida: señal vieja (159 min)",
+   "FCX": "omitida: señal vieja (159 min)",
+   "LMT": "omitida: señal vieja (159 min)",
+   "SMMT": "omitida: señal vieja (134 min)",
+   "SHOP": "omitida: señal vieja (114 min)",
+   "DG": "omitida: señal vieja (164 min)",
+   "MU": "omitida: señal vieja (114 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796319395.100186,
+  "ultimo_scan": 1796320008.079209,
   "sombra": {
    "vistos": [
     "AZO",
@@ -314,7 +320,9 @@
     "URI",
     "SN",
     "P",
-    "ORLY"
+    "ORLY",
+    "ON",
+    "MLM"
    ],
    "ultimo_scan": 1796312953.604027,
    "limitado": 0,
