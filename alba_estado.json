@@ -141,12 +141,18 @@
    "HWM": "omitida: señal vieja (212 min)",
    "SNDK": "omitida: señal vieja (248 min)",
    "SKHY": "omitida: señal vieja (228 min)",
-   "ADI": "omitida: señal vieja (253 min)"
+   "ADI": "omitida: señal vieja (253 min)",
+   "NVDA": "omitida: señal vieja (199 min)",
+   "FFIV": "omitida: señal vieja (184 min)",
+   "SMCI": "omitida: señal vieja (259 min)",
+   "ACN": "omitida: señal vieja (270 min)",
+   "RBRK": "omitida: señal vieja (260 min)",
+   "NEM": "omitida: señal vieja (255 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796324695.068149,
+  "ultimo_scan": 1796325394.773392,
   "sombra": {
    "vistos": [
     "AZO",
