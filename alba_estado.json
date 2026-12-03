@@ -171,12 +171,18 @@
    "RKLB": "omitida: señal vieja (296 min)",
    "HSY": "omitida: budget: No order: one share of HSY costs $176.16, more than your cash limit (cash $592.56 in trader/portfolio.json minus the $500 buffer = $92.56 / 176.16). No order.",
    "DOCU": "omitida: señal vieja (162 min)",
-   "CAH": "omitida: señal vieja (317 min)"
+   "CAH": "omitida: señal vieja (317 min)",
+   "FIX": "omitida: señal vieja (258 min)",
+   "KR": "omitida: señal vieja (323 min)",
+   "CLS": "omitida: señal vieja (248 min)",
+   "XYZ": "omitida: timemachine: R promedio simulado -0.012 no es > 0",
+   "RF": "omitida: señal vieja (234 min)",
+   "COIN": "omitida: señal vieja (259 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796328210.70197,
+  "ultimo_scan": 1796328919.025194,
   "sombra": {
    "vistos": [
     "AZO",
@@ -348,7 +354,8 @@
     "BRK.B",
     "BA",
     "RTX",
-    "HSY"
+    "HSY",
+    "XYZ"
    ],
    "perdidos": [
     "NKE",
@@ -414,7 +421,9 @@
     "ULTA",
     "AXON",
     "ENTG",
-    "DOCU"
+    "DOCU",
+    "FIX",
+    "RF"
    ],
    "ultimo_scan": 1796312953.604027,
    "limitado": 0,
