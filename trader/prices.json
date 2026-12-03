@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T15:31:30Z",
+  "as_of": "2026-12-03T16:01:40Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -71,7 +71,8 @@
     "TSLA": 425.372,
     "PG": 173.97,
     "MCD": 277.58,
-    "MDLZ": 66.61
+    "MDLZ": 66.61,
+    "STX": 589.835
   },
   "detail": {
     "SPCX": {
@@ -487,6 +488,12 @@
       "time": "2026-12-03T15:31:26Z",
       "source": "yahoo",
       "fetched": "2026-12-03T15:31:30Z"
+    },
+    "STX": {
+      "prev_close": 577.38,
+      "time": "2026-12-03T16:01:39Z",
+      "source": "yahoo",
+      "fetched": "2026-12-03T16:01:40Z"
     }
   }
 }

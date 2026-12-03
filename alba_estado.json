@@ -30,12 +30,18 @@
    "MDLZ": "COMPRADA",
    "PM": "omitida: señal vieja (26 min)",
    "QCOM": "omitida: señal vieja (31 min)",
-   "S": "omitida: señal vieja (26 min)"
+   "S": "omitida: señal vieja (26 min)",
+   "STX": "omitida: budget: No order: one share of STX costs $589.84, more than your cash limit (cash $592.56 in trader/portfolio.json minus the $500 buffer = $92.56 / 589.84). No order.",
+   "OKTA": "omitida: señal vieja (16 min)",
+   "UPS": "omitida: señal vieja (71 min)",
+   "MSTR": "omitida: timemachine: R promedio simulado -0.12 no es > 0",
+   "CAT": "omitida: señal vieja (66 min)",
+   "ICE": "omitida: señal vieja (56 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796313201.366224,
+  "ultimo_scan": 1796313826.139014,
   "sombra": {
    "vistos": [
     "AZO",
@@ -166,7 +172,15 @@
     "ANT",
     "NTAP",
     "VRT",
-    "NET"
+    "NET",
+    "STX",
+    "SHOP",
+    "MU",
+    "NVDA",
+    "MSTR",
+    "APH",
+    "MARA",
+    "COIN"
    ],
    "perdidos": [
     "NKE",
