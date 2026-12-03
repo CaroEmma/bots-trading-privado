@@ -36,12 +36,18 @@
    "UPS": "omitida: señal vieja (71 min)",
    "MSTR": "omitida: timemachine: R promedio simulado -0.12 no es > 0",
    "CAT": "omitida: señal vieja (66 min)",
-   "ICE": "omitida: señal vieja (56 min)"
+   "ICE": "omitida: señal vieja (56 min)",
+   "GOOGL": "omitida: timemachine: R promedio simulado -0.109 no es > 0",
+   "GOOG": "omitida: timemachine: R promedio simulado -0.127 no es > 0",
+   "TSM": "omitida: señal vieja (37 min)",
+   "DELL": "omitida: timemachine: R promedio simulado -0.099 no es > 0",
+   "SNPS": "omitida: señal vieja (72 min)",
+   "KMB": "omitida: señal vieja (52 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796313826.139014,
+  "ultimo_scan": 1796314454.640243,
   "sombra": {
    "vistos": [
     "AZO",
@@ -180,7 +186,21 @@
     "MSTR",
     "APH",
     "MARA",
-    "COIN"
+    "COIN",
+    "GOOGL",
+    "GOOG",
+    "ASTS",
+    "CRCL",
+    "SPCX",
+    "MS",
+    "VST",
+    "WDC",
+    "CLS",
+    "DELL",
+    "JPM",
+    "AMZN",
+    "FFIV",
+    "HPE"
    ],
    "perdidos": [
     "NKE",
