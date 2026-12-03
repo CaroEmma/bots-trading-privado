@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "JCI",
+  "symbol": "CMI",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 146.87,
-  "level": 146.84,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 459.51,
+  "level": 459.31,
   "interval": "5m",
   "opening_range": {
-    "high": 146.84,
-    "low": 144.37,
+    "high": 459.31,
+    "low": 452.5,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T15:04:48Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-03T15:15:31Z",
+  "reason": "the 9:50 bar closed above the range high"
 }
