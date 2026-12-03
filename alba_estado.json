@@ -108,12 +108,18 @@
    "TJX": "omitida: señal vieja (195 min)",
    "INTU": "omitida: timemachine: R promedio simulado -0.023 no es > 0",
    "HOOD": "omitida: señal vieja (195 min)",
-   "SPCX": "omitida: señal vieja (125 min)"
+   "SPCX": "omitida: señal vieja (125 min)",
+   "MDB": "omitida: señal vieja (200 min)",
+   "TEAM": "omitida: señal vieja (200 min)",
+   "APLD": "omitida: señal vieja (190 min)",
+   "SBUX": "omitida: señal vieja (210 min)",
+   "ARGX": "omitida: señal vieja (190 min)",
+   "KO": "omitida: señal vieja (210 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796321243.71927,
+  "ultimo_scan": 1796321860.016438,
   "sombra": {
    "vistos": [
     "AZO",
