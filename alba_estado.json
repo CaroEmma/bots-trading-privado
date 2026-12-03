@@ -48,12 +48,18 @@
    "V": "omitida: señal vieja (77 min)",
    "LNG": "omitida: timemachine: R promedio simulado -0.016 no es > 0",
    "MTZ": "omitida: señal vieja (37 min)",
-   "WFC": "omitida: señal vieja (82 min)"
+   "WFC": "omitida: señal vieja (82 min)",
+   "MA": "omitida: budget: No order: one share of MA costs $664.92, more than your cash limit (cash $592.56 in trader/portfolio.json minus the $500 buffer = $92.56 / 664.92). No order.",
+   "JPM": "omitida: señal vieja (22 min)",
+   "VLO": "omitida: señal vieja (67 min)",
+   "MCK": "omitida: señal vieja (88 min)",
+   "CRWD": "omitida: señal vieja (58 min)",
+   "NTAP": "omitida: señal vieja (48 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796315075.505421,
+  "ultimo_scan": 1796315696.564751,
   "sombra": {
    "vistos": [
     "AZO",
@@ -207,7 +213,8 @@
     "AMZN",
     "FFIV",
     "HPE",
-    "LNG"
+    "LNG",
+    "MA"
    ],
    "perdidos": [
     "NKE",
