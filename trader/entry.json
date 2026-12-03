@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "WMB",
+  "symbol": "CDNS",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
@@ -8,15 +8,15 @@
   "time": "10:05 AM",
   "bar_start": "10:00",
   "bar_index": 6,
-  "price": 74.69,
-  "level": 74.61,
+  "price": 307.59,
+  "level": 307.25,
   "interval": "5m",
   "opening_range": {
-    "high": 74.61,
-    "low": 73.36,
+    "high": 307.25,
+    "low": 302.57,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T16:48:17Z",
+  "checked_at": "2026-12-03T16:58:38Z",
   "reason": "the 10:00 bar closed above the range high"
 }

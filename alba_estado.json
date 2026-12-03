@@ -60,12 +60,18 @@
    "TMO": "omitida: señal vieja (88 min)",
    "DDOG": "omitida: timemachine: R promedio simulado -0.017 no es > 0",
    "COST": "omitida: señal vieja (118 min)",
-   "WMB": "omitida: señal vieja (103 min)"
+   "WMB": "omitida: señal vieja (103 min)",
+   "ANET": "omitida: timemachine: R promedio simulado 0.0 no es > 0",
+   "AZN": "omitida: señal vieja (123 min)",
+   "DE": "omitida: señal vieja (123 min)",
+   "XEL": "omitida: señal vieja (128 min)",
+   "ASML": "omitida: señal vieja (113 min)",
+   "CDNS": "omitida: señal vieja (113 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796316309.972843,
+  "ultimo_scan": 1796316932.94859,
   "sombra": {
    "vistos": [
     "AZO",
@@ -224,7 +230,9 @@
     "DDOG",
     "UNP",
     "NU",
-    "PLTR"
+    "PLTR",
+    "ANET",
+    "CIEN"
    ],
    "perdidos": [
     "NKE",
