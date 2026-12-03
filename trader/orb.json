@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-03T18:38:11Z",
+  "created_at": "2026-12-03T18:48:29Z",
   "mode": "orb",
-  "as_of": "2026-12-03 13:38 ET",
+  "as_of": "2026-12-03 13:48 ET",
   "universe": 5914,
-  "scanned": 1151,
+  "scanned": 1124,
   "failed": 0,
-  "unconfirmed": 814,
+  "unconfirmed": 799,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -886,19 +886,6 @@
       "or_high": 129.93,
       "or_low": 126.71,
       "pct_over": 0.19
-    },
-    {
-      "symbol": "FCX",
-      "setups": [
-        "orb"
-      ],
-      "price": 54.35,
-      "at": "10:05 AM",
-      "bar_start": "10:00",
-      "bar_index": 6,
-      "or_high": 54.26,
-      "or_low": 53.28,
-      "pct_over": 0.18
     },
     {
       "symbol": "GS",
@@ -2107,6 +2094,32 @@
       "bar_index": 42,
       "or_high": 271.98,
       "or_low": 265.06,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "BKNG",
+      "setups": [
+        "orb"
+      ],
+      "price": 148.62,
+      "at": "1:40 PM",
+      "bar_start": "13:35",
+      "bar_index": 49,
+      "or_high": 148.62,
+      "or_low": 146.89,
+      "pct_over": 0.0
+    },
+    {
+      "symbol": "BRK.B",
+      "setups": [
+        "orb"
+      ],
+      "price": 573.36,
+      "at": "1:45 PM",
+      "bar_start": "13:40",
+      "bar_index": 50,
+      "or_high": 573.3,
+      "or_low": 569.5,
       "pct_over": 0.01
     }
   ]

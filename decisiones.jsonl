@@ -958,3 +958,9 @@
 {"fecha": "2026-12-03", "hora": "13:38", "simbolo": "MS", "accion": "omitir", "motivo": "señal vieja (156 min)"}
 {"fecha": "2026-12-03", "hora": "13:38", "simbolo": "AXP", "accion": "omitir", "motivo": "señal vieja (226 min)"}
 {"fecha": "2026-12-03", "hora": "13:38", "simbolo": "SOFI", "accion": "omitir", "motivo": "señal vieja (226 min)"}
+{"fecha": "2026-12-03", "hora": "13:43", "simbolo": "BKNG", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.192 no es > 0", "tm": {"mc_avg_R": -0.192, "p_target": 0.1161, "p_stop": 0.5637, "hist_disparos": 26, "hist_avg_R": -0.111, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 17 % (target first 11.6 % vs stop first 56.4 %)."}}
+{"fecha": "2026-12-03", "hora": "13:43", "simbolo": "BIIB", "accion": "omitir", "motivo": "señal vieja (216 min)"}
+{"fecha": "2026-12-03", "hora": "13:43", "simbolo": "ETN", "accion": "omitir", "motivo": "señal vieja (231 min)"}
+{"fecha": "2026-12-03", "hora": "13:48", "simbolo": "BRK.B", "accion": "omitir", "motivo": "exit: ader/plan.json.\nNext: /trader-timemachine replays it, then /trader-budget sizes it to your max loss. Nothing was placed."}
+{"fecha": "2026-12-03", "hora": "13:48", "simbolo": "URI", "accion": "omitir", "motivo": "señal vieja (241 min)"}
+{"fecha": "2026-12-03", "hora": "13:48", "simbolo": "WELL", "accion": "omitir", "motivo": "señal vieja (241 min)"}
