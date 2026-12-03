@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "KMB",
+  "symbol": "WFC",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-03",
   "status": "triggered",
-  "time": "10:25 AM",
-  "bar_start": "10:20",
-  "bar_index": 10,
-  "price": 109.07,
-  "level": 109.0,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 80.5,
+  "level": 80.44,
   "interval": "5m",
   "opening_range": {
-    "high": 109.0,
-    "low": 107.25,
+    "high": 80.44,
+    "low": 79.24,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T16:17:21Z",
-  "reason": "the 10:20 bar closed above the range high"
+  "checked_at": "2026-12-03T16:27:42Z",
+  "reason": "the 10:00 bar closed above the range high"
 }

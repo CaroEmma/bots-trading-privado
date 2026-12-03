@@ -42,12 +42,18 @@
    "TSM": "omitida: señal vieja (37 min)",
    "DELL": "omitida: timemachine: R promedio simulado -0.099 no es > 0",
    "SNPS": "omitida: señal vieja (72 min)",
-   "KMB": "omitida: señal vieja (52 min)"
+   "KMB": "omitida: señal vieja (52 min)",
+   "PWR": "omitida: señal vieja (87 min)",
+   "TGT": "omitida: señal vieja (82 min)",
+   "V": "omitida: señal vieja (77 min)",
+   "LNG": "omitida: timemachine: R promedio simulado -0.016 no es > 0",
+   "MTZ": "omitida: señal vieja (37 min)",
+   "WFC": "omitida: señal vieja (82 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796314454.640243,
+  "ultimo_scan": 1796315075.505421,
   "sombra": {
    "vistos": [
     "AZO",
@@ -200,7 +206,8 @@
     "JPM",
     "AMZN",
     "FFIV",
-    "HPE"
+    "HPE",
+    "LNG"
    ],
    "perdidos": [
     "NKE",
@@ -252,7 +259,8 @@
     "TENB",
     "LSCC",
     "TEM",
-    "AKAM"
+    "AKAM",
+    "MTZ"
    ],
    "ultimo_scan": 1796312953.604027,
    "limitado": 0,
