@@ -135,12 +135,18 @@
    "WELL": "omitida: señal vieja (241 min)",
    "ULTA": "omitida: señal vieja (226 min)",
    "VST": "omitida: señal vieja (171 min)",
-   "IONQ": "omitida: señal vieja (231 min)"
+   "IONQ": "omitida: señal vieja (231 min)",
+   "AMZN": "omitida: señal vieja (172 min)",
+   "HON": "omitida: señal vieja (252 min)",
+   "HWM": "omitida: señal vieja (212 min)",
+   "SNDK": "omitida: señal vieja (248 min)",
+   "SKHY": "omitida: señal vieja (228 min)",
+   "ADI": "omitida: señal vieja (253 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796324019.049435,
+  "ultimo_scan": 1796324695.068149,
   "sombra": {
    "vistos": [
     "AZO",
