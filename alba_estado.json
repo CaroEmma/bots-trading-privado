@@ -120,12 +120,18 @@
    "PANW": "omitida: señal vieja (175 min)",
    "FITB": "omitida: señal vieja (126 min)",
    "CRWV": "omitida: señal vieja (176 min)",
-   "SN": "omitida: señal vieja (146 min)"
+   "SN": "omitida: señal vieja (146 min)",
+   "NOC": "omitida: señal vieja (211 min)",
+   "SYK": "omitida: señal vieja (226 min)",
+   "LRCX": "omitida: señal vieja (221 min)",
+   "MS": "omitida: señal vieja (156 min)",
+   "AXP": "omitida: señal vieja (226 min)",
+   "SOFI": "omitida: señal vieja (226 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796322475.527871,
+  "ultimo_scan": 1796323091.33937,
   "sombra": {
    "vistos": [
     "AZO",
@@ -352,7 +358,9 @@
     "ORLY",
     "ON",
     "MLM",
-    "FITB"
+    "FITB",
+    "NOC",
+    "CRH"
    ],
    "ultimo_scan": 1796312953.604027,
    "limitado": 0,
