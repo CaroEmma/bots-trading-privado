@@ -915,6 +915,32 @@
       "qty": "1",
       "price": 66.27,
       "plain": "SELL 1 MDLZ at 66.27"
+    },
+    {
+      "at": "2026-12-04T10:06-05:00",
+      "date": "2026-12-04",
+      "index": 1,
+      "fingerprint": "1cc2626ce88fded7",
+      "symbol": "QGEN",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.05,
+      "stop": 49.05,
+      "plain": "buy 1 QGEN (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "5c9650ca-eb75-4e97-a0a5-c371a27ef94d",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-04T10:10:17-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "QGEN",
+      "side": "buy",
+      "qty": "1",
+      "price": 49.07,
+      "plain": "BUY 1 QGEN at 49.07"
     }
   ]
 }

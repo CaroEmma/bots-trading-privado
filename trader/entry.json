@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "BP",
+  "symbol": "QGEN",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-04",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 44.43,
-  "level": 44.42,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 49.1,
+  "level": 49.09,
   "interval": "5m",
   "opening_range": {
-    "high": 44.42,
-    "low": 44.06,
+    "high": 49.09,
+    "low": 49.01,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-04T15:04:41Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-04T15:10:13Z",
+  "reason": "the 10:00 bar closed above the range high"
 }
