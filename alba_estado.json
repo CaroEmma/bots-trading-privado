@@ -22,12 +22,18 @@
    "ORLY": "omitida: señal vieja (21 min)",
    "CI": "omitida: señal vieja (22 min)",
    "AZN": "omitida: señal vieja (17 min)",
-   "D": "omitida: señal vieja (17 min)"
+   "D": "omitida: señal vieja (17 min)",
+   "SPGI": "omitida: señal vieja (27 min)",
+   "CLX": "omitida: señal vieja (17 min)",
+   "TYL": "omitida: señal vieja (52 min)",
+   "EXPE": "omitida: señal vieja (52 min)",
+   "MRSH": "omitida: señal vieja (47 min)",
+   "BMY": "omitida: señal vieja (42 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796398433.144428,
+  "ultimo_scan": 1796399073.117282,
   "sombra": {
    "vistos": [
     "PH",
@@ -150,7 +156,12 @@
     "UPS",
     "CPRT",
     "ACN",
-    "PTRN"
+    "PTRN",
+    "GILD",
+    "IONQ",
+    "WDAY",
+    "QCOM",
+    "ADSK"
    ],
    "perdidos": [
     "ALL",
