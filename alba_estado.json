@@ -251,7 +251,8 @@
     "IOT",
     "BAH",
     "INTC",
-    "SKHY"
+    "SKHY",
+    "AKAM"
    ],
    "perdidos": [
     "ALL",
@@ -303,7 +304,7 @@
     "GMAB",
     "IP"
    ],
-   "ultimo_scan": 1796409349.72778,
+   "ultimo_scan": 1796409989.840824,
    "limitado": 0,
    "errores": 0
   }
