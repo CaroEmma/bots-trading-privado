@@ -252,7 +252,8 @@
     "BAH",
     "INTC",
     "SKHY",
-    "AKAM"
+    "AKAM",
+    "S"
    ],
    "perdidos": [
     "ALL",
@@ -305,7 +306,7 @@
     "IP",
     "GH"
    ],
-   "ultimo_scan": 1796410311.614349,
+   "ultimo_scan": 1796410988.858197,
    "limitado": 0,
    "errores": 0
   }
