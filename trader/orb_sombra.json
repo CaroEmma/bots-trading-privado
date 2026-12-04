@@ -1,10 +1,10 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-04T20:11:45Z",
+  "created_at": "2026-12-04T20:23:23Z",
   "mode": "orb",
-  "as_of": "2026-12-04 15:11 ET",
+  "as_of": "2026-12-04 15:23 ET",
   "universe": 5913,
-  "scanned": 876,
+  "scanned": 872,
   "failed": 0,
   "unconfirmed": 405,
   "source": "yahoo",
@@ -28,19 +28,6 @@
       "or_high": 268.88,
       "or_low": 264.18,
       "pct_over": 0.05
-    },
-    {
-      "symbol": "CASY",
-      "setups": [
-        "orb"
-      ],
-      "price": 720.18,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 718.72,
-      "or_low": 712.89,
-      "pct_over": 0.2
     },
     {
       "symbol": "CTAS",
@@ -485,19 +472,6 @@
       "pct_over": 0.29
     },
     {
-      "symbol": "MCO",
-      "setups": [
-        "orb"
-      ],
-      "price": 495.23,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 495.0,
-      "or_low": 489.95,
-      "pct_over": 0.05
-    },
-    {
       "symbol": "MMM",
       "setups": [
         "orb"
@@ -730,19 +704,6 @@
       "or_high": 341.37,
       "or_low": 339.08,
       "pct_over": 0.03
-    },
-    {
-      "symbol": "BDX",
-      "setups": [
-        "orb"
-      ],
-      "price": 219.81,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 219.44,
-      "or_low": 216.81,
-      "pct_over": 0.17
     },
     {
       "symbol": "CAH",
@@ -1159,6 +1120,19 @@
       "or_high": 120.28,
       "or_low": 119.55,
       "pct_over": 0.4
+    },
+    {
+      "symbol": "ACN",
+      "setups": [
+        "orb"
+      ],
+      "price": 262.79,
+      "at": "10:25 AM",
+      "bar_start": "10:20",
+      "bar_index": 10,
+      "or_high": 260.74,
+      "or_low": 250.0,
+      "pct_over": 0.79
     },
     {
       "symbol": "ADP",
@@ -1952,6 +1926,19 @@
       "or_high": 199.46,
       "or_low": 196.0,
       "pct_over": 0.02
+    },
+    {
+      "symbol": "APA",
+      "setups": [
+        "orb"
+      ],
+      "price": 45.24,
+      "at": "3:20 PM",
+      "bar_start": "15:15",
+      "bar_index": 69,
+      "or_high": 45.2,
+      "or_low": 44.16,
+      "pct_over": 0.1
     }
   ]
 }

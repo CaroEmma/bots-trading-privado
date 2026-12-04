@@ -257,7 +257,8 @@
     "FTNT",
     "MRVL",
     "GLW",
-    "XPO"
+    "XPO",
+    "APA"
    ],
    "perdidos": [
     "ALL",
@@ -314,7 +315,7 @@
     "LYV",
     "TEL"
    ],
-   "ultimo_scan": 1796415105.682409,
+   "ultimo_scan": 1796415803.680861,
    "limitado": 0,
    "errores": 0
   }
