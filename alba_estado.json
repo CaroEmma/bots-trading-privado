@@ -254,7 +254,10 @@
     "SKHY",
     "AKAM",
     "S",
-    "FTNT"
+    "FTNT",
+    "MRVL",
+    "GLW",
+    "XPO"
    ],
    "perdidos": [
     "ALL",
@@ -307,9 +310,10 @@
     "IP",
     "GH",
     "BBY",
-    "CYTK"
+    "CYTK",
+    "LYV"
    ],
-   "ultimo_scan": 1796413021.725293,
+   "ultimo_scan": 1796413716.757497,
    "limitado": 0,
    "errores": 0
   }
