@@ -253,7 +253,8 @@
     "INTC",
     "SKHY",
     "AKAM",
-    "S"
+    "S",
+    "FTNT"
    ],
    "perdidos": [
     "ALL",
@@ -308,7 +309,7 @@
     "BBY",
     "CYTK"
    ],
-   "ultimo_scan": 1796412329.713697,
+   "ultimo_scan": 1796413021.725293,
    "limitado": 0,
    "errores": 0
   }
