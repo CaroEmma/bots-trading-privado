@@ -246,7 +246,9 @@
     "RDDT",
     "SXTC",
     "CIEN",
-    "DELL"
+    "DELL",
+    "NRG",
+    "IOT"
    ],
    "perdidos": [
     "ALL",
@@ -296,7 +298,7 @@
     "TEVA",
     "TRGP"
    ],
-   "ultimo_scan": 1796406173.05788,
+   "ultimo_scan": 1796406809.631014,
    "limitado": 0,
    "errores": 0
   }
