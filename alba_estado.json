@@ -220,7 +220,10 @@
     "WING",
     "TMO",
     "PCVX",
-    "MU"
+    "MU",
+    "ON",
+    "BE",
+    "IBM"
    ],
    "perdidos": [
     "ALL",
@@ -268,7 +271,7 @@
     "QXL",
     "CRL"
    ],
-   "ultimo_scan": 1796401643.675292,
+   "ultimo_scan": 1796402286.19144,
    "limitado": 0,
    "errores": 0
   }
