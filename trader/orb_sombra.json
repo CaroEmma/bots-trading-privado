@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-04T17:21:29Z",
+  "created_at": "2026-12-04T17:32:15Z",
   "mode": "orb",
-  "as_of": "2026-12-04 12:21 ET",
+  "as_of": "2026-12-04 12:32 ET",
   "universe": 5913,
-  "scanned": 1331,
+  "scanned": 1319,
   "failed": 0,
-  "unconfirmed": 697,
+  "unconfirmed": 695,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -472,19 +472,6 @@
       "pct_over": 0.03
     },
     {
-      "symbol": "PM",
-      "setups": [
-        "orb"
-      ],
-      "price": 191.64,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 191.27,
-      "or_low": 189.86,
-      "pct_over": 0.19
-    },
-    {
       "symbol": "SAP",
       "setups": [
         "orb"
@@ -550,17 +537,17 @@
       "pct_over": 0.1
     },
     {
-      "symbol": "MO",
+      "symbol": "FOXA",
       "setups": [
         "orb"
       ],
-      "price": 79.0,
+      "price": 69.55,
       "at": "10:05 AM",
       "bar_start": "10:00",
       "bar_index": 6,
-      "or_high": 78.75,
-      "or_low": 78.25,
-      "pct_over": 0.32
+      "or_high": 69.53,
+      "or_low": 67.66,
+      "pct_over": 0.03
     },
     {
       "symbol": "SBUX",
@@ -914,6 +901,19 @@
       "pct_over": 0.01
     },
     {
+      "symbol": "CHTR",
+      "setups": [
+        "orb"
+      ],
+      "price": 155.33,
+      "at": "10:20 AM",
+      "bar_start": "10:15",
+      "bar_index": 9,
+      "or_high": 155.2,
+      "or_low": 152.36,
+      "pct_over": 0.08
+    },
+    {
       "symbol": "CPRT",
       "setups": [
         "orb"
@@ -1159,6 +1159,19 @@
       "or_high": 120.28,
       "or_low": 119.55,
       "pct_over": 0.4
+    },
+    {
+      "symbol": "ACN",
+      "setups": [
+        "orb"
+      ],
+      "price": 262.79,
+      "at": "10:25 AM",
+      "bar_start": "10:20",
+      "bar_index": 10,
+      "or_high": 260.74,
+      "or_low": 250.0,
+      "pct_over": 0.79
     },
     {
       "symbol": "ADP",
@@ -1841,26 +1854,13 @@
       "setups": [
         "orb"
       ],
-      "price": 98.79,
+      "price": 98.89,
       "at": "12:15 PM",
       "bar_start": "12:10",
       "bar_index": 32,
       "or_high": 98.7,
       "or_low": 96.18,
-      "pct_over": 0.09
-    },
-    {
-      "symbol": "SXTC",
-      "setups": [
-        "orb"
-      ],
-      "price": 5.64,
-      "at": "12:15 PM",
-      "bar_start": "12:10",
-      "bar_index": 32,
-      "or_high": 5.35,
-      "or_low": 4.5,
-      "pct_over": 5.42
+      "pct_over": 0.19
     },
     {
       "symbol": "CIEN",
@@ -1874,6 +1874,19 @@
       "or_high": 279.88,
       "or_low": 270.2,
       "pct_over": 0.17
+    },
+    {
+      "symbol": "DELL",
+      "setups": [
+        "orb"
+      ],
+      "price": 364.9,
+      "at": "12:30 PM",
+      "bar_start": "12:25",
+      "bar_index": 35,
+      "or_high": 364.6,
+      "or_low": 353.0,
+      "pct_over": 0.08
     }
   ]
 }

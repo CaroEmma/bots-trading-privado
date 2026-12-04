@@ -245,7 +245,8 @@
     "LRCX",
     "RDDT",
     "SXTC",
-    "CIEN"
+    "CIEN",
+    "DELL"
    ],
    "perdidos": [
     "ALL",
@@ -295,7 +296,7 @@
     "TEVA",
     "TRGP"
    ],
-   "ultimo_scan": 1796404889.1831,
+   "ultimo_scan": 1796405535.794012,
    "limitado": 0,
    "errores": 0
   }
