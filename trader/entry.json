@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "QGEN",
+  "symbol": "D",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-04",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 49.1,
-  "level": 49.09,
+  "time": "10:20 AM",
+  "bar_start": "10:15",
+  "bar_index": 9,
+  "price": 70.01,
+  "level": 70.01,
   "interval": "5m",
   "opening_range": {
-    "high": 49.09,
-    "low": 49.01,
+    "high": 70.01,
+    "low": 69.61,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-04T15:10:13Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-04T15:37:09Z",
+  "reason": "the 10:15 bar closed above the range high"
 }

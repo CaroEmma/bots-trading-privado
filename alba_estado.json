@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "QGEN": {
-   "orden_id": "5c9650ca-eb75-4e97-a0a5-c371a27ef94d",
-   "qty": 1,
-   "entrada": 49.07,
-   "stop": 49.05,
-   "target": 49.2,
-   "fecha": "2026-12-04",
-   "hora": "10:06",
-   "max_loss": 0.05,
-   "tm": {
-    "mc_avg_R": 0.062,
-    "p_target": 0.3539,
-    "p_stop": 0.6461,
-    "hist_disparos": 29,
-    "hist_avg_R": -0.005,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 35 % (target first 35.4 % vs stop first 64.6 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-04",
   "entradas": 1,
-  "pnl": 0.0,
-  "r": 0.0,
+  "pnl": -0.020000000000003126,
+  "r": -1.0,
   "evaluados": {
    "PH": "omitida: timemachine: R promedio simulado -0.011 no es > 0",
    "BCO": "omitida: timemachine sin resultado",
@@ -35,12 +16,18 @@
    "KMB": "omitida: budget: No order: one share of KMB costs $110.85, more than your cash limit (cash $592.56 in trader/portfolio.json minus the $500 buffer = $92.56 / 110.85). No order.",
    "TRV": "omitida: señal vieja (14 min)",
    "BP": "omitida: timemachine: R promedio simulado -0.129 no es > 0",
-   "QGEN": "COMPRADA"
+   "QGEN": "COMPRADA",
+   "SAP": "omitida: señal vieja (31 min)",
+   "JNJ": "omitida: señal vieja (21 min)",
+   "ORLY": "omitida: señal vieja (21 min)",
+   "CI": "omitida: señal vieja (22 min)",
+   "AZN": "omitida: señal vieja (17 min)",
+   "D": "omitida: señal vieja (17 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796396819.18814,
+  "ultimo_scan": 1796398433.144428,
   "sombra": {
    "vistos": [
     "PH",
@@ -146,7 +133,24 @@
     "RCL",
     "EXC",
     "F",
-    "BDX"
+    "BDX",
+    "SYK",
+    "ADP",
+    "CLX",
+    "CME",
+    "MCD",
+    "RMD",
+    "ECL",
+    "HD",
+    "INTU",
+    "CSCO",
+    "NSC",
+    "UBER",
+    "UNP",
+    "UPS",
+    "CPRT",
+    "ACN",
+    "PTRN"
    ],
    "perdidos": [
     "ALL",
@@ -185,7 +189,12 @@
     "CLF",
     "NTAP",
     "LII",
-    "RBRK"
+    "RBRK",
+    "MDT",
+    "TMUS",
+    "ZTS",
+    "CAH",
+    "ONON"
    ],
    "ultimo_scan": 1796397822.843594,
    "limitado": 0,

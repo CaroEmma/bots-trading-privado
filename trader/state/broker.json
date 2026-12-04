@@ -941,6 +941,16 @@
       "qty": "1",
       "price": 49.07,
       "plain": "BUY 1 QGEN at 49.07"
+    },
+    {
+      "at": "2026-12-04T10:28:14-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "QGEN",
+      "side": "sell",
+      "qty": "1",
+      "price": 49.05,
+      "plain": "SELL 1 QGEN at 49.05"
     }
   ]
 }

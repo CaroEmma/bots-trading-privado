@@ -1026,3 +1026,9 @@
 {"fecha": "2026-12-04", "hora": "10:01", "simbolo": "TRV", "accion": "omitir", "motivo": "señal vieja (14 min)"}
 {"fecha": "2026-12-04", "hora": "10:01", "simbolo": "BP", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.129 no es > 0", "tm": {"mc_avg_R": -0.129, "p_target": 0.2744, "p_stop": 0.6918, "hist_disparos": 36, "hist_avg_R": -0.264, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 27.4 % vs stop first 69.2 %)."}}
 {"fecha": "2026-12-04", "hora": "10:06", "simbolo": "QGEN", "accion": "comprar", "motivo": "todas las skills en verde", "qty": 1, "fill": 49.07, "stop": 49.05, "target": 49.2, "tm": {"mc_avg_R": 0.062, "p_target": 0.3539, "p_stop": 0.6461, "hist_disparos": 29, "hist_avg_R": -0.005, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 35 % (target first 35.4 % vs stop first 64.6 %)."}}
+{"fecha": "2026-12-04", "hora": "10:28", "simbolo": "SAP", "accion": "omitir", "motivo": "señal vieja (31 min)"}
+{"fecha": "2026-12-04", "hora": "10:28", "simbolo": "JNJ", "accion": "omitir", "motivo": "señal vieja (21 min)"}
+{"fecha": "2026-12-04", "hora": "10:28", "simbolo": "ORLY", "accion": "omitir", "motivo": "señal vieja (21 min)"}
+{"fecha": "2026-12-04", "hora": "10:33", "simbolo": "CI", "accion": "omitir", "motivo": "señal vieja (22 min)"}
+{"fecha": "2026-12-04", "hora": "10:33", "simbolo": "AZN", "accion": "omitir", "motivo": "señal vieja (17 min)"}
+{"fecha": "2026-12-04", "hora": "10:33", "simbolo": "D", "accion": "omitir", "motivo": "señal vieja (17 min)"}
