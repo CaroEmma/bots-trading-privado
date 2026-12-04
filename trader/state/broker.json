@@ -977,6 +977,16 @@
       "qty": "6",
       "price": 13.44,
       "plain": "BUY 6 CDE at 13.44"
+    },
+    {
+      "at": "2026-12-04T15:40:14-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "CDE",
+      "side": "sell",
+      "qty": "6",
+      "price": 13.3633,
+      "plain": "SELL 6 CDE at 13.36"
     }
   ]
 }

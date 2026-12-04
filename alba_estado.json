@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "CDE": {
-   "orden_id": "1a770170-47fc-4b6a-b5d8-e80f4e60312c",
-   "qty": 6,
-   "entrada": 13.44,
-   "stop": 13.19,
-   "target": 13.7,
-   "fecha": "2026-12-04",
-   "hora": "11:11",
-   "max_loss": 1.5,
-   "tm": {
-    "mc_avg_R": 0.006,
-    "p_target": 0.1875,
-    "p_stop": 0.5023,
-    "hist_disparos": 30,
-    "hist_avg_R": -0.132,
-    "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 18.8 % vs stop first 50.2 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-04",
   "entradas": 2,
-  "pnl": -0.020000000000003126,
-  "r": -1.0,
+  "pnl": -0.4800019999999954,
+  "r": -1.3066679999999948,
   "evaluados": {
    "PH": "omitida: timemachine: R promedio simulado -0.011 no es > 0",
    "BCO": "omitida: timemachine sin resultado",
