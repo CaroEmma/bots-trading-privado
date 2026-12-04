@@ -213,7 +213,14 @@
     "MRNA",
     "SNOW",
     "NOK",
-    "LLY"
+    "LLY",
+    "RBLX",
+    "CDNS",
+    "WDC",
+    "WING",
+    "TMO",
+    "PCVX",
+    "MU"
    ],
    "perdidos": [
     "ALL",
@@ -261,7 +268,7 @@
     "QXL",
     "CRL"
    ],
-   "ultimo_scan": 1796401008.050976,
+   "ultimo_scan": 1796401643.675292,
    "limitado": 0,
    "errores": 0
   }
