@@ -34,12 +34,18 @@
    "AON": "omitida: señal vieja (38 min)",
    "ZM": "omitida: señal vieja (63 min)",
    "GWW": "omitida: señal vieja (68 min)",
-   "BLK": "omitida: señal vieja (63 min)"
+   "BLK": "omitida: señal vieja (63 min)",
+   "XOM": "omitida: timemachine: R promedio simulado -0.025 no es > 0",
+   "BKNG": "omitida: señal vieja (63 min)",
+   "UL": "omitida: señal vieja (63 min)",
+   "MCK": "omitida: señal vieja (59 min)",
+   "LEN": "omitida: señal vieja (54 min)",
+   "REGN": "omitida: señal vieja (49 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796399720.231386,
+  "ultimo_scan": 1796400361.861575,
   "sombra": {
    "vistos": [
     "PH",
@@ -178,7 +184,10 @@
     "FCX",
     "LSCC",
     "VRTX",
-    "DUOL"
+    "DUOL",
+    "XOM",
+    "VALE",
+    "CDE"
    ],
    "perdidos": [
     "ALL",

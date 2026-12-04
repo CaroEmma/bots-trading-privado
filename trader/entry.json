@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "BLK",
+  "symbol": "REGN",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-04",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 1160.46,
-  "level": 1160.04,
+  "time": "10:20 AM",
+  "bar_start": "10:15",
+  "bar_index": 9,
+  "price": 1017.39,
+  "level": 1017.0,
   "interval": "5m",
   "opening_range": {
-    "high": 1160.04,
-    "low": 1149.61,
+    "high": 1017.0,
+    "low": 1002.0,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-04T15:58:35Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-04T16:09:19Z",
+  "reason": "the 10:15 bar closed above the range high"
 }
