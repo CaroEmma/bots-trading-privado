@@ -28,12 +28,18 @@
    "TYL": "omitida: señal vieja (52 min)",
    "EXPE": "omitida: señal vieja (52 min)",
    "MRSH": "omitida: señal vieja (47 min)",
-   "BMY": "omitida: señal vieja (42 min)"
+   "BMY": "omitida: señal vieja (42 min)",
+   "QNT": "omitida: timemachine: R promedio simulado -0.045 no es > 0",
+   "FOXA": "omitida: señal vieja (48 min)",
+   "AON": "omitida: señal vieja (38 min)",
+   "ZM": "omitida: señal vieja (63 min)",
+   "GWW": "omitida: señal vieja (68 min)",
+   "BLK": "omitida: señal vieja (63 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796399073.117282,
+  "ultimo_scan": 1796399720.231386,
   "sombra": {
    "vistos": [
     "PH",
@@ -161,7 +167,18 @@
     "IONQ",
     "WDAY",
     "QCOM",
-    "ADSK"
+    "ADSK",
+    "QNT",
+    "VRNS",
+    "NEM",
+    "B",
+    "SAIL",
+    "RKT",
+    "RGTI",
+    "FCX",
+    "LSCC",
+    "VRTX",
+    "DUOL"
    ],
    "perdidos": [
     "ALL",
@@ -205,7 +222,8 @@
     "TMUS",
     "ZTS",
     "CAH",
-    "ONON"
+    "ONON",
+    "QXL"
    ],
    "ultimo_scan": 1796397822.843594,
    "limitado": 0,

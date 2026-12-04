@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "BMY",
+  "symbol": "BLK",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-04",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 64.59,
-  "level": 64.57,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 1160.46,
+  "level": 1160.04,
   "interval": "5m",
   "opening_range": {
-    "high": 64.57,
-    "low": 63.95,
+    "high": 1160.04,
+    "low": 1149.61,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-04T15:47:50Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-04T15:58:35Z",
+  "reason": "the 9:50 bar closed above the range high"
 }
