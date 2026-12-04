@@ -1012,7 +1012,6 @@ CCEC|Capital Clean Energy Carriers Corp. - Common Share
 CCEL|Cryo-Cell International, Inc. Common Stock
 CCEP|Coca-Cola Europacific Partners plc - Ordinary Shares
 CCG|Cheche Group Inc. - Class A Ordinary Shares
-CCHH|CCH Holdings Ltd - Class A Ordinary Shares
 CCI|Crown Castle Inc. Common Stock
 CCIF|Carlyle Credit Income Fund Shares of Beneficial Interest
 CCII|Cohen Circle Acquisition Corp. II - Class A Ordinary Shares
@@ -1702,7 +1701,7 @@ EGP|EastGroup Properties, Inc. Common Stock
 EGY|VAALCO Energy, Inc. Common Stock
 EH|EHang Holdings Limited - ADS
 EHC|Encompass Health Corporation Common Stock
-EHGO|Eshallgo Inc. - Class A Ordinary Shares
+EHGO|Eshallgo International Inc - Class A Ordinary Shares
 EHI|Western Asset Global High Income Fund Inc Common Stock
 EHLD|Euroholdings Ltd. - Common Stock
 EHTH|eHealth, Inc. - Common Stock
@@ -1944,6 +1943,7 @@ FDMT|4D Molecular Therapeutics, Inc. - Common Stock
 FDS|FactSet Research Systems Inc. Common Stock
 FDSB|Fifth District Bancorp, Inc. - Common Stock
 FDUS|Fidus Investment Corporation - Closed End Fund
+FDVS|Foodverse Holding Limited - Class A Ordinary Shares
 FDX|FedEx Corporation Common Stock
 FDXF|FedEx Freight Holding Company, Inc. Common Stock
 FE|FirstEnergy Corp. Common Stock
@@ -2326,7 +2326,6 @@ GPCR|Structure Therapeutics Inc. - American Depositary Shares
 GPGI|GPGI, Inc. Class A Common Stock
 GPI|Group 1 Automotive, Inc. Common Stock
 GPK|Graphic Packaging Holding Company
-GPMT|Granite Point Mortgage Trust Inc. Common Stock
 GPN|Global Payments Inc. Common Stock
 GPOR|Gulfport Energy Corporation Common Shares
 GPRE|Green Plains, Inc. - Common Stock
@@ -3778,6 +3777,7 @@ NTCL|NETCLASS TECHNOLOGY INC - Class A Ordinary Shares
 NTCT|NetScout Systems, Inc. - Common Stock
 NTES|NetEase, Inc. - American Depositary Shares, each representing 5 ordinary shares
 NTGR|NETGEAR, Inc. - Common Stock
+NTH|Nth Cycle Holdings, Inc. Common Stock
 NTHI|NeOnc Technologies Holdings, Inc. - Common Stock
 NTIC|Northern Technologies International Corporation - Common Stock
 NTIP|Network-1 Technologies, Inc. Common Stock
@@ -4805,7 +4805,6 @@ SIND|Sinda Ltd. Common Stock
 SINT|SiNtx Technologies, Inc. - Common Stock
 SION|Sionna Therapeutics, Inc. - Common Stock
 SIRI|SiriusXM Holdings Inc. - Common Stock
-SITC|SITE Centers Corp. Common Stock
 SITE|SiteOne Landscape Supply, Inc. Common Stock
 SITM|SiTime Corporation - Common Stock
 SJ|Scienjoy Holding Corporation - Class A Ordinary Shares

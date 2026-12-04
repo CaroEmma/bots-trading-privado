@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "PH": "omitida: timemachine: R promedio simulado -0.011 no es > 0",
+   "BCO": "omitida: timemachine sin resultado",
+   "SBLK": "omitida: timemachine: R promedio simulado -0.07 no es > 0"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1796395815.779968,
+  "sombra": {
+   "vistos": [
+    "PH",
+    "BCO",
+    "SBLK",
+    "TRP",
+    "TRV",
+    "INTA",
+    "TYL",
+    "GWW",
+    "IEX",
+    "UHS",
+    "ENB",
+    "INSW",
+    "PSA",
+    "ZTO",
+    "USFD"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }
