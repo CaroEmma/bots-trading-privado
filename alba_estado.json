@@ -241,7 +241,11 @@
     "COHR",
     "ALAB",
     "TER",
-    "SITM"
+    "SITM",
+    "LRCX",
+    "RDDT",
+    "SXTC",
+    "CIEN"
    ],
    "perdidos": [
     "ALL",
@@ -291,7 +295,7 @@
     "TEVA",
     "TRGP"
    ],
-   "ultimo_scan": 1796404249.796203,
+   "ultimo_scan": 1796404889.1831,
    "limitado": 0,
    "errores": 0
   }
