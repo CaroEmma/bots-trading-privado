@@ -230,7 +230,18 @@
     "BHP",
     "QBTS",
     "SNY",
-    "DVN"
+    "DVN",
+    "AEM",
+    "HL",
+    "ASX",
+    "AXON",
+    "ADI",
+    "CIFR",
+    "KLAC",
+    "COHR",
+    "ALAB",
+    "TER",
+    "SITM"
    ],
    "perdidos": [
     "ALL",
@@ -278,7 +289,7 @@
     "QXL",
     "CRL"
    ],
-   "ultimo_scan": 1796402967.610821,
+   "ultimo_scan": 1796403603.964604,
    "limitado": 0,
    "errores": 0
   }
