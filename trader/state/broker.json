@@ -951,6 +951,32 @@
       "qty": "1",
       "price": 49.05,
       "plain": "SELL 1 QGEN at 49.05"
+    },
+    {
+      "at": "2026-12-04T11:11-05:00",
+      "date": "2026-12-04",
+      "index": 1,
+      "fingerprint": "47e2aa5c05aa50df",
+      "symbol": "CDE",
+      "side": "buy",
+      "qty": "6",
+      "kind": "entry",
+      "max_loss": 1.5,
+      "stop": 13.19,
+      "plain": "buy 6 CDE (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "1a770170-47fc-4b6a-b5d8-e80f4e60312c",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-04T11:14:45-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "CDE",
+      "side": "buy",
+      "qty": "6",
+      "price": 13.44,
+      "plain": "BUY 6 CDE at 13.44"
     }
   ]
 }

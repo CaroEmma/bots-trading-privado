@@ -1,44 +1,44 @@
 {
   "date": "2026-12-04",
-  "now_new_york": "2026-12-04 10:10",
+  "now_new_york": "2026-12-04 11:14",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "QGEN",
+      "symbol": "CDE",
       "side": "buy",
       "kind": "entry",
-      "amount": "1 shares",
-      "value_usd": 49.1,
-      "entry_ref": 49.1,
+      "amount": "6 shares",
+      "value_usd": 80.64,
+      "entry_ref": 13.44,
       "entry_ref_from": "plan",
-      "stop": 49.05,
-      "target": 49.2,
-      "risk_per_share": 0.05,
-      "max_loss": 0.05,
-      "reward_risk": 2.0,
-      "fingerprint": "1cc2626ce88fded7",
+      "stop": 13.19,
+      "target": 13.7,
+      "risk_per_share": 0.25,
+      "max_loss": 1.5,
+      "reward_risk": 1.04,
+      "fingerprint": "47e2aa5c05aa50df",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 49.10 (the plan's entry), stop 49.05, target 49.20: risk 0.05 a share",
-        "max loss $0.05 (limit $50), reward:risk 2.00 (min 1)",
-        "today before this: 0 of 3 trades, $0 of $150 daily loss"
+        "entry 13.44 (the plan's entry), stop 13.19, target 13.70: risk 0.25 a share",
+        "max loss $1.50 (limit $50), reward:risk 1.04 (min 1)",
+        "today before this: 1 of 3 trades, $0.05 of $150 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 543.46,
+  "cash_after": 511.9,
   "today": {
-    "orders_placed": 0,
-    "entries_placed": 0,
-    "loss_at_risk": 0.0,
+    "orders_placed": 1,
+    "entries_placed": 1,
+    "loss_at_risk": 0.05,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-04T15:10:14Z",
-  "checked_at": "2026-12-04T15:10:15Z",
+  "prices_as_of": "2026-12-04T16:14:41Z",
+  "checked_at": "2026-12-04T16:14:41Z",
   "orders_file": "trader/orders.json"
 }

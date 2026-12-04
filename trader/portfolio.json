@@ -1,5 +1,5 @@
 {
-  "cash": 592.54,
+  "cash": 511.9,
   "positions": [
     {
       "ticker": "SO",
@@ -22,6 +22,18 @@
           "date": "2026-11-27",
           "shares": 2.0,
           "cost": 669.37
+        }
+      ]
+    },
+    {
+      "ticker": "CDE",
+      "shares": 6.0,
+      "lots": [
+        {
+          "id": "CDE-1",
+          "date": "2026-12-04",
+          "shares": 6.0,
+          "cost": 80.64
         }
       ]
     }
