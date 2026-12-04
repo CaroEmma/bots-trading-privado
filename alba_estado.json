@@ -248,7 +248,8 @@
     "CIEN",
     "DELL",
     "NRG",
-    "IOT"
+    "IOT",
+    "BAH"
    ],
    "perdidos": [
     "ALL",
@@ -297,9 +298,10 @@
     "CRL",
     "TEVA",
     "TRGP",
-    "GMAB"
+    "GMAB",
+    "IP"
    ],
-   "ultimo_scan": 1796408082.12362,
+   "ultimo_scan": 1796408716.164522,
    "limitado": 0,
    "errores": 0
   }
