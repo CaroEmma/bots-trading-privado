@@ -249,7 +249,9 @@
     "DELL",
     "NRG",
     "IOT",
-    "BAH"
+    "BAH",
+    "INTC",
+    "SKHY"
    ],
    "perdidos": [
     "ALL",
@@ -301,7 +303,7 @@
     "GMAB",
     "IP"
    ],
-   "ultimo_scan": 1796408716.164522,
+   "ultimo_scan": 1796409349.72778,
    "limitado": 0,
    "errores": 0
   }
