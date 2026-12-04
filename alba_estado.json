@@ -223,7 +223,14 @@
     "MU",
     "ON",
     "BE",
-    "IBM"
+    "IBM",
+    "LITE",
+    "ENTG",
+    "ABNB",
+    "BHP",
+    "QBTS",
+    "SNY",
+    "DVN"
    ],
    "perdidos": [
     "ALL",
@@ -271,7 +278,7 @@
     "QXL",
     "CRL"
    ],
-   "ultimo_scan": 1796402286.19144,
+   "ultimo_scan": 1796402967.610821,
    "limitado": 0,
    "errores": 0
   }
