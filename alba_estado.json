@@ -77,12 +77,18 @@
    "EQT": "omitida: señal vieja (280 min)",
    "ORCL": "omitida: señal vieja (250 min)",
    "TMO": "omitida: señal vieja (285 min)",
-   "VSXY": "omitida: señal vieja (250 min)"
+   "VSXY": "omitida: señal vieja (250 min)",
+   "ZTS": "omitida: señal vieja (285 min)",
+   "SPGI": "omitida: señal vieja (285 min)",
+   "AXON": "omitida: señal vieja (290 min)",
+   "DHR": "omitida: señal vieja (295 min)",
+   "ALNY": "omitida: señal vieja (290 min)",
+   "VALE": "omitida: señal vieja (155 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796671958.665494,
+  "ultimo_scan": 1796672572.900737,
   "sombra": {
    "vistos": [
     "CBOE",
