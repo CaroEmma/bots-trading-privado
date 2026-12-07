@@ -127,7 +127,8 @@
     "HOOD",
     "APLD",
     "RIOT",
-    "MDB"
+    "MDB",
+    "PH"
    ],
    "perdidos": [
     "DVN",
@@ -183,7 +184,7 @@
     "VSXY",
     "HLT"
    ],
-   "ultimo_scan": 1796662152.749438,
+   "ultimo_scan": 1796662790.621732,
    "limitado": 0,
    "errores": 0
   }
