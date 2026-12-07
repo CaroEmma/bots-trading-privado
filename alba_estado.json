@@ -1,38 +1,25 @@
 {
- "abiertas": {
-  "RKT": {
-   "orden_id": "dfd14c12-95ad-4735-8d90-c7fdc1c39de2",
-   "qty": 5,
-   "entrada": 15.36,
-   "stop": 15.16,
-   "target": 15.61,
-   "fecha": "2026-12-07",
-   "hora": "09:50",
-   "max_loss": 1.0,
-   "tm": {
-    "mc_avg_R": 0.086,
-    "p_target": 0.3475,
-    "p_stop": 0.6224,
-    "hist_disparos": 33,
-    "hist_avg_R": -0.144,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 34.8 % vs stop first 62.2 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-07",
   "entradas": 1,
-  "pnl": 0.0,
-  "r": 0.0,
+  "pnl": -0.9899999999999931,
+  "r": -0.9899999999999967,
   "evaluados": {
    "CBOE": "omitida: budget: No order: one share of CBOE costs $381.26, more than your cash limit (cash $592.08 in trader/portfolio.json minus the $500 buffer = $92.08 / 381.26). No order.",
    "MA": "omitida: budget: No order: one share of MA costs $679.14, more than your cash limit (cash $592.08 in trader/portfolio.json minus the $500 buffer = $92.08 / 679.14). No order.",
-   "RKT": "COMPRADA"
+   "RKT": "COMPRADA",
+   "MDB": "omitida: señal vieja (94 min)",
+   "AEM": "omitida: señal vieja (169 min)",
+   "PDD": "omitida: señal vieja (134 min)",
+   "MAR": "omitida: señal vieja (169 min)",
+   "PYPL": "omitida: señal vieja (169 min)",
+   "ASML": "omitida: señal vieja (164 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796655055.453464,
+  "ultimo_scan": 1796665291.855149,
   "sombra": {
    "vistos": [
     "CBOE",
