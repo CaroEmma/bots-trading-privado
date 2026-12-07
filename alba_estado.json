@@ -26,12 +26,18 @@
    "F": "omitida: señal vieja (141 min)",
    "MPWR": "omitida: señal vieja (195 min)",
    "REGN": "omitida: señal vieja (190 min)",
-   "ATI": "omitida: señal vieja (66 min)"
+   "ATI": "omitida: señal vieja (66 min)",
+   "TEL": "omitida: señal vieja (201 min)",
+   "NOK": "omitida: señal vieja (186 min)",
+   "MRNA": "omitida: señal vieja (181 min)",
+   "SBUX": "omitida: timemachine: R promedio simulado -0.027 no es > 0",
+   "GLW": "omitida: señal vieja (206 min)",
+   "DGX": "omitida: señal vieja (201 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796666554.280987,
+  "ultimo_scan": 1796667206.080929,
   "sombra": {
    "vistos": [
     "CBOE",
@@ -132,7 +138,8 @@
     "ATI",
     "AMAT",
     "VALE",
-    "PBR"
+    "PBR",
+    "SBUX"
    ],
    "perdidos": [
     "DVN",

@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ATI",
+  "symbol": "DGX",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-07",
   "status": "triggered",
-  "time": "12:00 PM",
-  "bar_start": "11:55",
-  "bar_index": 29,
-  "price": 198.19,
-  "level": 198.1,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 274.72,
+  "level": 274.53,
   "interval": "5m",
   "opening_range": {
-    "high": 198.1,
-    "low": 194.86,
+    "high": 274.53,
+    "low": 272.42,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-07T18:06:00Z",
-  "reason": "the 11:55 bar closed above the range high"
+  "checked_at": "2026-12-07T18:16:47Z",
+  "reason": "the 9:50 bar closed above the range high"
 }
