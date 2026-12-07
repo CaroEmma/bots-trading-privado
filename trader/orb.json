@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-07T18:34:53Z",
+  "created_at": "2026-12-07T18:45:44Z",
   "mode": "orb",
-  "as_of": "2026-12-07 13:34 ET",
+  "as_of": "2026-12-07 13:45 ET",
   "universe": 5910,
-  "scanned": 1098,
+  "scanned": 1033,
   "failed": 0,
-  "unconfirmed": 437,
+  "unconfirmed": 397,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -602,19 +602,6 @@
       "pct_over": 0.05
     },
     {
-      "symbol": "RKT",
-      "setups": [
-        "orb"
-      ],
-      "price": 15.39,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 15.31,
-      "or_low": 15.01,
-      "pct_over": 0.52
-    },
-    {
       "symbol": "SE",
       "setups": [
         "orb"
@@ -626,19 +613,6 @@
       "or_high": 71.81,
       "or_low": 68.52,
       "pct_over": 0.89
-    },
-    {
-      "symbol": "SHOP",
-      "setups": [
-        "orb"
-      ],
-      "price": 155.65,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 153.6,
-      "or_low": 148.48,
-      "pct_over": 1.34
     },
     {
       "symbol": "SM",
@@ -1016,19 +990,6 @@
       "or_high": 33.15,
       "or_low": 31.89,
       "pct_over": 0.54
-    },
-    {
-      "symbol": "VEEA",
-      "setups": [
-        "orb"
-      ],
-      "price": 9.25,
-      "at": "10:05 AM",
-      "bar_start": "10:00",
-      "bar_index": 6,
-      "or_high": 8.6,
-      "or_low": 5.75,
-      "pct_over": 7.55
     },
     {
       "symbol": "ICE",
@@ -1445,6 +1406,58 @@
       "or_high": 110.79,
       "or_low": 109.68,
       "pct_over": 0.02
+    },
+    {
+      "symbol": "AZO",
+      "setups": [
+        "orb"
+      ],
+      "price": 3204.66,
+      "at": "1:35 PM",
+      "bar_start": "13:30",
+      "bar_index": 48,
+      "or_high": 3177.81,
+      "or_low": 3136.52,
+      "pct_over": 0.84
+    },
+    {
+      "symbol": "LRCX",
+      "setups": [
+        "orb"
+      ],
+      "price": 190.48,
+      "at": "1:35 PM",
+      "bar_start": "13:30",
+      "bar_index": 48,
+      "or_high": 190.13,
+      "or_low": 183.45,
+      "pct_over": 0.18
+    },
+    {
+      "symbol": "ORLY",
+      "setups": [
+        "orb"
+      ],
+      "price": 92.54,
+      "at": "1:35 PM",
+      "bar_start": "13:30",
+      "bar_index": 48,
+      "or_high": 92.48,
+      "or_low": 91.6,
+      "pct_over": 0.06
+    },
+    {
+      "symbol": "CMCSA",
+      "setups": [
+        "orb"
+      ],
+      "price": 25.36,
+      "at": "1:40 PM",
+      "bar_start": "13:35",
+      "bar_index": 49,
+      "or_high": 25.15,
+      "or_low": 24.75,
+      "pct_over": 0.83
     }
   ]
 }

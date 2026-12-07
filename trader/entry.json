@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ABT",
+  "symbol": "BAH",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-07",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 106.73,
-  "level": 106.61,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 105.82,
+  "level": 105.68,
   "interval": "5m",
   "opening_range": {
-    "high": 106.61,
-    "low": 104.9,
+    "high": 105.68,
+    "low": 103.65,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-07T18:38:14Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-07T18:49:05Z",
+  "reason": "the 9:55 bar closed above the range high"
 }

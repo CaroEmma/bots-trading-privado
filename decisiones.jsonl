@@ -1092,3 +1092,9 @@
 {"fecha": "2026-12-07", "hora": "13:34", "simbolo": "NVDA", "accion": "omitir", "motivo": "señal vieja (198 min)"}
 {"fecha": "2026-12-07", "hora": "13:34", "simbolo": "DVN", "accion": "omitir", "motivo": "señal vieja (228 min)"}
 {"fecha": "2026-12-07", "hora": "13:34", "simbolo": "ABT", "accion": "omitir", "motivo": "señal vieja (223 min)"}
+{"fecha": "2026-12-07", "hora": "13:40", "simbolo": "ORLY", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.129 no es > 0", "tm": {"mc_avg_R": -0.129, "p_target": 0.0612, "p_stop": 0.4199, "hist_disparos": 33, "hist_avg_R": -0.141, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 13 % (target first 6.1 % vs stop first 42.0 %)."}}
+{"fecha": "2026-12-07", "hora": "13:40", "simbolo": "CDNS", "accion": "omitir", "motivo": "señal vieja (233 min)"}
+{"fecha": "2026-12-07", "hora": "13:40", "simbolo": "TRV", "accion": "omitir", "motivo": "señal vieja (233 min)"}
+{"fecha": "2026-12-07", "hora": "13:45", "simbolo": "MCD", "accion": "omitir", "motivo": "señal vieja (229 min)"}
+{"fecha": "2026-12-07", "hora": "13:45", "simbolo": "AMD", "accion": "omitir", "motivo": "señal vieja (214 min)"}
+{"fecha": "2026-12-07", "hora": "13:45", "simbolo": "BAH", "accion": "omitir", "motivo": "señal vieja (229 min)"}
