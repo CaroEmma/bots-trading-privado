@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "VALE",
+  "symbol": "ABNB",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-07",
   "status": "triggered",
-  "time": "12:10 PM",
-  "bar_start": "12:05",
-  "bar_index": 31,
-  "price": 10.34,
-  "level": 10.31,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 184.96,
+  "level": 184.36,
   "interval": "5m",
   "opening_range": {
-    "high": 10.31,
-    "low": 10.23,
+    "high": 184.36,
+    "low": 181.57,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-07T19:45:59Z",
-  "reason": "the 12:05 bar closed above the range high"
+  "checked_at": "2026-12-07T19:56:15Z",
+  "reason": "the 9:50 bar closed above the range high"
 }

@@ -83,12 +83,18 @@
    "AXON": "omitida: señal vieja (290 min)",
    "DHR": "omitida: señal vieja (295 min)",
    "ALNY": "omitida: señal vieja (290 min)",
-   "VALE": "omitida: señal vieja (155 min)"
+   "VALE": "omitida: señal vieja (155 min)",
+   "HCA": "omitida: timemachine: R promedio simulado -0.037 no es > 0",
+   "MELI": "omitida: señal vieja (291 min)",
+   "AVGO": "omitida: señal vieja (266 min)",
+   "AMGN": "omitida: señal vieja (301 min)",
+   "COIN": "omitida: señal vieja (301 min)",
+   "ABNB": "omitida: señal vieja (301 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796672572.900737,
+  "ultimo_scan": 1796673191.155666,
   "sombra": {
    "vistos": [
     "CBOE",
@@ -196,7 +202,8 @@
     "CMCSA",
     "AZO",
     "URI",
-    "VST"
+    "VST",
+    "HCA"
    ],
    "perdidos": [
     "DVN",
