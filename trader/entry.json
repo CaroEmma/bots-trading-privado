@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SPCX",
+  "symbol": "SSNC",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-07",
@@ -8,15 +8,15 @@
   "time": "9:55 AM",
   "bar_start": "09:50",
   "bar_index": 4,
-  "price": 132.15,
-  "level": 131.67,
+  "price": 78.09,
+  "level": 77.78,
   "interval": "5m",
   "opening_range": {
-    "high": 131.67,
-    "low": 126.88,
+    "high": 77.78,
+    "low": 76.9,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-07T20:06:31Z",
+  "checked_at": "2026-12-07T20:16:45Z",
   "reason": "the 9:50 bar closed above the range high"
 }

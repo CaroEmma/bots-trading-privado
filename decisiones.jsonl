@@ -1143,3 +1143,9 @@
 {"fecha": "2026-12-07", "hora": "15:03", "simbolo": "IBKR", "accion": "omitir", "motivo": "señal vieja (311 min)"}
 {"fecha": "2026-12-07", "hora": "15:03", "simbolo": "CHTR", "accion": "omitir", "motivo": "señal vieja (316 min)"}
 {"fecha": "2026-12-07", "hora": "15:03", "simbolo": "SPCX", "accion": "omitir", "motivo": "señal vieja (311 min)"}
+{"fecha": "2026-12-07", "hora": "15:08", "simbolo": "ARM", "accion": "omitir", "motivo": "señal vieja (291 min)"}
+{"fecha": "2026-12-07", "hora": "15:08", "simbolo": "PWR", "accion": "omitir", "motivo": "señal vieja (291 min)"}
+{"fecha": "2026-12-07", "hora": "15:08", "simbolo": "OKE", "accion": "omitir", "motivo": "señal vieja (316 min)"}
+{"fecha": "2026-12-07", "hora": "15:13", "simbolo": "DOCU", "accion": "omitir", "motivo": "señal vieja (326 min)"}
+{"fecha": "2026-12-07", "hora": "15:13", "simbolo": "FIX", "accion": "omitir", "motivo": "señal vieja (291 min)"}
+{"fecha": "2026-12-07", "hora": "15:13", "simbolo": "SSNC", "accion": "omitir", "motivo": "señal vieja (321 min)"}
