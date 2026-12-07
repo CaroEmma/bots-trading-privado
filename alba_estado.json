@@ -110,7 +110,16 @@
     "CEG",
     "MU",
     "ARM",
-    "PWR"
+    "PWR",
+    "PDD",
+    "FN",
+    "CIFR",
+    "SKHY",
+    "ENTG",
+    "ORCL",
+    "AVGO",
+    "FIX",
+    "WULF"
    ],
    "perdidos": [
     "DVN",
@@ -157,9 +166,10 @@
     "SHOP",
     "DXCM",
     "OCS",
-    "CPRT"
+    "CPRT",
+    "OKE"
    ],
-   "ultimo_scan": 1796657025.874741,
+   "ultimo_scan": 1796657679.00256,
    "limitado": 0,
    "errores": 0
   }
