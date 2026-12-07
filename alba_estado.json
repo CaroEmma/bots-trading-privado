@@ -14,12 +14,18 @@
    "PDD": "omitida: señal vieja (134 min)",
    "MAR": "omitida: señal vieja (169 min)",
    "PYPL": "omitida: señal vieja (169 min)",
-   "ASML": "omitida: señal vieja (164 min)"
+   "ASML": "omitida: señal vieja (164 min)",
+   "SAP": "omitida: señal vieja (180 min)",
+   "MCK": "omitida: señal vieja (175 min)",
+   "CB": "omitida: señal vieja (170 min)",
+   "OXY": "omitida: señal vieja (175 min)",
+   "HLT": "omitida: señal vieja (150 min)",
+   "CME": "omitida: señal vieja (180 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796665291.855149,
+  "ultimo_scan": 1796665934.079736,
   "sombra": {
    "vistos": [
     "CBOE",

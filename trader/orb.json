@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-07T17:41:31Z",
+  "created_at": "2026-12-07T17:52:14Z",
   "mode": "orb",
-  "as_of": "2026-12-07 12:41 ET",
+  "as_of": "2026-12-07 12:52 ET",
   "universe": 5910,
-  "scanned": 1243,
+  "scanned": 1231,
   "failed": 0,
-  "unconfirmed": 524,
+  "unconfirmed": 513,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -132,19 +132,6 @@
       "or_high": 267.31,
       "or_low": 259.71,
       "pct_over": 0.22
-    },
-    {
-      "symbol": "CNP",
-      "setups": [
-        "orb"
-      ],
-      "price": 42.19,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 42.15,
-      "or_low": 41.95,
-      "pct_over": 0.09
     },
     {
       "symbol": "COHR",
@@ -1276,6 +1263,19 @@
       "or_high": 126.07,
       "or_low": 123.61,
       "pct_over": 0.2
+    },
+    {
+      "symbol": "VSXY",
+      "setups": [
+        "orb"
+      ],
+      "price": 79.44,
+      "at": "10:25 AM",
+      "bar_start": "10:20",
+      "bar_index": 10,
+      "or_high": 79.24,
+      "or_low": 76.49,
+      "pct_over": 0.25
     },
     {
       "symbol": "WULF",
