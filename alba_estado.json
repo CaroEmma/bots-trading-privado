@@ -89,12 +89,18 @@
    "AVGO": "omitida: señal vieja (266 min)",
    "AMGN": "omitida: señal vieja (301 min)",
    "COIN": "omitida: señal vieja (301 min)",
-   "ABNB": "omitida: señal vieja (301 min)"
+   "ABNB": "omitida: señal vieja (301 min)",
+   "IDXX": "omitida: señal vieja (311 min)",
+   "HUT": "omitida: señal vieja (296 min)",
+   "DPZ": "omitida: señal vieja (306 min)",
+   "IBKR": "omitida: señal vieja (311 min)",
+   "CHTR": "omitida: señal vieja (316 min)",
+   "SPCX": "omitida: señal vieja (311 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796673191.155666,
+  "ultimo_scan": 1796673805.793417,
   "sombra": {
    "vistos": [
     "CBOE",
@@ -265,7 +271,8 @@
     "AON",
     "SNDK",
     "BDX",
-    "SSNC"
+    "SSNC",
+    "DPZ"
    ],
    "ultimo_scan": 1796664709.142345,
    "limitado": 0,
