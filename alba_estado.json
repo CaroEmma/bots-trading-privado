@@ -132,7 +132,8 @@
     "ARGX",
     "ATI",
     "AMAT",
-    "VALE"
+    "VALE",
+    "PBR"
    ],
    "perdidos": [
     "DVN",
@@ -187,9 +188,11 @@
     "IR",
     "VSXY",
     "HLT",
-    "MAR"
+    "MAR",
+    "MET",
+    "WST"
    ],
-   "ultimo_scan": 1796664073.522674,
+   "ultimo_scan": 1796664709.142345,
    "limitado": 0,
    "errores": 0
   }
