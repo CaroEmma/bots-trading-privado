@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "MMM",
+  "symbol": "AMAT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-07",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 192.61,
-  "level": 192.32,
+  "time": "12:10 PM",
+  "bar_start": "12:05",
+  "bar_index": 31,
+  "price": 312.04,
+  "level": 311.57,
   "interval": "5m",
   "opening_range": {
-    "high": 192.32,
-    "low": 189.59,
+    "high": 311.57,
+    "low": 304.03,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-07T18:54:26Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-07T19:05:01Z",
+  "reason": "the 12:05 bar closed above the range high"
 }

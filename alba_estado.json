@@ -53,12 +53,18 @@
    "BAH": "omitida: señal vieja (229 min)",
    "WAT": "omitida: señal vieja (239 min)",
    "CVNA": "omitida: señal vieja (234 min)",
-   "MMM": "omitida: señal vieja (239 min)"
+   "MMM": "omitida: señal vieja (239 min)",
+   "URI": "omitida: timemachine: R promedio simulado -0.04 no es > 0",
+   "AON": "omitida: señal vieja (239 min)",
+   "SNDK": "omitida: señal vieja (239 min)",
+   "VST": "omitida: timemachine: R promedio simulado -0.06 no es > 0",
+   "CEG": "omitida: señal vieja (225 min)",
+   "AMAT": "omitida: señal vieja (115 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796669467.463898,
+  "ultimo_scan": 1796670114.754735,
   "sombra": {
    "vistos": [
     "CBOE",
@@ -164,7 +170,9 @@
     "ORLY",
     "LRCX",
     "CMCSA",
-    "AZO"
+    "AZO",
+    "URI",
+    "VST"
    ],
    "perdidos": [
     "DVN",
@@ -222,7 +230,9 @@
     "MAR",
     "MET",
     "WST",
-    "IBKR"
+    "IBKR",
+    "AON",
+    "SNDK"
    ],
    "ultimo_scan": 1796664709.142345,
    "limitado": 0,
