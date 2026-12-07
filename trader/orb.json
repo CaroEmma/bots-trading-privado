@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-07T19:12:12Z",
+  "created_at": "2026-12-07T19:22:25Z",
   "mode": "orb",
-  "as_of": "2026-12-07 14:12 ET",
+  "as_of": "2026-12-07 14:22 ET",
   "universe": 5910,
-  "scanned": 972,
+  "scanned": 957,
   "failed": 0,
-  "unconfirmed": 360,
+  "unconfirmed": 353,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -680,6 +680,19 @@
       "pct_over": 0.1
     },
     {
+      "symbol": "SSNC",
+      "setups": [
+        "orb"
+      ],
+      "price": 78.09,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 77.78,
+      "or_low": 76.9,
+      "pct_over": 0.4
+    },
+    {
       "symbol": "TEM",
       "setups": [
         "orb"
@@ -769,6 +782,19 @@
       "or_high": 82.36,
       "or_low": 81.69,
       "pct_over": 0.27
+    },
+    {
+      "symbol": "AON",
+      "setups": [
+        "orb"
+      ],
+      "price": 339.3,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 339.26,
+      "or_low": 336.76,
+      "pct_over": 0.01
     },
     {
       "symbol": "APP",
@@ -938,19 +964,6 @@
       "or_high": 64.31,
       "or_low": 62.32,
       "pct_over": 0.44
-    },
-    {
-      "symbol": "NOK",
-      "setups": [
-        "orb"
-      ],
-      "price": 7.8,
-      "at": "10:05 AM",
-      "bar_start": "10:00",
-      "bar_index": 6,
-      "or_high": 7.79,
-      "or_low": 7.66,
-      "pct_over": 0.06
     },
     {
       "symbol": "NTAP",
@@ -1471,6 +1484,19 @@
       "or_high": 125.94,
       "or_low": 123.24,
       "pct_over": 0.06
+    },
+    {
+      "symbol": "BDX",
+      "setups": [
+        "orb"
+      ],
+      "price": 218.65,
+      "at": "2:05 PM",
+      "bar_start": "14:00",
+      "bar_index": 54,
+      "or_high": 218.59,
+      "or_low": 216.72,
+      "pct_over": 0.03
     }
   ]
 }

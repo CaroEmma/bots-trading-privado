@@ -65,12 +65,18 @@
    "PH": "omitida: señal vieja (135 min)",
    "HONA": "omitida: señal vieja (240 min)",
    "CHYM": "omitida: señal vieja (265 min)",
-   "LRCX": "omitida: señal vieja (40 min)"
+   "LRCX": "omitida: señal vieja (40 min)",
+   "BDX": "omitida: señal vieja (15 min)",
+   "XYZ": "omitida: señal vieja (265 min)",
+   "IR": "omitida: señal vieja (190 min)",
+   "NI": "omitida: señal vieja (275 min)",
+   "HWM": "omitida: señal vieja (260 min)",
+   "DELL": "omitida: señal vieja (225 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796670731.819461,
+  "ultimo_scan": 1796671344.84409,
   "sombra": {
    "vistos": [
     "CBOE",
@@ -238,7 +244,9 @@
     "WST",
     "IBKR",
     "AON",
-    "SNDK"
+    "SNDK",
+    "BDX",
+    "SSNC"
    ],
    "ultimo_scan": 1796664709.142345,
    "limitado": 0,

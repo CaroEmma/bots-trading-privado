@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "LRCX",
+  "symbol": "DELL",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-07",
   "status": "triggered",
-  "time": "1:35 PM",
-  "bar_start": "13:30",
-  "bar_index": 48,
-  "price": 190.48,
-  "level": 190.13,
+  "time": "10:40 AM",
+  "bar_start": "10:35",
+  "bar_index": 13,
+  "price": 335.49,
+  "level": 334.8,
   "interval": "5m",
   "opening_range": {
-    "high": 190.13,
-    "low": 183.45,
+    "high": 334.8,
+    "low": 318.88,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-07T19:15:16Z",
-  "reason": "the 13:30 bar closed above the range high"
+  "checked_at": "2026-12-07T19:25:29Z",
+  "reason": "the 10:35 bar closed above the range high"
 }
