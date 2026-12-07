@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CDE",
+  "symbol": "RKT",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "status": "triggered",
-  "time": "11:05 AM",
-  "bar_start": "11:00",
-  "bar_index": 18,
-  "price": 13.36,
-  "level": 13.36,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 15.31,
+  "level": 15.31,
   "interval": "5m",
   "opening_range": {
-    "high": 13.36,
-    "low": 13.02,
+    "high": 15.31,
+    "low": 15.01,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-04T16:14:40Z",
-  "reason": "the 11:00 bar closed above the range high"
+  "checked_at": "2026-12-07T14:54:12Z",
+  "reason": "the 9:45 bar closed above the range high"
 }

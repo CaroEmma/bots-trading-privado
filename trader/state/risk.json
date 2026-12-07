@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-04",
-  "now_new_york": "2026-12-04 11:14",
+  "date": "2026-12-07",
+  "now_new_york": "2026-12-07 09:54",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "CDE",
+      "symbol": "RKT",
       "side": "buy",
       "kind": "entry",
-      "amount": "6 shares",
-      "value_usd": 80.64,
-      "entry_ref": 13.44,
+      "amount": "5 shares",
+      "value_usd": 76.8,
+      "entry_ref": 15.36,
       "entry_ref_from": "plan",
-      "stop": 13.19,
-      "target": 13.7,
-      "risk_per_share": 0.25,
-      "max_loss": 1.5,
-      "reward_risk": 1.04,
-      "fingerprint": "47e2aa5c05aa50df",
+      "stop": 15.16,
+      "target": 15.61,
+      "risk_per_share": 0.2,
+      "max_loss": 1.0,
+      "reward_risk": 1.25,
+      "fingerprint": "af70c02ea999b78a",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 13.44 (the plan's entry), stop 13.19, target 13.70: risk 0.25 a share",
-        "max loss $1.50 (limit $50), reward:risk 1.04 (min 1)",
-        "today before this: 1 of 3 trades, $0.05 of $150 daily loss"
+        "entry 15.36 (the plan's entry), stop 15.16, target 15.61: risk 0.20 a share",
+        "max loss $1 (limit $50), reward:risk 1.25 (min 1)",
+        "today before this: 0 of 3 trades, $0 of $150 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 511.9,
+  "cash_after": 515.28,
   "today": {
-    "orders_placed": 1,
-    "entries_placed": 1,
-    "loss_at_risk": 0.05,
+    "orders_placed": 0,
+    "entries_placed": 0,
+    "loss_at_risk": 0.0,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-04T16:14:41Z",
-  "checked_at": "2026-12-04T16:14:41Z",
+  "prices_as_of": "2026-12-07T14:54:13Z",
+  "checked_at": "2026-12-07T14:54:14Z",
   "orders_file": "trader/orders.json"
 }

@@ -987,6 +987,32 @@
       "qty": "6",
       "price": 13.3633,
       "plain": "SELL 6 CDE at 13.36"
+    },
+    {
+      "at": "2026-12-07T09:50-05:00",
+      "date": "2026-12-07",
+      "index": 1,
+      "fingerprint": "af70c02ea999b78a",
+      "symbol": "RKT",
+      "side": "buy",
+      "qty": "5",
+      "kind": "entry",
+      "max_loss": 1.0,
+      "stop": 15.16,
+      "plain": "buy 5 RKT (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "dfd14c12-95ad-4735-8d90-c7fdc1c39de2",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-07T09:54:15-05:00",
+      "date": "2026-12-07",
+      "status": "filled",
+      "symbol": "RKT",
+      "side": "buy",
+      "qty": "5",
+      "price": 15.36,
+      "plain": "BUY 5 RKT at 15.36"
     }
   ]
 }

@@ -1,13 +1,60 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "RKT": {
+   "orden_id": "dfd14c12-95ad-4735-8d90-c7fdc1c39de2",
+   "qty": 5,
+   "entrada": 15.36,
+   "stop": 15.16,
+   "target": 15.61,
+   "fecha": "2026-12-07",
+   "hora": "09:50",
+   "max_loss": 1.0,
+   "tm": {
+    "mc_avg_R": 0.086,
+    "p_target": 0.3475,
+    "p_stop": 0.6224,
+    "hist_disparos": 33,
+    "hist_avg_R": -0.144,
+    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 34.8 % vs stop first 62.2 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-07",
-  "entradas": 0,
+  "entradas": 1,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "CBOE": "omitida: budget: No order: one share of CBOE costs $381.26, more than your cash limit (cash $592.08 in trader/portfolio.json minus the $500 buffer = $92.08 / 381.26). No order.",
+   "MA": "omitida: budget: No order: one share of MA costs $679.14, more than your cash limit (cash $592.08 in trader/portfolio.json minus the $500 buffer = $92.08 / 679.14). No order.",
+   "RKT": "COMPRADA"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1796655055.453464,
+  "sombra": {
+   "vistos": [
+    "CBOE",
+    "MA",
+    "RKT",
+    "AEM",
+    "HSY",
+    "MKTX",
+    "NDAQ",
+    "IDXX",
+    "OMC",
+    "SAP",
+    "AFRM",
+    "HL",
+    "ECHO",
+    "HLN",
+    "MPWR"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }
