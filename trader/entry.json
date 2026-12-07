@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "XOM",
+  "symbol": "ABT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-07",
@@ -8,15 +8,15 @@
   "time": "9:55 AM",
   "bar_start": "09:50",
   "bar_index": 4,
-  "price": 164.68,
-  "level": 164.53,
+  "price": 106.73,
+  "level": 106.61,
   "interval": "5m",
   "opening_range": {
-    "high": 164.53,
-    "low": 162.81,
+    "high": 106.61,
+    "low": 104.9,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-07T18:27:28Z",
+  "checked_at": "2026-12-07T18:38:14Z",
   "reason": "the 9:50 bar closed above the range high"
 }

@@ -38,12 +38,18 @@
    "NTRA": "omitida: señal vieja (207 min)",
    "RDDT": "omitida: señal vieja (172 min)",
    "ANT": "omitida: señal vieja (217 min)",
-   "XOM": "omitida: señal vieja (212 min)"
+   "XOM": "omitida: señal vieja (212 min)",
+   "PBR": "omitida: señal vieja (72 min)",
+   "SPOT": "omitida: señal vieja (217 min)",
+   "ICE": "omitida: señal vieja (202 min)",
+   "NVDA": "omitida: señal vieja (198 min)",
+   "DVN": "omitida: señal vieja (228 min)",
+   "ABT": "omitida: señal vieja (223 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796667849.333919,
+  "ultimo_scan": 1796668493.277551,
   "sombra": {
    "vistos": [
     "CBOE",
