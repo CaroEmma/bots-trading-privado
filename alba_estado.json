@@ -32,12 +32,18 @@
    "MRNA": "omitida: señal vieja (181 min)",
    "SBUX": "omitida: timemachine: R promedio simulado -0.027 no es > 0",
    "GLW": "omitida: señal vieja (206 min)",
-   "DGX": "omitida: señal vieja (201 min)"
+   "DGX": "omitida: señal vieja (201 min)",
+   "EOG": "omitida: señal vieja (207 min)",
+   "UL": "omitida: señal vieja (207 min)",
+   "NTRA": "omitida: señal vieja (207 min)",
+   "RDDT": "omitida: señal vieja (172 min)",
+   "ANT": "omitida: señal vieja (217 min)",
+   "XOM": "omitida: señal vieja (212 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796667206.080929,
+  "ultimo_scan": 1796667849.333919,
   "sombra": {
    "vistos": [
     "CBOE",
