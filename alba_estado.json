@@ -126,7 +126,8 @@
     "DELL",
     "HOOD",
     "APLD",
-    "RIOT"
+    "RIOT",
+    "MDB"
    ],
    "perdidos": [
     "DVN",
@@ -175,9 +176,10 @@
     "OCS",
     "CPRT",
     "OKE",
-    "HONA"
+    "HONA",
+    "NTAP"
    ],
-   "ultimo_scan": 1796658957.753334,
+   "ultimo_scan": 1796659595.748734,
    "limitado": 0,
    "errores": 0
   }
