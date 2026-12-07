@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SSNC",
+  "symbol": "MCO",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-07",
@@ -8,15 +8,15 @@
   "time": "9:55 AM",
   "bar_start": "09:50",
   "bar_index": 4,
-  "price": 78.09,
-  "level": 77.78,
+  "price": 502.82,
+  "level": 500.55,
   "interval": "5m",
   "opening_range": {
-    "high": 77.78,
-    "low": 76.9,
+    "high": 500.55,
+    "low": 493.77,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-07T20:16:45Z",
+  "checked_at": "2026-12-07T20:27:01Z",
   "reason": "the 9:50 bar closed above the range high"
 }
