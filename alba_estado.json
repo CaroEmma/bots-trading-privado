@@ -59,12 +59,18 @@
    "SNDK": "omitida: señal vieja (239 min)",
    "VST": "omitida: timemachine: R promedio simulado -0.06 no es > 0",
    "CEG": "omitida: señal vieja (225 min)",
-   "AMAT": "omitida: señal vieja (115 min)"
+   "AMAT": "omitida: señal vieja (115 min)",
+   "MO": "omitida: señal vieja (250 min)",
+   "MRVL": "omitida: señal vieja (235 min)",
+   "PH": "omitida: señal vieja (135 min)",
+   "HONA": "omitida: señal vieja (240 min)",
+   "CHYM": "omitida: señal vieja (265 min)",
+   "LRCX": "omitida: señal vieja (40 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796670114.754735,
+  "ultimo_scan": 1796670731.819461,
   "sombra": {
    "vistos": [
     "CBOE",

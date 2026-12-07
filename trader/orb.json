@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-07T19:01:55Z",
+  "created_at": "2026-12-07T19:12:12Z",
   "mode": "orb",
-  "as_of": "2026-12-07 14:01 ET",
+  "as_of": "2026-12-07 14:12 ET",
   "universe": 5910,
-  "scanned": 1013,
+  "scanned": 972,
   "failed": 0,
-  "unconfirmed": 389,
+  "unconfirmed": 360,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -615,19 +615,6 @@
       "pct_over": 0.05
     },
     {
-      "symbol": "RKT",
-      "setups": [
-        "orb"
-      ],
-      "price": 15.39,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 15.31,
-      "or_low": 15.01,
-      "pct_over": 0.52
-    },
-    {
       "symbol": "SE",
       "setups": [
         "orb"
@@ -693,6 +680,19 @@
       "pct_over": 0.1
     },
     {
+      "symbol": "TEM",
+      "setups": [
+        "orb"
+      ],
+      "price": 62.62,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 62.11,
+      "or_low": 60.07,
+      "pct_over": 0.81
+    },
+    {
       "symbol": "UL",
       "setups": [
         "orb"
@@ -704,6 +704,19 @@
       "or_high": 67.69,
       "or_low": 67.4,
       "pct_over": 0.07
+    },
+    {
+      "symbol": "WAT",
+      "setups": [
+        "orb"
+      ],
+      "price": 486.56,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 485.95,
+      "or_low": 481.99,
+      "pct_over": 0.13
     },
     {
       "symbol": "WST",
@@ -756,19 +769,6 @@
       "or_high": 82.36,
       "or_low": 81.69,
       "pct_over": 0.27
-    },
-    {
-      "symbol": "AON",
-      "setups": [
-        "orb"
-      ],
-      "price": 339.3,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 339.26,
-      "or_low": 336.76,
-      "pct_over": 0.01
     },
     {
       "symbol": "APP",
@@ -886,19 +886,6 @@
       "or_high": 55.11,
       "or_low": 54.59,
       "pct_over": 0.03
-    },
-    {
-      "symbol": "SNDK",
-      "setups": [
-        "orb"
-      ],
-      "price": 90.91,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 90.9,
-      "or_low": 88.29,
-      "pct_over": 0.01
     },
     {
       "symbol": "ASTS",
