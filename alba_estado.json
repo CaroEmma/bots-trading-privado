@@ -102,7 +102,15 @@
     "PLTR",
     "RKLB",
     "ASST",
-    "VEEA"
+    "VEEA",
+    "ICE",
+    "AMD",
+    "MRVL",
+    "NVDA",
+    "CEG",
+    "MU",
+    "ARM",
+    "PWR"
    ],
    "perdidos": [
     "DVN",
@@ -148,9 +156,10 @@
     "COHR",
     "SHOP",
     "DXCM",
-    "OCS"
+    "OCS",
+    "CPRT"
    ],
-   "ultimo_scan": 1796656386.243915,
+   "ultimo_scan": 1796657025.874741,
    "limitado": 0,
    "errores": 0
   }
