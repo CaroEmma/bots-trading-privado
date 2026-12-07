@@ -71,12 +71,18 @@
    "IR": "omitida: señal vieja (190 min)",
    "NI": "omitida: señal vieja (275 min)",
    "HWM": "omitida: señal vieja (260 min)",
-   "DELL": "omitida: señal vieja (225 min)"
+   "DELL": "omitida: señal vieja (225 min)",
+   "CIEN": "omitida: señal vieja (280 min)",
+   "ENTG": "omitida: señal vieja (245 min)",
+   "EQT": "omitida: señal vieja (280 min)",
+   "ORCL": "omitida: señal vieja (250 min)",
+   "TMO": "omitida: señal vieja (285 min)",
+   "VSXY": "omitida: señal vieja (250 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796671344.84409,
+  "ultimo_scan": 1796671958.665494,
   "sombra": {
    "vistos": [
     "CBOE",

@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "DELL",
+  "symbol": "VSXY",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-07",
   "status": "triggered",
-  "time": "10:40 AM",
-  "bar_start": "10:35",
-  "bar_index": 13,
-  "price": 335.49,
-  "level": 334.8,
+  "time": "10:25 AM",
+  "bar_start": "10:20",
+  "bar_index": 10,
+  "price": 79.44,
+  "level": 79.24,
   "interval": "5m",
   "opening_range": {
-    "high": 334.8,
-    "low": 318.88,
+    "high": 79.24,
+    "low": 76.49,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-07T19:25:29Z",
-  "reason": "the 10:35 bar closed above the range high"
+  "checked_at": "2026-12-07T19:35:44Z",
+  "reason": "the 10:20 bar closed above the range high"
 }
