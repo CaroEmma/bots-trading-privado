@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-07T20:23:55Z",
+  "created_at": "2026-12-07T20:29:04Z",
   "mode": "orb",
-  "as_of": "2026-12-07 15:23 ET",
+  "as_of": "2026-12-07 15:29 ET",
   "universe": 5910,
-  "scanned": 851,
+  "scanned": 846,
   "failed": 0,
-  "unconfirmed": 289,
+  "unconfirmed": 286,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -992,6 +992,19 @@
       "pct_over": 0.44
     },
     {
+      "symbol": "NOK",
+      "setups": [
+        "orb"
+      ],
+      "price": 7.8,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 7.79,
+      "or_low": 7.66,
+      "pct_over": 0.06
+    },
+    {
       "symbol": "NTAP",
       "setups": [
         "orb"
@@ -1516,13 +1529,13 @@
       "setups": [
         "orb"
       ],
-      "price": 290.64,
+      "price": 290.73,
       "at": "3:15 PM",
       "bar_start": "15:10",
       "bar_index": 68,
       "or_high": 290.12,
       "or_low": 279.58,
-      "pct_over": 0.18
+      "pct_over": 0.21
     }
   ]
 }

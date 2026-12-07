@@ -1155,3 +1155,6 @@
 {"fecha": "2026-12-07", "hora": "15:23", "simbolo": "VEEV", "accion": "omitir", "motivo": "señal vieja (337 min)"}
 {"fecha": "2026-12-07", "hora": "15:23", "simbolo": "MSTR", "accion": "omitir", "motivo": "señal vieja (322 min)"}
 {"fecha": "2026-12-07", "hora": "15:23", "simbolo": "MCO", "accion": "omitir", "motivo": "señal vieja (332 min)"}
+{"fecha": "2026-12-07", "hora": "15:29", "simbolo": "PGR", "accion": "omitir", "motivo": "señal vieja (337 min)"}
+{"fecha": "2026-12-07", "hora": "15:29", "simbolo": "ANET", "accion": "omitir", "motivo": "señal vieja (342 min)"}
+{"fecha": "2026-12-07", "hora": "15:29", "simbolo": "NFLX", "accion": "omitir", "motivo": "señal vieja (322 min)"}

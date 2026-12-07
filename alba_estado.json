@@ -107,12 +107,15 @@
    "EQIX": "omitida: señal vieja (331 min)",
    "VEEV": "omitida: señal vieja (337 min)",
    "MSTR": "omitida: señal vieja (322 min)",
-   "MCO": "omitida: señal vieja (332 min)"
+   "MCO": "omitida: señal vieja (332 min)",
+   "PGR": "omitida: señal vieja (337 min)",
+   "ANET": "omitida: señal vieja (342 min)",
+   "NFLX": "omitida: señal vieja (322 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796675035.658924,
+  "ultimo_scan": 1796675343.998509,
   "sombra": {
    "vistos": [
     "CBOE",
