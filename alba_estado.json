@@ -50,12 +50,15 @@
    "TRV": "omitida: señal vieja (233 min)",
    "MCD": "omitida: señal vieja (229 min)",
    "AMD": "omitida: señal vieja (214 min)",
-   "BAH": "omitida: señal vieja (229 min)"
+   "BAH": "omitida: señal vieja (229 min)",
+   "WAT": "omitida: señal vieja (239 min)",
+   "CVNA": "omitida: señal vieja (234 min)",
+   "MMM": "omitida: señal vieja (239 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796669144.720198,
+  "ultimo_scan": 1796669467.463898,
   "sombra": {
    "vistos": [
     "CBOE",
@@ -218,7 +221,8 @@
     "HLT",
     "MAR",
     "MET",
-    "WST"
+    "WST",
+    "IBKR"
    ],
    "ultimo_scan": 1796664709.142345,
    "limitado": 0,
