@@ -119,7 +119,14 @@
     "ORCL",
     "AVGO",
     "FIX",
-    "WULF"
+    "WULF",
+    "TCOM",
+    "F",
+    "RDDT",
+    "DELL",
+    "HOOD",
+    "APLD",
+    "RIOT"
    ],
    "perdidos": [
     "DVN",
@@ -167,9 +174,10 @@
     "DXCM",
     "OCS",
     "CPRT",
-    "OKE"
+    "OKE",
+    "HONA"
    ],
-   "ultimo_scan": 1796657679.00256,
+   "ultimo_scan": 1796658324.7795,
    "limitado": 0,
    "errores": 0
   }
