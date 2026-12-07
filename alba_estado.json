@@ -128,7 +128,11 @@
     "APLD",
     "RIOT",
     "MDB",
-    "PH"
+    "PH",
+    "ARGX",
+    "ATI",
+    "AMAT",
+    "VALE"
    ],
    "perdidos": [
     "DVN",
@@ -184,7 +188,7 @@
     "VSXY",
     "HLT"
    ],
-   "ultimo_scan": 1796662790.621732,
+   "ultimo_scan": 1796663432.207824,
    "limitado": 0,
    "errores": 0
   }
