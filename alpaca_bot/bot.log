@@ -835,3 +835,6 @@
 2026-12-08 16:31:49 UTC | Conectado a Alpaca PAPER | cuenta ACTIVE | equity=99999.88 USD
 2026-12-08 16:31:52 UTC | BTC/USD: vela 2026-12-08 12:00 UTC evaluada | close=46339.31 | entrada>64614.09 | salida<40834.23 | sin posicion
 2026-12-08 16:31:54 UTC | ETH/USD: vela 2026-12-08 12:00 UTC evaluada | close=1411.05 | entrada>1843.03 | salida<1243.29 | sin posicion
+2026-12-08 22:59:07 UTC | Conectado a Alpaca PAPER | cuenta ACTIVE | equity=99999.88 USD
+2026-12-08 22:59:09 UTC | BTC/USD: vela 2026-12-08 16:00 UTC evaluada | close=47653.45 | entrada>64614.09 | salida<40834.23 | sin posicion
+2026-12-08 22:59:12 UTC | ETH/USD: vela 2026-12-08 16:00 UTC evaluada | close=1434.08 | entrada>1843.03 | salida<1243.29 | sin posicion
