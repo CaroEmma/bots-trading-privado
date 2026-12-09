@@ -171,7 +171,8 @@
     "HD",
     "CASY",
     "NKE",
-    "URI"
+    "URI",
+    "LULU"
    ],
    "perdidos": [
     "CSX",
@@ -278,7 +279,7 @@
     "FHN",
     "LH"
    ],
-   "ultimo_scan": 1796839821.811101,
+   "ultimo_scan": 1796840500.636391,
    "limitado": 0,
    "errores": 0
   }
