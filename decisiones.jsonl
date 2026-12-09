@@ -1172,3 +1172,9 @@
 {"fecha": "2026-12-09", "hora": "10:13", "simbolo": "ANET", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.165 no es > 0", "tm": {"mc_avg_R": -0.165, "p_target": 0.2647, "p_stop": 0.7084, "hist_disparos": 28, "hist_avg_R": -0.095, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 26.5 % vs stop first 70.8 %)."}}
 {"fecha": "2026-12-09", "hora": "10:13", "simbolo": "LITE", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.087 no es > 0", "tm": {"mc_avg_R": -0.087, "p_target": 0.1916, "p_stop": 0.576, "hist_disparos": 29, "hist_avg_R": -0.224, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 25 % (target first 19.2 % vs stop first 57.6 %)."}}
 {"fecha": "2026-12-09", "hora": "10:13", "simbolo": "C", "accion": "omitir", "motivo": "señal vieja (21 min)"}
+{"fecha": "2026-12-09", "hora": "10:19", "simbolo": "CMCSA", "accion": "omitir", "motivo": "señal vieja (27 min)"}
+{"fecha": "2026-12-09", "hora": "10:19", "simbolo": "IVZ", "accion": "omitir", "motivo": "señal vieja (27 min)"}
+{"fecha": "2026-12-09", "hora": "10:19", "simbolo": "KLAC", "accion": "omitir", "motivo": "señal vieja (17 min)"}
+{"fecha": "2026-12-09", "hora": "10:24", "simbolo": "NEM", "accion": "omitir", "motivo": "señal vieja (12 min)"}
+{"fecha": "2026-12-09", "hora": "10:24", "simbolo": "NFLX", "accion": "omitir", "motivo": "señal vieja (37 min)"}
+{"fecha": "2026-12-09", "hora": "10:24", "simbolo": "GME", "accion": "omitir", "motivo": "señal vieja (32 min)"}

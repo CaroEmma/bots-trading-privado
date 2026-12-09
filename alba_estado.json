@@ -19,12 +19,18 @@
    "PLTR": "omitida: señal vieja (21 min)",
    "ANET": "omitida: timemachine: R promedio simulado -0.165 no es > 0",
    "LITE": "omitida: timemachine: R promedio simulado -0.087 no es > 0",
-   "C": "omitida: señal vieja (21 min)"
+   "C": "omitida: señal vieja (21 min)",
+   "CMCSA": "omitida: señal vieja (27 min)",
+   "IVZ": "omitida: señal vieja (27 min)",
+   "KLAC": "omitida: señal vieja (17 min)",
+   "NEM": "omitida: señal vieja (12 min)",
+   "NFLX": "omitida: señal vieja (37 min)",
+   "GME": "omitida: señal vieja (32 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796829194.951051,
+  "ultimo_scan": 1796829862.651647,
   "sombra": {
    "vistos": [
     "KMB",
@@ -96,7 +102,14 @@
     "ANT",
     "ALAB",
     "MPWR",
-    "AMD"
+    "AMD",
+    "NEM",
+    "CAT",
+    "WDC",
+    "APH",
+    "SNOW",
+    "RGTI",
+    "IONQ"
    ],
    "perdidos": [
     "CSX",

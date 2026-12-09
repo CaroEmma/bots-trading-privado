@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "C",
+  "symbol": "GME",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-09",
@@ -8,15 +8,15 @@
   "time": "9:55 AM",
   "bar_start": "09:50",
   "bar_index": 4,
-  "price": 113.98,
-  "level": 113.95,
+  "price": 26.0,
+  "level": 25.99,
   "interval": "5m",
   "opening_range": {
-    "high": 113.95,
-    "low": 112.42,
+    "high": 25.99,
+    "low": 24.7,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-09T15:16:43Z",
+  "checked_at": "2026-12-09T15:27:48Z",
   "reason": "the 9:50 bar closed above the range high"
 }
