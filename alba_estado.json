@@ -51,12 +51,18 @@
    "NU": "COMPRADA",
    "DE": "omitida: señal vieja (251 min)",
    "MWH": "omitida: señal vieja (31 min)",
-   "GLW": "omitida: señal vieja (251 min)"
+   "GLW": "omitida: señal vieja (251 min)",
+   "HONA": "omitida: señal vieja (222 min)",
+   "URI": "omitida: señal vieja (97 min)",
+   "DUK": "omitida: señal vieja (282 min)",
+   "RCL": "omitida: señal vieja (288 min)",
+   "EQIX": "omitida: señal vieja (288 min)",
+   "INTU": "omitida: señal vieja (208 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796844148.97054,
+  "ultimo_scan": 1796844857.831761,
   "sombra": {
    "vistos": [
     "KMB",
@@ -267,7 +273,9 @@
     "CNC",
     "DUK",
     "MWH",
-    "HONA"
+    "HONA",
+    "CTAS",
+    "DECK"
    ],
    "ultimo_scan": 1796843857.855023,
    "limitado": 0,

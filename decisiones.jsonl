@@ -1204,3 +1204,9 @@
 {"fecha": "2026-12-09", "hora": "14:22", "simbolo": "DE", "accion": "omitir", "motivo": "señal vieja (251 min)"}
 {"fecha": "2026-12-09", "hora": "14:22", "simbolo": "MWH", "accion": "omitir", "motivo": "señal vieja (31 min)"}
 {"fecha": "2026-12-09", "hora": "14:22", "simbolo": "GLW", "accion": "omitir", "motivo": "señal vieja (251 min)"}
+{"fecha": "2026-12-09", "hora": "14:28", "simbolo": "HONA", "accion": "omitir", "motivo": "señal vieja (222 min)"}
+{"fecha": "2026-12-09", "hora": "14:28", "simbolo": "URI", "accion": "omitir", "motivo": "señal vieja (97 min)"}
+{"fecha": "2026-12-09", "hora": "14:28", "simbolo": "DUK", "accion": "omitir", "motivo": "señal vieja (282 min)"}
+{"fecha": "2026-12-09", "hora": "14:34", "simbolo": "RCL", "accion": "omitir", "motivo": "señal vieja (288 min)"}
+{"fecha": "2026-12-09", "hora": "14:34", "simbolo": "EQIX", "accion": "omitir", "motivo": "señal vieja (288 min)"}
+{"fecha": "2026-12-09", "hora": "14:34", "simbolo": "INTU", "accion": "omitir", "motivo": "señal vieja (208 min)"}
