@@ -166,7 +166,8 @@
     "INTU",
     "SHEL",
     "XOM",
-    "CRDO"
+    "CRDO",
+    "EMR"
    ],
    "perdidos": [
     "CSX",
@@ -264,9 +265,10 @@
     "DE",
     "EQIX",
     "GLW",
-    "GSK"
+    "GSK",
+    "LUV"
    ],
-   "ultimo_scan": 1796836491.350798,
+   "ultimo_scan": 1796837154.450125,
    "limitado": 0,
    "errores": 0
   }
