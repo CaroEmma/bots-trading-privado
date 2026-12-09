@@ -1216,3 +1216,9 @@
 {"fecha": "2026-12-09", "hora": "14:46", "simbolo": "SPOT", "accion": "omitir", "motivo": "señal vieja (289 min)"}
 {"fecha": "2026-12-09", "hora": "14:46", "simbolo": "ADI", "accion": "omitir", "motivo": "señal vieja (284 min)"}
 {"fecha": "2026-12-09", "hora": "14:46", "simbolo": "TXN", "accion": "omitir", "motivo": "señal vieja (284 min)"}
+{"fecha": "2026-12-09", "hora": "14:52", "simbolo": "HD", "accion": "omitir", "motivo": "señal vieja (130 min)"}
+{"fecha": "2026-12-09", "hora": "14:52", "simbolo": "CSX", "accion": "omitir", "motivo": "señal vieja (305 min)"}
+{"fecha": "2026-12-09", "hora": "14:52", "simbolo": "PFE", "accion": "omitir", "motivo": "señal vieja (305 min)"}
+{"fecha": "2026-12-09", "hora": "14:57", "simbolo": "PGR", "accion": "omitir", "motivo": "señal vieja (281 min)"}
+{"fecha": "2026-12-09", "hora": "14:57", "simbolo": "DNTH", "accion": "omitir", "motivo": "timemachine sin resultado"}
+{"fecha": "2026-12-09", "hora": "14:57", "simbolo": "QCOM", "accion": "omitir", "motivo": "señal vieja (306 min)"}

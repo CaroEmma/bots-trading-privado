@@ -63,12 +63,18 @@
    "FIS": "omitida: señal vieja (279 min)",
    "SPOT": "omitida: señal vieja (289 min)",
    "ADI": "omitida: señal vieja (284 min)",
-   "TXN": "omitida: señal vieja (284 min)"
+   "TXN": "omitida: señal vieja (284 min)",
+   "HD": "omitida: señal vieja (130 min)",
+   "CSX": "omitida: señal vieja (305 min)",
+   "PFE": "omitida: señal vieja (305 min)",
+   "PGR": "omitida: señal vieja (281 min)",
+   "DNTH": "omitida: timemachine sin resultado",
+   "QCOM": "omitida: señal vieja (306 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796845565.502392,
+  "ultimo_scan": 1796846272.875043,
   "sombra": {
    "vistos": [
     "KMB",
@@ -169,7 +175,8 @@
     "NKE",
     "URI",
     "LULU",
-    "ROST"
+    "ROST",
+    "DNTH"
    ],
    "perdidos": [
     "CSX",
@@ -281,7 +288,9 @@
     "MWH",
     "HONA",
     "CTAS",
-    "DECK"
+    "DECK",
+    "PGR",
+    "CHRW"
    ],
    "ultimo_scan": 1796843857.855023,
    "limitado": 0,

@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "TXN",
+  "symbol": "QCOM",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-09",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 282.7,
-  "level": 282.44,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 159.53,
+  "level": 159.37,
   "interval": "5m",
   "opening_range": {
-    "high": 282.44,
-    "low": 275.01,
+    "high": 159.37,
+    "low": 155.62,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-09T19:49:56Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-09T20:01:48Z",
+  "reason": "the 9:50 bar closed above the range high"
 }
