@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-09T16:19:42Z",
+  "created_at": "2026-12-09T16:30:38Z",
   "mode": "orb",
-  "as_of": "2026-12-09 11:19 ET",
+  "as_of": "2026-12-09 11:30 ET",
   "universe": 5911,
-  "scanned": 1612,
+  "scanned": 1493,
   "failed": 0,
-  "unconfirmed": 1150,
+  "unconfirmed": 1059,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -119,6 +119,19 @@
       "or_high": 154.37,
       "or_low": 152.42,
       "pct_over": 0.28
+    },
+    {
+      "symbol": "BLK",
+      "setups": [
+        "orb"
+      ],
+      "price": 1148.41,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 1145.57,
+      "or_low": 1126.18,
+      "pct_over": 0.25
     },
     {
       "symbol": "BMNR",
@@ -275,19 +288,6 @@
       "or_high": 51.7,
       "or_low": 50.7,
       "pct_over": 0.37
-    },
-    {
-      "symbol": "GDDY",
-      "setups": [
-        "orb"
-      ],
-      "price": 104.0,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 103.75,
-      "or_low": 101.0,
-      "pct_over": 0.24
     },
     {
       "symbol": "GE",
@@ -522,19 +522,6 @@
       "or_high": 551.54,
       "or_low": 532.7,
       "pct_over": 0.62
-    },
-    {
-      "symbol": "MMM",
-      "setups": [
-        "orb"
-      ],
-      "price": 193.57,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 192.91,
-      "or_low": 190.23,
-      "pct_over": 0.34
     },
     {
       "symbol": "MRK",
@@ -1419,19 +1406,6 @@
       "or_high": 282.44,
       "or_low": 275.01,
       "pct_over": 0.09
-    },
-    {
-      "symbol": "VIK",
-      "setups": [
-        "orb"
-      ],
-      "price": 103.29,
-      "at": "10:05 AM",
-      "bar_start": "10:00",
-      "bar_index": 6,
-      "or_high": 103.27,
-      "or_low": 101.32,
-      "pct_over": 0.02
     },
     {
       "symbol": "ALAB",
