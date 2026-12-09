@@ -1210,3 +1210,9 @@
 {"fecha": "2026-12-09", "hora": "14:34", "simbolo": "RCL", "accion": "omitir", "motivo": "señal vieja (288 min)"}
 {"fecha": "2026-12-09", "hora": "14:34", "simbolo": "EQIX", "accion": "omitir", "motivo": "señal vieja (288 min)"}
 {"fecha": "2026-12-09", "hora": "14:34", "simbolo": "INTU", "accion": "omitir", "motivo": "señal vieja (208 min)"}
+{"fecha": "2026-12-09", "hora": "14:40", "simbolo": "XOM", "accion": "omitir", "motivo": "señal vieja (189 min)"}
+{"fecha": "2026-12-09", "hora": "14:40", "simbolo": "CRDO", "accion": "omitir", "motivo": "señal vieja (179 min)"}
+{"fecha": "2026-12-09", "hora": "14:40", "simbolo": "FIS", "accion": "omitir", "motivo": "señal vieja (279 min)"}
+{"fecha": "2026-12-09", "hora": "14:46", "simbolo": "SPOT", "accion": "omitir", "motivo": "señal vieja (289 min)"}
+{"fecha": "2026-12-09", "hora": "14:46", "simbolo": "ADI", "accion": "omitir", "motivo": "señal vieja (284 min)"}
+{"fecha": "2026-12-09", "hora": "14:46", "simbolo": "TXN", "accion": "omitir", "motivo": "señal vieja (284 min)"}

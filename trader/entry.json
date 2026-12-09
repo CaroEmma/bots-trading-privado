@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "INTU",
+  "symbol": "TXN",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-09",
   "status": "triggered",
-  "time": "11:10 AM",
-  "bar_start": "11:05",
-  "bar_index": 19,
-  "price": 287.05,
-  "level": 286.85,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 282.7,
+  "level": 282.44,
   "interval": "5m",
   "opening_range": {
-    "high": 286.85,
-    "low": 280.37,
+    "high": 282.44,
+    "low": 275.01,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-09T19:38:09Z",
-  "reason": "the 11:05 bar closed above the range high"
+  "checked_at": "2026-12-09T19:49:56Z",
+  "reason": "the 10:00 bar closed above the range high"
 }

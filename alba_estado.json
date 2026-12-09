@@ -57,12 +57,18 @@
    "DUK": "omitida: señal vieja (282 min)",
    "RCL": "omitida: señal vieja (288 min)",
    "EQIX": "omitida: señal vieja (288 min)",
-   "INTU": "omitida: señal vieja (208 min)"
+   "INTU": "omitida: señal vieja (208 min)",
+   "XOM": "omitida: señal vieja (189 min)",
+   "CRDO": "omitida: señal vieja (179 min)",
+   "FIS": "omitida: señal vieja (279 min)",
+   "SPOT": "omitida: señal vieja (289 min)",
+   "ADI": "omitida: señal vieja (284 min)",
+   "TXN": "omitida: señal vieja (284 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796844857.831761,
+  "ultimo_scan": 1796845565.502392,
   "sombra": {
    "vistos": [
     "KMB",
