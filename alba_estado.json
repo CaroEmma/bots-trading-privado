@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "NU": {
-   "orden_id": "fb266549-8512-441e-b64c-b7a05d52ace2",
-   "qty": 7,
-   "entrada": 12.958571,
-   "stop": 12.74,
-   "target": 13.46,
-   "fecha": "2026-12-09",
-   "hora": "11:08",
-   "max_loss": 1.68,
-   "tm": {
-    "mc_avg_R": 0.012,
-    "p_target": 0.0176,
-    "p_stop": 0.213,
-    "hist_disparos": 33,
-    "hist_avg_R": -0.076,
-    "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 8 % (target first 1.8 % vs stop first 21.3 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-09",
   "entradas": 2,
-  "pnl": -0.10999999999999943,
-  "r": -1.100000000000057,
+  "pnl": -1.6399969999999922,
+  "r": -2.100000000000057,
   "evaluados": {
    "KMB": "omitida: budget: No order: one share of KMB costs $108.70, more than your cash limit (cash $591.09 in trader/portfolio.json minus the $500 buffer = $91.09 / 108.70). No order.",
    "EW": "omitida: budget: No order: one share of EW costs $107.27, more than your cash limit (cash $591.09 in trader/portfolio.json minus the $500 buffer = $91.09 / 107.27). No order.",
@@ -67,12 +48,15 @@
    "UNP": "omitida: señal vieja (76 min)",
    "BAC": "omitida: señal vieja (71 min)",
    "VIK": "omitida: señal vieja (67 min)",
-   "NU": "COMPRADA"
+   "NU": "COMPRADA",
+   "DE": "omitida: señal vieja (251 min)",
+   "MWH": "omitida: señal vieja (31 min)",
+   "GLW": "omitida: señal vieja (251 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796832519.331948,
+  "ultimo_scan": 1796844148.97054,
   "sombra": {
    "vistos": [
     "KMB",
@@ -281,9 +265,11 @@
     "LH",
     "KEY",
     "CNC",
-    "DUK"
+    "DUK",
+    "MWH",
+    "HONA"
    ],
-   "ultimo_scan": 1796843504.922719,
+   "ultimo_scan": 1796843857.855023,
    "limitado": 0,
    "errores": 0
   }

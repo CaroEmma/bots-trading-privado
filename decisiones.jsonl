@@ -1201,3 +1201,6 @@
 {"fecha": "2026-12-09", "hora": "11:03", "simbolo": "BAC", "accion": "omitir", "motivo": "señal vieja (71 min)"}
 {"fecha": "2026-12-09", "hora": "11:08", "simbolo": "VIK", "accion": "omitir", "motivo": "señal vieja (67 min)"}
 {"fecha": "2026-12-09", "hora": "11:08", "simbolo": "NU", "accion": "comprar", "motivo": "todas las skills en verde", "qty": 7, "fill": 12.958571, "stop": 12.74, "target": 13.46, "tm": {"mc_avg_R": 0.012, "p_target": 0.0176, "p_stop": 0.213, "hist_disparos": 33, "hist_avg_R": -0.076, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 8 % (target first 1.8 % vs stop first 21.3 %)."}}
+{"fecha": "2026-12-09", "hora": "14:22", "simbolo": "DE", "accion": "omitir", "motivo": "señal vieja (251 min)"}
+{"fecha": "2026-12-09", "hora": "14:22", "simbolo": "MWH", "accion": "omitir", "motivo": "señal vieja (31 min)"}
+{"fecha": "2026-12-09", "hora": "14:22", "simbolo": "GLW", "accion": "omitir", "motivo": "señal vieja (251 min)"}

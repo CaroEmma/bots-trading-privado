@@ -1085,6 +1085,16 @@
       "qty": "7",
       "price": 12.9586,
       "plain": "BUY 7 NU at 12.96"
+    },
+    {
+      "at": "2026-12-09T14:22:29-05:00",
+      "date": "2026-12-09",
+      "status": "filled",
+      "symbol": "NU",
+      "side": "sell",
+      "qty": "7",
+      "price": 12.74,
+      "plain": "SELL 7 NU at 12.74"
     }
   ]
 }
