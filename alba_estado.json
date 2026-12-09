@@ -162,7 +162,8 @@
     "CSCO",
     "GEV",
     "CIEN",
-    "NU"
+    "NU",
+    "INTU"
    ],
    "perdidos": [
     "CSX",
@@ -254,9 +255,10 @@
     "UNP",
     "CI",
     "VIK",
-    "MDLZ"
+    "MDLZ",
+    "VST"
    ],
-   "ultimo_scan": 0,
+   "ultimo_scan": 1796833182.823361,
    "limitado": 0,
    "errores": 0
   }
