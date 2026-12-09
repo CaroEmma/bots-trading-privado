@@ -169,7 +169,9 @@
     "CRDO",
     "EMR",
     "HD",
-    "CASY"
+    "CASY",
+    "NKE",
+    "URI"
    ],
    "perdidos": [
     "CSX",
@@ -270,9 +272,11 @@
     "GSK",
     "LUV",
     "KHC",
-    "XHG"
+    "XHG",
+    "WAT",
+    "SO"
    ],
-   "ultimo_scan": 1796838478.120443,
+   "ultimo_scan": 1796839151.141133,
    "limitado": 0,
    "errores": 0
   }
