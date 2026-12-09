@@ -81,12 +81,15 @@
    "CBRS": "omitida: señal vieja (294 min)",
    "BNY": "omitida: señal vieja (335 min)",
    "CVS": "omitida: señal vieja (335 min)",
-   "PH": "omitida: señal vieja (335 min)"
+   "PH": "omitida: señal vieja (335 min)",
+   "ADP": "omitida: señal vieja (331 min)",
+   "EBAY": "omitida: señal vieja (336 min)",
+   "OKTA": "omitida: señal vieja (331 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796847695.496137,
+  "ultimo_scan": 1796848051.238638,
   "sombra": {
    "vistos": [
     "KMB",

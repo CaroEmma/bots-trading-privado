@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "PH",
+  "symbol": "OKTA",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-09",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 958.12,
-  "level": 956.87,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 219.88,
+  "level": 219.59,
   "interval": "5m",
   "opening_range": {
-    "high": 956.87,
-    "low": 937.66,
+    "high": 219.59,
+    "low": 214.35,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-09T20:25:28Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-09T20:31:23Z",
+  "reason": "the 9:55 bar closed above the range high"
 }

@@ -1234,3 +1234,6 @@
 {"fecha": "2026-12-09", "hora": "15:21", "simbolo": "BNY", "accion": "omitir", "motivo": "señal vieja (335 min)"}
 {"fecha": "2026-12-09", "hora": "15:21", "simbolo": "CVS", "accion": "omitir", "motivo": "señal vieja (335 min)"}
 {"fecha": "2026-12-09", "hora": "15:21", "simbolo": "PH", "accion": "omitir", "motivo": "señal vieja (335 min)"}
+{"fecha": "2026-12-09", "hora": "15:27", "simbolo": "ADP", "accion": "omitir", "motivo": "señal vieja (331 min)"}
+{"fecha": "2026-12-09", "hora": "15:27", "simbolo": "EBAY", "accion": "omitir", "motivo": "señal vieja (336 min)"}
+{"fecha": "2026-12-09", "hora": "15:27", "simbolo": "OKTA", "accion": "omitir", "motivo": "señal vieja (331 min)"}
