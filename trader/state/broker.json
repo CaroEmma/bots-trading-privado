@@ -1059,6 +1059,32 @@
       "qty": "1",
       "price": 79.63,
       "plain": "SELL 1 XEL at 79.63"
+    },
+    {
+      "at": "2026-12-09T11:08-05:00",
+      "date": "2026-12-09",
+      "index": 1,
+      "fingerprint": "f55618f94fa1d192",
+      "symbol": "NU",
+      "side": "buy",
+      "qty": "7",
+      "kind": "entry",
+      "max_loss": 1.68,
+      "stop": 12.74,
+      "plain": "buy 7 NU (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "fb266549-8512-441e-b64c-b7a05d52ace2",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-09T11:12:08-05:00",
+      "date": "2026-12-09",
+      "status": "filled",
+      "symbol": "NU",
+      "side": "buy",
+      "qty": "7",
+      "price": 12.9586,
+      "plain": "BUY 7 NU at 12.96"
     }
   ]
 }

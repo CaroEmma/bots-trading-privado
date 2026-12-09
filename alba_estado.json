@@ -1,8 +1,27 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "NU": {
+   "orden_id": "fb266549-8512-441e-b64c-b7a05d52ace2",
+   "qty": 7,
+   "entrada": 12.958571,
+   "stop": 12.74,
+   "target": 13.46,
+   "fecha": "2026-12-09",
+   "hora": "11:08",
+   "max_loss": 1.68,
+   "tm": {
+    "mc_avg_R": 0.012,
+    "p_target": 0.0176,
+    "p_stop": 0.213,
+    "hist_disparos": 33,
+    "hist_avg_R": -0.076,
+    "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 8 % (target first 1.8 % vs stop first 21.3 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-09",
-  "entradas": 1,
+  "entradas": 2,
   "pnl": -0.10999999999999943,
   "r": -1.100000000000057,
   "evaluados": {
@@ -43,12 +62,17 @@
    "PEP": "omitida: señal vieja (65 min)",
    "RKT": "omitida: señal vieja (71 min)",
    "SHOP": "omitida: señal vieja (66 min)",
-   "SMCI": "omitida: señal vieja (66 min)"
+   "SMCI": "omitida: señal vieja (66 min)",
+   "HON": "omitida: señal vieja (76 min)",
+   "UNP": "omitida: señal vieja (76 min)",
+   "BAC": "omitida: señal vieja (71 min)",
+   "VIK": "omitida: señal vieja (67 min)",
+   "NU": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796831860.915812,
+  "ultimo_scan": 1796832519.331948,
   "sombra": {
    "vistos": [
     "KMB",
@@ -137,7 +161,8 @@
     "TJX",
     "CSCO",
     "GEV",
-    "CIEN"
+    "CIEN",
+    "NU"
    ],
    "perdidos": [
     "CSX",
@@ -227,7 +252,9 @@
     "HUM",
     "GPC",
     "UNP",
-    "CI"
+    "CI",
+    "VIK",
+    "MDLZ"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

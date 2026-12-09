@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T15:55:35Z",
+  "as_of": "2026-12-09T16:12:06Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -84,7 +84,8 @@
     "GE": 342.125,
     "XEL": 79.75,
     "ARM": 159.235,
-    "GEV": 746.46
+    "GEV": 746.46,
+    "NU": 12.95
   },
   "detail": {
     "SPCX": {
@@ -578,6 +579,12 @@
       "time": "2026-12-09T15:55:35Z",
       "source": "yahoo",
       "fetched": "2026-12-09T15:55:35Z"
+    },
+    "NU": {
+      "prev_close": 12.01,
+      "time": "2026-12-09T16:12:03Z",
+      "source": "yahoo",
+      "fetched": "2026-12-09T16:12:06Z"
     }
   }
 }
