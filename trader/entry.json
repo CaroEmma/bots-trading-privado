@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "GE",
+  "symbol": "IBM",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-09",
@@ -8,15 +8,15 @@
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 343.55,
-  "level": 343.5,
+  "price": 289.43,
+  "level": 289.39,
   "interval": "5m",
   "opening_range": {
-    "high": 343.5,
-    "low": 335.42,
+    "high": 289.39,
+    "low": 283.27,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-09T14:53:47Z",
+  "checked_at": "2026-12-09T15:05:17Z",
   "reason": "the 9:45 bar closed above the range high"
 }

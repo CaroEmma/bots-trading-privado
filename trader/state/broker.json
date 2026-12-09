@@ -1023,6 +1023,42 @@
       "qty": "5",
       "price": 15.162,
       "plain": "SELL 5 RKT at 15.16"
+    },
+    {
+      "at": "2026-12-09T09:56-05:00",
+      "date": "2026-12-09",
+      "index": 1,
+      "fingerprint": "6c5f78d98b97b85b",
+      "symbol": "XEL",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.23,
+      "stop": 79.64,
+      "plain": "buy 1 XEL (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "10e97f9f-05ca-4b50-9221-d339f705daf6",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-09T09:59:27-05:00",
+      "date": "2026-12-09",
+      "status": "filled",
+      "symbol": "XEL",
+      "side": "buy",
+      "qty": "1",
+      "price": 79.74,
+      "plain": "BUY 1 XEL at 79.74"
+    },
+    {
+      "at": "2026-12-09T10:00:45-05:00",
+      "date": "2026-12-09",
+      "status": "filled",
+      "symbol": "XEL",
+      "side": "sell",
+      "qty": "1",
+      "price": 79.63,
+      "plain": "SELL 1 XEL at 79.63"
     }
   ]
 }
