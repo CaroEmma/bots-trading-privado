@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T14:54:13Z",
+  "as_of": "2026-12-09T14:53:49Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -76,10 +76,12 @@
     "MA": 679.14,
     "HSY": 176.08,
     "XYL": 101.6,
-    "KMB": 110.85,
+    "KMB": 108.49,
     "QGEN": 49.06,
     "CDE": 13.44,
-    "RKT": 15.355
+    "RKT": 15.355,
+    "EW": 106.985,
+    "GE": 342.125
   },
   "detail": {
     "SPCX": {
@@ -521,10 +523,10 @@
       "fetched": "2026-12-04T14:59:05Z"
     },
     "KMB": {
-      "prev_close": 108.28,
-      "time": "2026-12-04T15:04:32Z",
+      "prev_close": 108.21,
+      "time": "2026-12-09T14:53:40Z",
       "source": "yahoo",
-      "fetched": "2026-12-04T15:04:40Z"
+      "fetched": "2026-12-09T14:53:44Z"
     },
     "QGEN": {
       "prev_close": 49.16,
@@ -543,6 +545,18 @@
       "time": "2026-12-07T14:54:12Z",
       "source": "yahoo",
       "fetched": "2026-12-07T14:54:13Z"
+    },
+    "EW": {
+      "prev_close": 107.05,
+      "time": "2026-12-09T14:53:43Z",
+      "source": "yahoo",
+      "fetched": "2026-12-09T14:53:47Z"
+    },
+    "GE": {
+      "prev_close": 334.71,
+      "time": "2026-12-09T14:53:36Z",
+      "source": "yahoo",
+      "fetched": "2026-12-09T14:53:49Z"
     }
   }
 }

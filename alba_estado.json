@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "KMB": "omitida: budget: No order: one share of KMB costs $108.70, more than your cash limit (cash $591.09 in trader/portfolio.json minus the $500 buffer = $91.09 / 108.70). No order.",
+   "EW": "omitida: budget: No order: one share of EW costs $107.27, more than your cash limit (cash $591.09 in trader/portfolio.json minus the $500 buffer = $91.09 / 107.27). No order.",
+   "GE": "omitida: budget: No order: one share of GE costs $343.55, more than your cash limit (cash $591.09 in trader/portfolio.json minus the $500 buffer = $91.09 / 343.55). No order."
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1796827814.974134,
+  "sombra": {
+   "vistos": [
+    "KMB",
+    "EW",
+    "GE",
+    "XEL",
+    "AVAV",
+    "IBM",
+    "TT",
+    "PLTR",
+    "NFLX",
+    "RCL",
+    "PNC",
+    "ALLE",
+    "HBAN",
+    "PEP",
+    "ROK"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }
