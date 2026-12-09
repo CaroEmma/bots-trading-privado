@@ -167,7 +167,9 @@
     "SHEL",
     "XOM",
     "CRDO",
-    "EMR"
+    "EMR",
+    "HD",
+    "CASY"
    ],
    "perdidos": [
     "CSX",
@@ -270,7 +272,7 @@
     "KHC",
     "XHG"
    ],
-   "ultimo_scan": 1796837819.347331,
+   "ultimo_scan": 1796838478.120443,
    "limitado": 0,
    "errores": 0
   }
