@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-09T18:44:05Z",
+  "created_at": "2026-12-09T18:49:41Z",
   "mode": "orb",
-  "as_of": "2026-12-09 13:44 ET",
+  "as_of": "2026-12-09 13:49 ET",
   "universe": 5911,
-  "scanned": 967,
+  "scanned": 957,
   "failed": 0,
-  "unconfirmed": 635,
+  "unconfirmed": 628,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -1395,6 +1395,19 @@
       "pct_over": 0.02
     },
     {
+      "symbol": "FIS",
+      "setups": [
+        "orb"
+      ],
+      "price": 25.39,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 25.37,
+      "or_low": 24.91,
+      "pct_over": 0.08
+    },
+    {
       "symbol": "KLAC",
       "setups": [
         "orb"
@@ -1406,19 +1419,6 @@
       "or_high": 140.99,
       "or_low": 138.0,
       "pct_over": 0.03
-    },
-    {
-      "symbol": "ORLY",
-      "setups": [
-        "orb"
-      ],
-      "price": 91.57,
-      "at": "10:05 AM",
-      "bar_start": "10:00",
-      "bar_index": 6,
-      "or_high": 91.37,
-      "or_low": 90.18,
-      "pct_over": 0.22
     },
     {
       "symbol": "TXN",
