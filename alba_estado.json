@@ -25,12 +25,18 @@
    "KLAC": "omitida: señal vieja (17 min)",
    "NEM": "omitida: señal vieja (12 min)",
    "NFLX": "omitida: señal vieja (37 min)",
-   "GME": "omitida: señal vieja (32 min)"
+   "GME": "omitida: señal vieja (32 min)",
+   "COP": "omitida: señal vieja (28 min)",
+   "CMI": "omitida: señal vieja (43 min)",
+   "VLO": "omitida: señal vieja (23 min)",
+   "DELL": "omitida: timemachine: R promedio simulado -0.083 no es > 0",
+   "ARM": "omitida: budget: No order: one share of ARM costs $159.24, more than your cash limit (cash $590.98 in trader/portfolio.json minus the $500 buffer = $90.98 / 159.24). No order.",
+   "STX": "omitida: budget: No order: one share of STX costs $526.93, more than your cash limit (cash $590.98 in trader/portfolio.json minus the $500 buffer = $90.98 / 526.93). No order."
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796829862.651647,
+  "ultimo_scan": 1796830520.258849,
   "sombra": {
    "vistos": [
     "KMB",
@@ -109,7 +115,14 @@
     "APH",
     "SNOW",
     "RGTI",
-    "IONQ"
+    "IONQ",
+    "CBRS",
+    "DELL",
+    "ARM",
+    "STX",
+    "ETN",
+    "LPLA",
+    "TJX"
    ],
    "perdidos": [
     "CSX",
@@ -194,7 +207,10 @@
     "CHWY",
     "UAL",
     "MARA",
-    "CRH"
+    "CRH",
+    "CCEP",
+    "HUM",
+    "GPC"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

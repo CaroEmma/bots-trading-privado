@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "GME",
+  "symbol": "STX",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-09",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 26.0,
-  "level": 25.99,
+  "time": "10:30 AM",
+  "bar_start": "10:25",
+  "bar_index": 11,
+  "price": 526.42,
+  "level": 526.31,
   "interval": "5m",
   "opening_range": {
-    "high": 25.99,
-    "low": 24.7,
+    "high": 526.31,
+    "low": 507.03,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-09T15:27:48Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-09T15:38:51Z",
+  "reason": "the 10:25 bar closed above the range high"
 }
