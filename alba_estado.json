@@ -172,7 +172,8 @@
     "CASY",
     "NKE",
     "URI",
-    "LULU"
+    "LULU",
+    "ROST"
    ],
    "perdidos": [
     "CSX",
@@ -277,9 +278,10 @@
     "WAT",
     "SO",
     "FHN",
-    "LH"
+    "LH",
+    "KEY"
    ],
-   "ultimo_scan": 1796840500.636391,
+   "ultimo_scan": 1796841169.021563,
    "limitado": 0,
    "errores": 0
   }
