@@ -31,12 +31,18 @@
    "VLO": "omitida: señal vieja (23 min)",
    "DELL": "omitida: timemachine: R promedio simulado -0.083 no es > 0",
    "ARM": "omitida: budget: No order: one share of ARM costs $159.24, more than your cash limit (cash $590.98 in trader/portfolio.json minus the $500 buffer = $90.98 / 159.24). No order.",
-   "STX": "omitida: budget: No order: one share of STX costs $526.93, more than your cash limit (cash $590.98 in trader/portfolio.json minus the $500 buffer = $90.98 / 526.93). No order."
+   "STX": "omitida: budget: No order: one share of STX costs $526.93, more than your cash limit (cash $590.98 in trader/portfolio.json minus the $500 buffer = $90.98 / 526.93). No order.",
+   "ETN": "omitida: señal vieja (14 min)",
+   "LPLA": "omitida: señal vieja (14 min)",
+   "PNC": "omitida: señal vieja (54 min)",
+   "SMDS": "omitida: señal vieja (50 min)",
+   "MPC": "omitida: señal vieja (50 min)",
+   "CSCO": "omitida: budget: No order: one share of CSCO costs $118.75, more than your cash limit (cash $590.98 in trader/portfolio.json minus the $500 buffer = $90.98 / 118.75). No order."
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796830520.258849,
+  "ultimo_scan": 1796831187.717322,
   "sombra": {
    "vistos": [
     "KMB",
@@ -122,7 +128,8 @@
     "STX",
     "ETN",
     "LPLA",
-    "TJX"
+    "TJX",
+    "CSCO"
    ],
    "perdidos": [
     "CSX",
@@ -210,7 +217,9 @@
     "CRH",
     "CCEP",
     "HUM",
-    "GPC"
+    "GPC",
+    "UNP",
+    "CI"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
