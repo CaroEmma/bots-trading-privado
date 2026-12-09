@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "QCOM",
+  "symbol": "ABBV",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-09",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 159.53,
-  "level": 159.37,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 291.3,
+  "level": 290.94,
   "interval": "5m",
   "opening_range": {
-    "high": 159.37,
-    "low": 155.62,
+    "high": 290.94,
+    "low": 287.27,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-09T20:01:48Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-09T20:13:37Z",
+  "reason": "the 9:45 bar closed above the range high"
 }

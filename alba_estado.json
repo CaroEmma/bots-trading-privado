@@ -69,12 +69,18 @@
    "PFE": "omitida: señal vieja (305 min)",
    "PGR": "omitida: señal vieja (281 min)",
    "DNTH": "omitida: timemachine sin resultado",
-   "QCOM": "omitida: señal vieja (306 min)"
+   "QCOM": "omitida: señal vieja (306 min)",
+   "MRVL": "omitida: señal vieja (297 min)",
+   "NKE": "omitida: señal vieja (137 min)",
+   "GS": "omitida: señal vieja (317 min)",
+   "ISRG": "omitida: señal vieja (313 min)",
+   "COHR": "omitida: señal vieja (303 min)",
+   "ABBV": "omitida: señal vieja (323 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796846272.875043,
+  "ultimo_scan": 1796846986.129436,
   "sombra": {
    "vistos": [
     "KMB",
@@ -290,7 +296,9 @@
     "CTAS",
     "DECK",
     "PGR",
-    "CHRW"
+    "CHRW",
+    "W",
+    "PH"
    ],
    "ultimo_scan": 1796843857.855023,
    "limitado": 0,
