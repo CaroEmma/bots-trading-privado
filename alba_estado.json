@@ -37,12 +37,18 @@
    "PNC": "omitida: señal vieja (54 min)",
    "SMDS": "omitida: señal vieja (50 min)",
    "MPC": "omitida: señal vieja (50 min)",
-   "CSCO": "omitida: budget: No order: one share of CSCO costs $118.75, more than your cash limit (cash $590.98 in trader/portfolio.json minus the $500 buffer = $90.98 / 118.75). No order."
+   "CSCO": "omitida: budget: No order: one share of CSCO costs $118.75, more than your cash limit (cash $590.98 in trader/portfolio.json minus the $500 buffer = $90.98 / 118.75). No order.",
+   "GEV": "omitida: budget: No order: one share of GEV costs $747.40, more than your cash limit (cash $590.98 in trader/portfolio.json minus the $500 buffer = $90.98 / 747.40). No order.",
+   "ORCL": "omitida: señal vieja (65 min)",
+   "PEP": "omitida: señal vieja (65 min)",
+   "RKT": "omitida: señal vieja (71 min)",
+   "SHOP": "omitida: señal vieja (66 min)",
+   "SMCI": "omitida: señal vieja (66 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796831187.717322,
+  "ultimo_scan": 1796831860.915812,
   "sombra": {
    "vistos": [
     "KMB",
@@ -129,7 +135,9 @@
     "ETN",
     "LPLA",
     "TJX",
-    "CSCO"
+    "CSCO",
+    "GEV",
+    "CIEN"
    ],
    "perdidos": [
     "CSX",

@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CSCO",
+  "symbol": "SMCI",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-09",
   "status": "triggered",
-  "time": "10:45 AM",
-  "bar_start": "10:40",
-  "bar_index": 14,
-  "price": 118.56,
-  "level": 118.49,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 23.61,
+  "level": 23.59,
   "interval": "5m",
   "opening_range": {
-    "high": 118.49,
-    "low": 116.68,
+    "high": 23.59,
+    "low": 22.61,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-09T15:50:06Z",
-  "reason": "the 10:40 bar closed above the range high"
+  "checked_at": "2026-12-09T16:01:06Z",
+  "reason": "the 9:50 bar closed above the range high"
 }

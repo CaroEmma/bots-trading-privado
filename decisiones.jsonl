@@ -1190,3 +1190,9 @@
 {"fecha": "2026-12-09", "hora": "10:46", "simbolo": "SMDS", "accion": "omitir", "motivo": "señal vieja (50 min)"}
 {"fecha": "2026-12-09", "hora": "10:46", "simbolo": "MPC", "accion": "omitir", "motivo": "señal vieja (50 min)"}
 {"fecha": "2026-12-09", "hora": "10:46", "simbolo": "CSCO", "accion": "omitir", "motivo": "budget: No order: one share of CSCO costs $118.75, more than your cash limit (cash $590.98 in trader/portfolio.json minus the $500 buffer = $90.98 / 118.75). No order.", "tm": {"mc_avg_R": 0.067, "p_target": 0.1893, "p_stop": 0.4672, "hist_disparos": 35, "hist_avg_R": 0.143, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 18.9 % vs stop first 46.7 %)."}}
+{"fecha": "2026-12-09", "hora": "10:52", "simbolo": "GEV", "accion": "omitir", "motivo": "budget: No order: one share of GEV costs $747.40, more than your cash limit (cash $590.98 in trader/portfolio.json minus the $500 buffer = $90.98 / 747.40). No order.", "tm": {"mc_avg_R": 0.124, "p_target": 0.1718, "p_stop": 0.4251, "hist_disparos": 30, "hist_avg_R": -0.084, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 17.2 % vs stop first 42.5 %)."}}
+{"fecha": "2026-12-09", "hora": "10:52", "simbolo": "ORCL", "accion": "omitir", "motivo": "señal vieja (65 min)"}
+{"fecha": "2026-12-09", "hora": "10:52", "simbolo": "PEP", "accion": "omitir", "motivo": "señal vieja (65 min)"}
+{"fecha": "2026-12-09", "hora": "10:57", "simbolo": "RKT", "accion": "omitir", "motivo": "señal vieja (71 min)"}
+{"fecha": "2026-12-09", "hora": "10:57", "simbolo": "SHOP", "accion": "omitir", "motivo": "señal vieja (66 min)"}
+{"fecha": "2026-12-09", "hora": "10:57", "simbolo": "SMCI", "accion": "omitir", "motivo": "señal vieja (66 min)"}
