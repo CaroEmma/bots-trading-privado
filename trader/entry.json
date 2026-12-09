@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ABBV",
+  "symbol": "PH",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-09",
@@ -8,15 +8,15 @@
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 291.3,
-  "level": 290.94,
+  "price": 958.12,
+  "level": 956.87,
   "interval": "5m",
   "opening_range": {
-    "high": 290.94,
-    "low": 287.27,
+    "high": 956.87,
+    "low": 937.66,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-09T20:13:37Z",
+  "checked_at": "2026-12-09T20:25:28Z",
   "reason": "the 9:45 bar closed above the range high"
 }

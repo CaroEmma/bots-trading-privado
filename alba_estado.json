@@ -75,12 +75,18 @@
    "GS": "omitida: señal vieja (317 min)",
    "ISRG": "omitida: señal vieja (313 min)",
    "COHR": "omitida: señal vieja (303 min)",
-   "ABBV": "omitida: señal vieja (323 min)"
+   "ABBV": "omitida: señal vieja (323 min)",
+   "AXON": "omitida: budget: No order: one share of AXON costs $404.80, more than your cash limit (cash $589.45 in trader/portfolio.json minus the $500 buffer = $89.45 / 404.80). No order.",
+   "AXP": "omitida: señal vieja (329 min)",
+   "CBRS": "omitida: señal vieja (294 min)",
+   "BNY": "omitida: señal vieja (335 min)",
+   "CVS": "omitida: señal vieja (335 min)",
+   "PH": "omitida: señal vieja (335 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796846986.129436,
+  "ultimo_scan": 1796847695.496137,
   "sombra": {
    "vistos": [
     "KMB",
@@ -182,7 +188,8 @@
     "URI",
     "LULU",
     "ROST",
-    "DNTH"
+    "DNTH",
+    "AXON"
    ],
    "perdidos": [
     "CSX",
@@ -298,7 +305,8 @@
     "PGR",
     "CHRW",
     "W",
-    "PH"
+    "PH",
+    "COR"
    ],
    "ultimo_scan": 1796843857.855023,
    "limitado": 0,

@@ -1228,3 +1228,9 @@
 {"fecha": "2026-12-09", "hora": "15:09", "simbolo": "ISRG", "accion": "omitir", "motivo": "señal vieja (313 min)"}
 {"fecha": "2026-12-09", "hora": "15:09", "simbolo": "COHR", "accion": "omitir", "motivo": "señal vieja (303 min)"}
 {"fecha": "2026-12-09", "hora": "15:09", "simbolo": "ABBV", "accion": "omitir", "motivo": "señal vieja (323 min)"}
+{"fecha": "2026-12-09", "hora": "15:15", "simbolo": "AXON", "accion": "omitir", "motivo": "budget: No order: one share of AXON costs $404.80, more than your cash limit (cash $589.45 in trader/portfolio.json minus the $500 buffer = $89.45 / 404.80). No order.", "tm": {"mc_avg_R": 0.048, "p_target": 0.0054, "p_stop": 0.0776, "hist_disparos": 31, "hist_avg_R": 0.07, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 7 % (target first 0.5 % vs stop first 7.8 %)."}}
+{"fecha": "2026-12-09", "hora": "15:15", "simbolo": "AXP", "accion": "omitir", "motivo": "señal vieja (329 min)"}
+{"fecha": "2026-12-09", "hora": "15:15", "simbolo": "CBRS", "accion": "omitir", "motivo": "señal vieja (294 min)"}
+{"fecha": "2026-12-09", "hora": "15:21", "simbolo": "BNY", "accion": "omitir", "motivo": "señal vieja (335 min)"}
+{"fecha": "2026-12-09", "hora": "15:21", "simbolo": "CVS", "accion": "omitir", "motivo": "señal vieja (335 min)"}
+{"fecha": "2026-12-09", "hora": "15:21", "simbolo": "PH", "accion": "omitir", "motivo": "señal vieja (335 min)"}
