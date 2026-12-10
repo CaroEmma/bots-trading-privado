@@ -166,7 +166,9 @@
     "LNT",
     "INSM",
     "VSXY",
-    "NCLH"
+    "NCLH",
+    "NTSK",
+    "VKTX"
    ],
    "perdidos": [
     "TME",
@@ -194,7 +196,7 @@
     "BH.A",
     "CW"
    ],
-   "ultimo_scan": 1796919913.661477,
+   "ultimo_scan": 1796920537.029651,
    "limitado": 0,
    "errores": 0
   }

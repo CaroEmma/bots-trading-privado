@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-10T16:25:13Z",
+  "created_at": "2026-12-10T16:35:37Z",
   "mode": "orb",
-  "as_of": "2026-12-10 11:25 ET",
+  "as_of": "2026-12-10 11:35 ET",
   "universe": 5910,
-  "scanned": 1573,
+  "scanned": 1536,
   "failed": 0,
-  "unconfirmed": 331,
+  "unconfirmed": 323,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -251,19 +251,6 @@
       "pct_over": 0.29
     },
     {
-      "symbol": "ANT",
-      "setups": [
-        "orb"
-      ],
-      "price": 123.42,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 123.0,
-      "or_low": 120.12,
-      "pct_over": 0.34
-    },
-    {
       "symbol": "AZO",
       "setups": [
         "orb"
@@ -394,19 +381,6 @@
       "pct_over": 0.09
     },
     {
-      "symbol": "NVMI",
-      "setups": [
-        "orb"
-      ],
-      "price": 305.05,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 304.64,
-      "or_low": 298.27,
-      "pct_over": 0.13
-    },
-    {
       "symbol": "ON",
       "setups": [
         "orb"
@@ -509,6 +483,19 @@
       "or_high": 141.68,
       "or_low": 138.12,
       "pct_over": 0.11
+    },
+    {
+      "symbol": "TD",
+      "setups": [
+        "orb"
+      ],
+      "price": 113.41,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 113.03,
+      "or_low": 111.27,
+      "pct_over": 0.34
     },
     {
       "symbol": "USAR",
@@ -927,19 +914,6 @@
       "pct_over": 0.23
     },
     {
-      "symbol": "MOD",
-      "setups": [
-        "orb"
-      ],
-      "price": 252.31,
-      "at": "10:30 AM",
-      "bar_start": "10:25",
-      "bar_index": 11,
-      "or_high": 252.24,
-      "or_low": 251.34,
-      "pct_over": 0.03
-    },
-    {
       "symbol": "OC",
       "setups": [
         "orb"
@@ -1146,6 +1120,32 @@
       "or_high": 19.03,
       "or_low": 18.65,
       "pct_over": 0.21
+    },
+    {
+      "symbol": "NTSK",
+      "setups": [
+        "orb"
+      ],
+      "price": 35.92,
+      "at": "11:35 AM",
+      "bar_start": "11:30",
+      "bar_index": 24,
+      "or_high": 35.77,
+      "or_low": 34.2,
+      "pct_over": 0.42
+    },
+    {
+      "symbol": "VKTX",
+      "setups": [
+        "orb"
+      ],
+      "price": 35.48,
+      "at": "11:35 AM",
+      "bar_start": "11:30",
+      "bar_index": 24,
+      "or_high": 35.27,
+      "or_low": 34.35,
+      "pct_over": 0.6
     }
   ]
 }
