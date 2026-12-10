@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "VSNT",
+  "symbol": "HSY",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-10",
   "status": "triggered",
-  "time": "11:55 AM",
-  "bar_start": "11:50",
-  "bar_index": 28,
-  "price": 36.79,
-  "level": 36.74,
+  "time": "3:25 PM",
+  "bar_start": "15:20",
+  "bar_index": 70,
+  "price": 177.45,
+  "level": 177.44,
   "interval": "5m",
   "opening_range": {
-    "high": 36.74,
-    "low": 35.93,
+    "high": 177.44,
+    "low": 174.31,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T20:26:03Z",
-  "reason": "the 11:50 bar closed above the range high"
+  "checked_at": "2026-12-10T20:31:11Z",
+  "reason": "the 15:20 bar closed above the range high"
 }

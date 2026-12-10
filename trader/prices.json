@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T18:43:04Z",
+  "as_of": "2026-12-10T20:31:11Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -74,7 +74,7 @@
     "MDLZ": 66.61,
     "STX": 526.93,
     "MA": 679.14,
-    "HSY": 176.08,
+    "HSY": 177.46,
     "XYL": 101.6,
     "KMB": 108.49,
     "QGEN": 49.06,
@@ -523,10 +523,10 @@
       "fetched": "2026-12-07T14:54:12Z"
     },
     "HSY": {
-      "prev_close": 177.96,
-      "time": "2026-12-03T20:07:19Z",
+      "prev_close": 178.28,
+      "time": "2026-12-10T20:31:07Z",
       "source": "yahoo",
-      "fetched": "2026-12-03T20:07:20Z"
+      "fetched": "2026-12-10T20:31:11Z"
     },
     "XYL": {
       "prev_close": 100.1,

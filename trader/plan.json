@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "HSY",
+  "side": "buy",
+  "date": "2026-12-10",
+  "setup": "orb",
+  "entry": 177.45,
+  "entry_time": "3:25 PM",
+  "entry_bar": 70,
+  "interval": "5m",
+  "opening_range": {
+    "high": 177.44,
+    "low": 174.31,
+    "minutes": 15
+  },
+  "stop": 175.87,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 180.61,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 1.58,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($177.44 + $174.31) / 2 = $175.875, rounded down",
+  "created_at": "2026-12-10T20:31:11Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

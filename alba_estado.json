@@ -124,12 +124,13 @@
    "SJM": "omitida: timemachine: R promedio simulado -0.005 no es > 0",
    "MAA": "omitida: señal vieja (185 min)",
    "PCVX": "omitida: señal vieja (300 min)",
-   "VSNT": "omitida: señal vieja (211 min)"
+   "VSNT": "omitida: señal vieja (211 min)",
+   "HSY": "omitida: budget: No order: one share of HSY costs $177.46, more than your cash limit (cash $588.71 in trader/portfolio.json minus the $500 buffer = $88.71 / 177.46). No order."
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796934177.743648,
+  "ultimo_scan": 1796934485.172091,
   "sombra": {
    "vistos": [
     "LAD",
@@ -241,7 +242,8 @@
     "KHC",
     "TXT",
     "YUM",
-    "SJM"
+    "SJM",
+    "HSY"
    ],
    "perdidos": [
     "TME",

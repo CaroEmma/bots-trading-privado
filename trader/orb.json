@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-10T20:22:58Z",
+  "created_at": "2026-12-10T20:28:05Z",
   "mode": "orb",
-  "as_of": "2026-12-10 15:22 ET",
+  "as_of": "2026-12-10 15:28 ET",
   "universe": 5910,
-  "scanned": 895,
+  "scanned": 885,
   "failed": 0,
-  "unconfirmed": 138,
+  "unconfirmed": 135,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -966,19 +966,6 @@
       "pct_over": 0.21
     },
     {
-      "symbol": "PNW",
-      "setups": [
-        "orb"
-      ],
-      "price": 101.28,
-      "at": "11:30 AM",
-      "bar_start": "11:25",
-      "bar_index": 23,
-      "or_high": 101.26,
-      "or_low": 100.77,
-      "pct_over": 0.01
-    },
-    {
       "symbol": "NTSK",
       "setups": [
         "orb"
@@ -1237,6 +1224,19 @@
       "or_high": 132.04,
       "or_low": 129.48,
       "pct_over": 0.13
+    },
+    {
+      "symbol": "HSY",
+      "setups": [
+        "orb"
+      ],
+      "price": 177.45,
+      "at": "3:25 PM",
+      "bar_start": "15:20",
+      "bar_index": 70,
+      "or_high": 177.44,
+      "or_low": 174.31,
+      "pct_over": 0.01
     }
   ]
 }
