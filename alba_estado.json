@@ -40,12 +40,18 @@
    "DAL": "omitida: señal vieja (51 min)",
    "P": "omitida: budget: No order: one share of P costs $114.02, more than your cash limit (cash $588.99 in trader/portfolio.json minus the $500 buffer = $88.99 / 114.02). No order.",
    "SPCX": "omitida: señal vieja (61 min)",
-   "HCA": "omitida: señal vieja (41 min)"
+   "HCA": "omitida: señal vieja (41 min)",
+   "SANM": "omitida: señal vieja (72 min)",
+   "CLF": "omitida: señal vieja (67 min)",
+   "NVMI": "omitida: señal vieja (67 min)",
+   "CMS": "omitida: señal vieja (12 min)",
+   "ON": "omitida: señal vieja (72 min)",
+   "SNOW": "omitida: señal vieja (77 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796918021.746798,
+  "ultimo_scan": 1796918650.054593,
   "sombra": {
    "vistos": [
     "LAD",
@@ -134,7 +140,9 @@
     "NOC",
     "BAH",
     "TMUS",
-    "P"
+    "P",
+    "CMS",
+    "T"
    ],
    "perdidos": [
     "TME",

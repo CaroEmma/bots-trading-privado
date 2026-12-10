@@ -1272,3 +1272,9 @@
 {"fecha": "2026-12-10", "hora": "10:53", "simbolo": "P", "accion": "omitir", "motivo": "budget: No order: one share of P costs $114.02, more than your cash limit (cash $588.99 in trader/portfolio.json minus the $500 buffer = $88.99 / 114.02). No order.", "tm": {"mc_avg_R": 0.119, "p_target": 0.2078, "p_stop": 0.4549, "hist_disparos": 34, "hist_avg_R": -0.137, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 31 % (target first 20.8 % vs stop first 45.5 %)."}}
 {"fecha": "2026-12-10", "hora": "10:53", "simbolo": "SPCX", "accion": "omitir", "motivo": "señal vieja (61 min)"}
 {"fecha": "2026-12-10", "hora": "10:53", "simbolo": "HCA", "accion": "omitir", "motivo": "señal vieja (41 min)"}
+{"fecha": "2026-12-10", "hora": "10:58", "simbolo": "SANM", "accion": "omitir", "motivo": "señal vieja (72 min)"}
+{"fecha": "2026-12-10", "hora": "10:58", "simbolo": "CLF", "accion": "omitir", "motivo": "señal vieja (67 min)"}
+{"fecha": "2026-12-10", "hora": "10:58", "simbolo": "NVMI", "accion": "omitir", "motivo": "señal vieja (67 min)"}
+{"fecha": "2026-12-10", "hora": "11:04", "simbolo": "CMS", "accion": "omitir", "motivo": "señal vieja (12 min)"}
+{"fecha": "2026-12-10", "hora": "11:04", "simbolo": "ON", "accion": "omitir", "motivo": "señal vieja (72 min)"}
+{"fecha": "2026-12-10", "hora": "11:04", "simbolo": "SNOW", "accion": "omitir", "motivo": "señal vieja (77 min)"}
