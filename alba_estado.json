@@ -80,12 +80,18 @@
    "MBX": "omitida: señal vieja (182 min)",
    "ABBV": "omitida: timemachine: R promedio simulado -0.063 no es > 0",
    "LDOS": "omitida: señal vieja (97 min)",
-   "RGTI": "omitida: señal vieja (212 min)"
+   "RGTI": "omitida: señal vieja (212 min)",
+   "IREN": "omitida: señal vieja (222 min)",
+   "WULF": "omitida: señal vieja (222 min)",
+   "AAL": "omitida: señal vieja (217 min)",
+   "ANF": "omitida: señal vieja (222 min)",
+   "CPRT": "omitida: señal vieja (222 min)",
+   "LHX": "omitida: señal vieja (202 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796927047.315135,
+  "ultimo_scan": 1796927677.076123,
   "sombra": {
    "vistos": [
     "LAD",
