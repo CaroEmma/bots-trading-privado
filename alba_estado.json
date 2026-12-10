@@ -28,12 +28,18 @@
    "BBY": "omitida: señal vieja (40 min)",
    "LQDA": "omitida: señal vieja (25 min)",
    "MOD": "omitida: timemachine: R promedio simulado -0.004 no es > 0",
-   "BURL": "omitida: señal vieja (25 min)"
+   "BURL": "omitida: señal vieja (25 min)",
+   "TEVA": "omitida: timemachine: R promedio simulado -0.039 no es > 0",
+   "MDB": "omitida: señal vieja (51 min)",
+   "AZO": "omitida: señal vieja (46 min)",
+   "TDG": "omitida: budget: No order: one share of TDG costs $1,283.99, more than your cash limit (cash $588.99 in trader/portfolio.json minus the $500 buffer = $88.99 / 1283.99). No order",
+   "NLY": "omitida: timemachine: R promedio simulado -0.079 no es > 0",
+   "MLM": "omitida: señal vieja (51 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796916752.175896,
+  "ultimo_scan": 1796917385.468991,
   "sombra": {
    "vistos": [
     "LAD",
@@ -112,7 +118,13 @@
     "RDW",
     "LUNR",
     "KRMN",
-    "MOD"
+    "MOD",
+    "TEVA",
+    "OC",
+    "TDG",
+    "NLY",
+    "AGNC",
+    "LION"
    ],
    "perdidos": [
     "TME",
@@ -136,7 +148,8 @@
     "QBTS",
     "SHAZ",
     "BIOA",
-    "LQDA"
+    "LQDA",
+    "BH.A"
    ],
    "ultimo_scan": 1796914570.568586,
    "limitado": 0,

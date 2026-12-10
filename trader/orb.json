@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-10T15:32:32Z",
+  "created_at": "2026-12-10T15:43:05Z",
   "mode": "orb",
-  "as_of": "2026-12-10 10:32 ET",
+  "as_of": "2026-12-10 10:43 ET",
   "universe": 5910,
-  "scanned": 1963,
+  "scanned": 1918,
   "failed": 0,
-  "unconfirmed": 407,
+  "unconfirmed": 411,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -186,19 +186,6 @@
       "pct_over": 0.14
     },
     {
-      "symbol": "TME",
-      "setups": [
-        "orb"
-      ],
-      "price": 10.46,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 10.45,
-      "or_low": 10.31,
-      "pct_over": 0.05
-    },
-    {
       "symbol": "TSLA",
       "setups": [
         "orb"
@@ -288,19 +275,6 @@
       "or_high": 3119.0,
       "or_low": 3050.0,
       "pct_over": 0.09
-    },
-    {
-      "symbol": "BIOA",
-      "setups": [
-        "orb"
-      ],
-      "price": 6.59,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 6.58,
-      "or_low": 5.56,
-      "pct_over": 0.15
     },
     {
       "symbol": "CAMT",
@@ -407,19 +381,6 @@
       "pct_over": 0.43
     },
     {
-      "symbol": "INFQ",
-      "setups": [
-        "orb"
-      ],
-      "price": 9.35,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 9.32,
-      "or_low": 8.99,
-      "pct_over": 0.38
-    },
-    {
       "symbol": "MLM",
       "setups": [
         "orb"
@@ -470,19 +431,6 @@
       "or_high": 20.31,
       "or_low": 18.34,
       "pct_over": 0.89
-    },
-    {
-      "symbol": "PLAB",
-      "setups": [
-        "orb"
-      ],
-      "price": 20.03,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 20.0,
-      "or_low": 19.23,
-      "pct_over": 0.15
     },
     {
       "symbol": "QBTS",
@@ -574,19 +522,6 @@
       "or_high": 141.68,
       "or_low": 138.12,
       "pct_over": 0.11
-    },
-    {
-      "symbol": "TD",
-      "setups": [
-        "orb"
-      ],
-      "price": 113.41,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 113.03,
-      "or_low": 111.27,
-      "pct_over": 0.34
     },
     {
       "symbol": "USAR",
@@ -1031,17 +966,30 @@
       "pct_over": 0.17
     },
     {
+      "symbol": "BH.A",
+      "setups": [
+        "orb"
+      ],
+      "price": 1944.74,
+      "at": "10:20 AM",
+      "bar_start": "10:15",
+      "bar_index": 9,
+      "or_high": 1940.0,
+      "or_low": 1872.5,
+      "pct_over": 0.24
+    },
+    {
       "symbol": "HUM",
       "setups": [
         "orb"
       ],
-      "price": 432.5,
+      "price": 432.54,
       "at": "10:20 AM",
       "bar_start": "10:15",
       "bar_index": 9,
       "or_high": 428.19,
       "or_low": 417.36,
-      "pct_over": 1.01
+      "pct_over": 1.02
     },
     {
       "symbol": "MBX",
@@ -1081,6 +1029,84 @@
       "or_high": 252.24,
       "or_low": 251.34,
       "pct_over": 0.03
+    },
+    {
+      "symbol": "OC",
+      "setups": [
+        "orb"
+      ],
+      "price": 135.37,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 135.07,
+      "or_low": 133.57,
+      "pct_over": 0.22
+    },
+    {
+      "symbol": "TEVA",
+      "setups": [
+        "orb"
+      ],
+      "price": 38.47,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 38.45,
+      "or_low": 38.01,
+      "pct_over": 0.05
+    },
+    {
+      "symbol": "AGNC",
+      "setups": [
+        "orb"
+      ],
+      "price": 7.96,
+      "at": "10:40 AM",
+      "bar_start": "10:35",
+      "bar_index": 13,
+      "or_high": 7.93,
+      "or_low": 7.75,
+      "pct_over": 0.39
+    },
+    {
+      "symbol": "LION",
+      "setups": [
+        "orb"
+      ],
+      "price": 13.94,
+      "at": "10:40 AM",
+      "bar_start": "10:35",
+      "bar_index": 13,
+      "or_high": 13.66,
+      "or_low": 13.46,
+      "pct_over": 2.0
+    },
+    {
+      "symbol": "NLY",
+      "setups": [
+        "orb"
+      ],
+      "price": 17.52,
+      "at": "10:40 AM",
+      "bar_start": "10:35",
+      "bar_index": 13,
+      "or_high": 17.51,
+      "or_low": 17.19,
+      "pct_over": 0.06
+    },
+    {
+      "symbol": "TDG",
+      "setups": [
+        "orb"
+      ],
+      "price": 1277.16,
+      "at": "10:40 AM",
+      "bar_start": "10:35",
+      "bar_index": 13,
+      "or_high": 1277.1,
+      "or_low": 1266.39,
+      "pct_over": 0.0
     }
   ]
 }

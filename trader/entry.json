@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "BURL",
+  "symbol": "MLM",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-10",
   "status": "triggered",
-  "time": "10:10 AM",
-  "bar_start": "10:05",
-  "bar_index": 7,
-  "price": 220.47,
-  "level": 220.29,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 549.43,
+  "level": 548.92,
   "interval": "5m",
   "opening_range": {
-    "high": 220.29,
-    "low": 216.84,
+    "high": 548.92,
+    "low": 543.56,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T15:35:46Z",
-  "reason": "the 10:05 bar closed above the range high"
+  "checked_at": "2026-12-10T15:46:20Z",
+  "reason": "the 9:50 bar closed above the range high"
 }
