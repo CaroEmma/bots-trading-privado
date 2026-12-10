@@ -68,12 +68,18 @@
    "RY": "omitida: señal vieja (186 min)",
    "ALL": "omitida: señal vieja (176 min)",
    "TMUS": "omitida: señal vieja (141 min)",
-   "NCLH": "omitida: señal vieja (111 min)"
+   "NCLH": "omitida: señal vieja (111 min)",
+   "JKHY": "omitida: señal vieja (91 min)",
+   "CCL": "omitida: señal vieja (176 min)",
+   "OC": "omitida: señal vieja (156 min)",
+   "AVGO": "omitida: señal vieja (206 min)",
+   "CLS": "omitida: señal vieja (201 min)",
+   "MTN": "omitida: señal vieja (176 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796925787.79726,
+  "ultimo_scan": 1796926416.300354,
   "sombra": {
    "vistos": [
     "LAD",
