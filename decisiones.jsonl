@@ -1345,3 +1345,8 @@
 {"fecha": "2026-12-10", "hora": "14:21", "simbolo": "MFC", "accion": "omitir", "motivo": "señal vieja (269 min)"}
 {"fecha": "2026-12-10", "hora": "14:21", "simbolo": "VRSK", "accion": "omitir", "motivo": "señal vieja (254 min)"}
 {"fecha": "2026-12-10", "hora": "14:21", "simbolo": "VSAT", "accion": "omitir", "motivo": "señal vieja (249 min)"}
+{"fecha": "2026-12-10", "hora": "14:26", "simbolo": "KRMN", "accion": "omitir", "motivo": "señal vieja (254 min)"}
+{"fecha": "2026-12-10", "hora": "14:26", "simbolo": "SHAZ", "accion": "omitir", "motivo": "señal vieja (279 min)"}
+{"fecha": "2026-12-10", "hora": "14:26", "simbolo": "LION", "accion": "omitir", "motivo": "señal vieja (229 min)"}
+{"fecha": "2026-12-10", "hora": "14:31", "simbolo": "CORZ", "accion": "omitir", "motivo": "señal vieja (284 min)"}
+{"fecha": "2026-12-10", "hora": "14:31", "simbolo": "FWONK", "accion": "omitir", "motivo": "señal vieja (104 min)"}
