@@ -1355,3 +1355,4 @@
 {"fecha": "2026-12-10", "hora": "14:42", "simbolo": "SJM", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.005 no es > 0", "tm": {"mc_avg_R": -0.005, "p_target": 0.0001, "p_stop": 0.0399, "hist_disparos": 35, "hist_avg_R": -0.167, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 0 % (target first 0.0 % vs stop first 4.0 %)."}}
 {"fecha": "2026-12-10", "hora": "15:02", "simbolo": "MAA", "accion": "omitir", "motivo": "señal vieja (185 min)"}
 {"fecha": "2026-12-10", "hora": "15:12", "simbolo": "PCVX", "accion": "omitir", "motivo": "señal vieja (300 min)"}
+{"fecha": "2026-12-10", "hora": "15:22", "simbolo": "VSNT", "accion": "omitir", "motivo": "señal vieja (211 min)"}

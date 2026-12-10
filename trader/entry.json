@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "PCVX",
+  "symbol": "VSNT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-10",
   "status": "triggered",
-  "time": "10:15 AM",
-  "bar_start": "10:10",
-  "bar_index": 8,
-  "price": 48.54,
-  "level": 48.52,
+  "time": "11:55 AM",
+  "bar_start": "11:50",
+  "bar_index": 28,
+  "price": 36.79,
+  "level": 36.74,
   "interval": "5m",
   "opening_range": {
-    "high": 48.52,
-    "low": 47.71,
+    "high": 36.74,
+    "low": 35.93,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T20:15:49Z",
-  "reason": "the 10:10 bar closed above the range high"
+  "checked_at": "2026-12-10T20:26:03Z",
+  "reason": "the 11:50 bar closed above the range high"
 }
