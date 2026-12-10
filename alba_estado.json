@@ -168,7 +168,9 @@
     "VSXY",
     "NCLH",
     "NTSK",
-    "VKTX"
+    "VKTX",
+    "ORLY",
+    "GM"
    ],
    "perdidos": [
     "TME",
@@ -197,7 +199,7 @@
     "CW",
     "PNW"
    ],
-   "ultimo_scan": 1796921161.645969,
+   "ultimo_scan": 1796921783.575414,
    "limitado": 0,
    "errores": 0
   }
