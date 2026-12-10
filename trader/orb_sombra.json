@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-10T16:35:37Z",
+  "created_at": "2026-12-10T16:46:01Z",
   "mode": "orb",
-  "as_of": "2026-12-10 11:35 ET",
+  "as_of": "2026-12-10 11:46 ET",
   "universe": 5910,
-  "scanned": 1536,
+  "scanned": 1501,
   "failed": 0,
-  "unconfirmed": 323,
+  "unconfirmed": 307,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -251,6 +251,19 @@
       "pct_over": 0.29
     },
     {
+      "symbol": "ANT",
+      "setups": [
+        "orb"
+      ],
+      "price": 123.42,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 123.0,
+      "or_low": 120.12,
+      "pct_over": 0.34
+    },
+    {
       "symbol": "AZO",
       "setups": [
         "orb"
@@ -483,19 +496,6 @@
       "or_high": 141.68,
       "or_low": 138.12,
       "pct_over": 0.11
-    },
-    {
-      "symbol": "TD",
-      "setups": [
-        "orb"
-      ],
-      "price": 113.41,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 113.03,
-      "or_low": 111.27,
-      "pct_over": 0.34
     },
     {
       "symbol": "USAR",
@@ -914,6 +914,19 @@
       "pct_over": 0.23
     },
     {
+      "symbol": "MOD",
+      "setups": [
+        "orb"
+      ],
+      "price": 252.31,
+      "at": "10:30 AM",
+      "bar_start": "10:25",
+      "bar_index": 11,
+      "or_high": 252.24,
+      "or_low": 251.34,
+      "pct_over": 0.03
+    },
+    {
       "symbol": "OC",
       "setups": [
         "orb"
@@ -1044,19 +1057,6 @@
       "pct_over": 0.02
     },
     {
-      "symbol": "CMS",
-      "setups": [
-        "orb"
-      ],
-      "price": 70.33,
-      "at": "10:55 AM",
-      "bar_start": "10:50",
-      "bar_index": 16,
-      "or_high": 70.27,
-      "or_low": 70.01,
-      "pct_over": 0.09
-    },
-    {
       "symbol": "T",
       "setups": [
         "orb"
@@ -1120,6 +1120,19 @@
       "or_high": 19.03,
       "or_low": 18.65,
       "pct_over": 0.21
+    },
+    {
+      "symbol": "PNW",
+      "setups": [
+        "orb"
+      ],
+      "price": 101.28,
+      "at": "11:30 AM",
+      "bar_start": "11:25",
+      "bar_index": 23,
+      "or_high": 101.26,
+      "or_low": 100.77,
+      "pct_over": 0.01
     },
     {
       "symbol": "NTSK",
