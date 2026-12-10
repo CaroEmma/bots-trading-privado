@@ -107,12 +107,18 @@
    "LSCC": "omitida: señal vieja (239 min)",
    "DOC": "omitida: señal vieja (139 min)",
    "VKTX": "omitida: señal vieja (159 min)",
-   "SLS": "omitida: señal vieja (259 min)"
+   "SLS": "omitida: señal vieja (259 min)",
+   "DDOG": "omitida: señal vieja (259 min)",
+   "SARO": "omitida: señal vieja (244 min)",
+   "HUM": "omitida: señal vieja (239 min)",
+   "MFC": "omitida: señal vieja (269 min)",
+   "VRSK": "omitida: señal vieja (254 min)",
+   "VSAT": "omitida: señal vieja (249 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796929876.310769,
+  "ultimo_scan": 1796930489.848878,
   "sombra": {
    "vistos": [
     "LAD",
@@ -256,7 +262,8 @@
     "LDOS",
     "VSAT",
     "TSN",
-    "DOC"
+    "DOC",
+    "MFC"
    ],
    "ultimo_scan": 1796923649.926854,
    "limitado": 0,

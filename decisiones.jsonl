@@ -1339,3 +1339,9 @@
 {"fecha": "2026-12-10", "hora": "14:11", "simbolo": "DOC", "accion": "omitir", "motivo": "señal vieja (139 min)"}
 {"fecha": "2026-12-10", "hora": "14:11", "simbolo": "VKTX", "accion": "omitir", "motivo": "señal vieja (159 min)"}
 {"fecha": "2026-12-10", "hora": "14:11", "simbolo": "SLS", "accion": "omitir", "motivo": "señal vieja (259 min)"}
+{"fecha": "2026-12-10", "hora": "14:16", "simbolo": "DDOG", "accion": "omitir", "motivo": "señal vieja (259 min)"}
+{"fecha": "2026-12-10", "hora": "14:16", "simbolo": "SARO", "accion": "omitir", "motivo": "señal vieja (244 min)"}
+{"fecha": "2026-12-10", "hora": "14:16", "simbolo": "HUM", "accion": "omitir", "motivo": "señal vieja (239 min)"}
+{"fecha": "2026-12-10", "hora": "14:21", "simbolo": "MFC", "accion": "omitir", "motivo": "señal vieja (269 min)"}
+{"fecha": "2026-12-10", "hora": "14:21", "simbolo": "VRSK", "accion": "omitir", "motivo": "señal vieja (254 min)"}
+{"fecha": "2026-12-10", "hora": "14:21", "simbolo": "VSAT", "accion": "omitir", "motivo": "señal vieja (249 min)"}

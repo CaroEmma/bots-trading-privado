@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SLS",
+  "symbol": "VSAT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-10",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 18.01,
-  "level": 17.89,
+  "time": "10:15 AM",
+  "bar_start": "10:10",
+  "bar_index": 8,
+  "price": 71.19,
+  "level": 70.44,
   "interval": "5m",
   "opening_range": {
-    "high": 17.89,
-    "low": 17.36,
+    "high": 70.44,
+    "low": 68.5,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T19:14:21Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-10T19:24:35Z",
+  "reason": "the 10:10 bar closed above the range high"
 }
