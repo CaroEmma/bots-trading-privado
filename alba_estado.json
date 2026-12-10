@@ -122,12 +122,13 @@
    "TXT": "omitida: timemachine: R promedio simulado -0.011 no es > 0",
    "YUM": "omitida: timemachine: R promedio simulado -0.015 no es > 0",
    "SJM": "omitida: timemachine: R promedio simulado -0.005 no es > 0",
-   "MAA": "omitida: señal vieja (185 min)"
+   "MAA": "omitida: señal vieja (185 min)",
+   "PCVX": "omitida: señal vieja (300 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796932950.870326,
+  "ultimo_scan": 1796933564.667436,
   "sombra": {
    "vistos": [
     "LAD",
@@ -276,7 +277,8 @@
     "TSN",
     "DOC",
     "MFC",
-    "MAA"
+    "MAA",
+    "PCVX"
    ],
    "ultimo_scan": 1796923649.926854,
    "limitado": 0,
