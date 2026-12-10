@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "TWLO",
+  "symbol": "BURL",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-10",
   "status": "triggered",
-  "time": "10:00 AM",
-  "bar_start": "09:55",
-  "bar_index": 5,
-  "price": 184.61,
-  "level": 184.49,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 220.47,
+  "level": 220.29,
   "interval": "5m",
   "opening_range": {
-    "high": 184.49,
-    "low": 179.71,
+    "high": 220.29,
+    "low": 216.84,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T15:25:12Z",
-  "reason": "the 9:55 bar closed above the range high"
+  "checked_at": "2026-12-10T15:35:46Z",
+  "reason": "the 10:05 bar closed above the range high"
 }

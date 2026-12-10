@@ -1254,3 +1254,9 @@
 {"fecha": "2026-12-10", "hora": "10:22", "simbolo": "CASY", "accion": "omitir", "motivo": "budget: No order: one share of CASY costs $755.42, more than your cash limit (cash $588.99 in trader/portfolio.json minus the $500 buffer = $88.99 / 755.42). No order.", "tm": {"mc_avg_R": 0.081, "p_target": 0.1529, "p_stop": 0.4444, "hist_disparos": 36, "hist_avg_R": -0.188, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 15.3 % vs stop first 44.4 %)."}}
 {"fecha": "2026-12-10", "hora": "10:22", "simbolo": "NVTS", "accion": "omitir", "motivo": "señal vieja (25 min)"}
 {"fecha": "2026-12-10", "hora": "10:22", "simbolo": "TWLO", "accion": "omitir", "motivo": "señal vieja (25 min)"}
+{"fecha": "2026-12-10", "hora": "10:27", "simbolo": "CSL", "accion": "omitir", "motivo": "señal vieja (20 min)"}
+{"fecha": "2026-12-10", "hora": "10:27", "simbolo": "GKOS", "accion": "omitir", "motivo": "señal vieja (15 min)"}
+{"fecha": "2026-12-10", "hora": "10:27", "simbolo": "BBY", "accion": "omitir", "motivo": "señal vieja (40 min)"}
+{"fecha": "2026-12-10", "hora": "10:32", "simbolo": "LQDA", "accion": "omitir", "motivo": "señal vieja (25 min)"}
+{"fecha": "2026-12-10", "hora": "10:32", "simbolo": "MOD", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.004 no es > 0", "tm": {"mc_avg_R": -0.004, "p_target": 0.3321, "p_stop": 0.6679, "hist_disparos": 34, "hist_avg_R": -0.011, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 33 % (target first 33.2 % vs stop first 66.8 %)."}}
+{"fecha": "2026-12-10", "hora": "10:32", "simbolo": "BURL", "accion": "omitir", "motivo": "señal vieja (25 min)"}

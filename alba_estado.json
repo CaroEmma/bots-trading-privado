@@ -22,12 +22,18 @@
    "NUAI": "omitida: señal vieja (29 min)",
    "CASY": "omitida: budget: No order: one share of CASY costs $755.42, more than your cash limit (cash $588.99 in trader/portfolio.json minus the $500 buffer = $88.99 / 755.42). No order.",
    "NVTS": "omitida: señal vieja (25 min)",
-   "TWLO": "omitida: señal vieja (25 min)"
+   "TWLO": "omitida: señal vieja (25 min)",
+   "CSL": "omitida: señal vieja (20 min)",
+   "GKOS": "omitida: señal vieja (15 min)",
+   "BBY": "omitida: señal vieja (40 min)",
+   "LQDA": "omitida: señal vieja (25 min)",
+   "MOD": "omitida: timemachine: R promedio simulado -0.004 no es > 0",
+   "BURL": "omitida: señal vieja (25 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796916120.396487,
+  "ultimo_scan": 1796916752.175896,
   "sombra": {
    "vistos": [
     "LAD",
@@ -105,7 +111,8 @@
     "HUM",
     "RDW",
     "LUNR",
-    "KRMN"
+    "KRMN",
+    "MOD"
    ],
    "perdidos": [
     "TME",
@@ -128,7 +135,8 @@
     "OXM",
     "QBTS",
     "SHAZ",
-    "BIOA"
+    "BIOA",
+    "LQDA"
    ],
    "ultimo_scan": 1796914570.568586,
    "limitado": 0,
