@@ -1121,6 +1121,16 @@
       "qty": "1",
       "price": 74.24,
       "plain": "BUY 1 NYT at 74.24"
+    },
+    {
+      "at": "2026-12-10T10:00:32-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "NYT",
+      "side": "sell",
+      "qty": "1",
+      "price": 73.78,
+      "plain": "SELL 1 NYT at 73.78"
     }
   ]
 }

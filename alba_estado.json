@@ -1,37 +1,21 @@
 {
- "abiertas": {
-  "NYT": {
-   "orden_id": "804bfb6b-c734-431a-8cc8-a407ac793b4d",
-   "qty": 1,
-   "entrada": 74.24,
-   "stop": 73.98,
-   "target": 74.76,
-   "fecha": "2026-12-10",
-   "hora": "09:50",
-   "max_loss": 0.26,
-   "tm": {
-    "mc_avg_R": 0.034,
-    "p_target": 0.3448,
-    "p_stop": 0.6552,
-    "hist_disparos": 33,
-    "hist_avg_R": 0.089,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 34.5 % vs stop first 65.5 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-10",
   "entradas": 1,
-  "pnl": 0.0,
-  "r": 0.0,
+  "pnl": -0.45999999999999375,
+  "r": -1.7692307692308071,
   "evaluados": {
    "LAD": "omitida: timemachine: R promedio simulado -0.296 no es > 0",
-   "NYT": "COMPRADA"
+   "NYT": "COMPRADA",
+   "BR": "omitida: señal vieja (13 min)",
+   "CAMT": "omitida: timemachine sin resultado",
+   "COLB": "omitida: timemachine: R promedio simulado -0.229 no es > 0"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796914238.627403,
+  "ultimo_scan": 1796914831.432999,
   "sombra": {
    "vistos": [
     "LAD",
@@ -48,10 +32,40 @@
     "TPC",
     "SANM",
     "SNOW",
-    "ESQ"
+    "ESQ",
+    "BR",
+    "FCNCA",
+    "AZO",
+    "SAN",
+    "USAR",
+    "SPCX",
+    "CLF",
+    "LMND",
+    "MLM",
+    "NVMI",
+    "ON",
+    "BNS",
+    "ALGT",
+    "PLAB",
+    "TSLA",
+    "CAMT",
+    "COLB",
+    "SLAB",
+    "NVTS",
+    "TWLO",
+    "ZTO",
+    "DAL",
+    "MARA",
+    "IONQ",
+    "PINS",
+    "CLS",
+    "RY",
+    "AVGO",
+    "ANF",
+    "ANET"
    ],
    "perdidos": [],
-   "ultimo_scan": 0,
+   "ultimo_scan": 1796914570.568586,
    "limitado": 0,
    "errores": 0
   }
