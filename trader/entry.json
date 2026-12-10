@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "MLM",
+  "symbol": "HCA",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-10",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 549.43,
-  "level": 548.92,
+  "time": "10:15 AM",
+  "bar_start": "10:10",
+  "bar_index": 8,
+  "price": 475.13,
+  "level": 474.61,
   "interval": "5m",
   "opening_range": {
-    "high": 548.92,
-    "low": 543.56,
+    "high": 474.61,
+    "low": 470.0,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T15:46:20Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-10T15:56:53Z",
+  "reason": "the 10:10 bar closed above the range high"
 }

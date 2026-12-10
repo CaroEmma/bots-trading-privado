@@ -34,12 +34,18 @@
    "AZO": "omitida: señal vieja (46 min)",
    "TDG": "omitida: budget: No order: one share of TDG costs $1,283.99, more than your cash limit (cash $588.99 in trader/portfolio.json minus the $500 buffer = $88.99 / 1283.99). No order",
    "NLY": "omitida: timemachine: R promedio simulado -0.079 no es > 0",
-   "MLM": "omitida: señal vieja (51 min)"
+   "MLM": "omitida: señal vieja (51 min)",
+   "NOC": "omitida: budget: No order: one share of NOC costs $573.82, more than your cash limit (cash $588.99 in trader/portfolio.json minus the $500 buffer = $88.99 / 573.82). No order.",
+   "USAR": "omitida: señal vieja (56 min)",
+   "DAL": "omitida: señal vieja (51 min)",
+   "P": "omitida: budget: No order: one share of P costs $114.02, more than your cash limit (cash $588.99 in trader/portfolio.json minus the $500 buffer = $88.99 / 114.02). No order.",
+   "SPCX": "omitida: señal vieja (61 min)",
+   "HCA": "omitida: señal vieja (41 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796917385.468991,
+  "ultimo_scan": 1796918021.746798,
   "sombra": {
    "vistos": [
     "LAD",
@@ -124,7 +130,11 @@
     "TDG",
     "NLY",
     "AGNC",
-    "LION"
+    "LION",
+    "NOC",
+    "BAH",
+    "TMUS",
+    "P"
    ],
    "perdidos": [
     "TME",
