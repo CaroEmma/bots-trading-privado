@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "COLB",
+  "symbol": "ZTO",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-10",
   "status": "triggered",
-  "time": "10:00 AM",
-  "bar_start": "09:55",
-  "bar_index": 5,
-  "price": 26.91,
-  "level": 26.9,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 20.97,
+  "level": 20.95,
   "interval": "5m",
   "opening_range": {
-    "high": 26.9,
-    "low": 26.64,
+    "high": 20.95,
+    "low": 20.8,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T15:03:43Z",
-  "reason": "the 9:55 bar closed above the range high"
+  "checked_at": "2026-12-10T15:14:25Z",
+  "reason": "the 9:50 bar closed above the range high"
 }

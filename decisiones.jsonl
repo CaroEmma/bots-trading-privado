@@ -1242,3 +1242,9 @@
 {"fecha": "2026-12-10", "hora": "10:00", "simbolo": "BR", "accion": "omitir", "motivo": "señal vieja (13 min)"}
 {"fecha": "2026-12-10", "hora": "10:00", "simbolo": "CAMT", "accion": "omitir", "motivo": "timemachine sin resultado"}
 {"fecha": "2026-12-10", "hora": "10:00", "simbolo": "COLB", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.229 no es > 0", "tm": {"mc_avg_R": -0.229, "p_target": 0.1979, "p_stop": 0.6834, "hist_disparos": 24, "hist_avg_R": -0.017, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 22 % (target first 19.8 % vs stop first 68.3 %)."}}
+{"fecha": "2026-12-10", "hora": "10:06", "simbolo": "MP", "accion": "omitir", "motivo": "señal vieja (19 min)"}
+{"fecha": "2026-12-10", "hora": "10:06", "simbolo": "CRWV", "accion": "omitir", "motivo": "noticia con 'halt' (suspensión)"}
+{"fecha": "2026-12-10", "hora": "10:06", "simbolo": "FCNCA", "accion": "omitir", "motivo": "señal vieja (14 min)"}
+{"fecha": "2026-12-10", "hora": "10:11", "simbolo": "TME", "accion": "omitir", "motivo": "señal vieja (24 min)"}
+{"fecha": "2026-12-10", "hora": "10:11", "simbolo": "SLAB", "accion": "omitir", "motivo": "señal vieja (14 min)"}
+{"fecha": "2026-12-10", "hora": "10:11", "simbolo": "ZTO", "accion": "omitir", "motivo": "señal vieja (19 min)"}
