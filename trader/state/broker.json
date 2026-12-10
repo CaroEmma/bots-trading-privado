@@ -1157,6 +1157,16 @@
       "qty": "1",
       "price": 72.47,
       "plain": "BUY 1 LNT at 72.47"
+    },
+    {
+      "at": "2026-12-10T12:31:39-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "LNT",
+      "side": "sell",
+      "qty": "1",
+      "price": 72.19,
+      "plain": "SELL 1 LNT at 72.19"
     }
   ]
 }

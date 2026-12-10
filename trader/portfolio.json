@@ -1,5 +1,5 @@
 {
-  "cash": 516.52,
+  "cash": 588.71,
   "positions": [
     {
       "ticker": "SO",
@@ -22,18 +22,6 @@
           "date": "2026-11-27",
           "shares": 2.0,
           "cost": 669.37
-        }
-      ]
-    },
-    {
-      "ticker": "LNT",
-      "shares": 1.0,
-      "lots": [
-        {
-          "id": "LNT-1",
-          "date": "2026-12-10",
-          "shares": 1.0,
-          "cost": 72.47
         }
       ]
     }
