@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "T",
+  "symbol": "NCLH",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-10",
   "status": "triggered",
-  "time": "11:00 AM",
-  "bar_start": "10:55",
-  "bar_index": 17,
-  "price": 22.5,
-  "level": 22.47,
+  "time": "11:15 AM",
+  "bar_start": "11:10",
+  "bar_index": 20,
+  "price": 19.08,
+  "level": 19.03,
   "interval": "5m",
   "opening_range": {
-    "high": 22.47,
-    "low": 22.12,
+    "high": 19.03,
+    "low": 18.65,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T17:55:50Z",
-  "reason": "the 10:55 bar closed above the range high"
+  "checked_at": "2026-12-10T18:06:21Z",
+  "reason": "the 11:10 bar closed above the range high"
 }

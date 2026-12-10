@@ -62,12 +62,18 @@
    "TSLA": "omitida: señal vieja (180 min)",
    "WST": "omitida: timemachine: R promedio simulado -0.104 no es > 0",
    "KTOS": "omitida: señal vieja (160 min)",
-   "T": "omitida: señal vieja (115 min)"
+   "T": "omitida: señal vieja (115 min)",
+   "PINS": "omitida: señal vieja (191 min)",
+   "ANET": "omitida: señal vieja (186 min)",
+   "RY": "omitida: señal vieja (186 min)",
+   "ALL": "omitida: señal vieja (176 min)",
+   "TMUS": "omitida: señal vieja (141 min)",
+   "NCLH": "omitida: señal vieja (111 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796925157.072166,
+  "ultimo_scan": 1796925787.79726,
   "sombra": {
    "vistos": [
     "LAD",
@@ -171,7 +177,8 @@
     "VLO",
     "DIS",
     "WST",
-    "FWONK"
+    "FWONK",
+    "SNAP"
    ],
    "perdidos": [
     "TME",
