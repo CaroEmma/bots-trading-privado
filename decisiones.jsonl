@@ -1327,3 +1327,9 @@
 {"fecha": "2026-12-10", "hora": "13:50", "simbolo": "CROX", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.364 no es > 0", "tm": {"mc_avg_R": -0.364, "p_target": 0.0623, "p_stop": 0.6152, "hist_disparos": 34, "hist_avg_R": 0.349, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 9 % (target first 6.2 % vs stop first 61.5 %)."}}
 {"fecha": "2026-12-10", "hora": "13:50", "simbolo": "KHC", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.114 no es > 0", "tm": {"mc_avg_R": -0.114, "p_target": 0.0296, "p_stop": 0.3552, "hist_disparos": 33, "hist_avg_R": -0.32, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 8 % (target first 3.0 % vs stop first 35.5 %)."}}
 {"fecha": "2026-12-10", "hora": "13:50", "simbolo": "RIOT", "accion": "omitir", "motivo": "señal vieja (238 min)"}
+{"fecha": "2026-12-10", "hora": "13:55", "simbolo": "FROG", "accion": "omitir", "motivo": "señal vieja (239 min)"}
+{"fecha": "2026-12-10", "hora": "13:55", "simbolo": "AGNC", "accion": "omitir", "motivo": "señal vieja (199 min)"}
+{"fecha": "2026-12-10", "hora": "13:55", "simbolo": "NTSK", "accion": "omitir", "motivo": "señal vieja (144 min)"}
+{"fecha": "2026-12-10", "hora": "14:01", "simbolo": "FEIM", "accion": "omitir", "motivo": "señal vieja (249 min)"}
+{"fecha": "2026-12-10", "hora": "14:01", "simbolo": "ADBE", "accion": "omitir", "motivo": "señal vieja (234 min)"}
+{"fecha": "2026-12-10", "hora": "14:01", "simbolo": "VAC", "accion": "omitir", "motivo": "señal vieja (229 min)"}

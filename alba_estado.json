@@ -95,12 +95,18 @@
    "CHTR": "omitida: señal vieja (233 min)",
    "CROX": "omitida: timemachine: R promedio simulado -0.364 no es > 0",
    "KHC": "omitida: timemachine: R promedio simulado -0.114 no es > 0",
-   "RIOT": "omitida: señal vieja (238 min)"
+   "RIOT": "omitida: señal vieja (238 min)",
+   "FROG": "omitida: señal vieja (239 min)",
+   "AGNC": "omitida: señal vieja (199 min)",
+   "NTSK": "omitida: señal vieja (144 min)",
+   "FEIM": "omitida: señal vieja (249 min)",
+   "ADBE": "omitida: señal vieja (234 min)",
+   "VAC": "omitida: señal vieja (229 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796928622.13916,
+  "ultimo_scan": 1796929262.767294,
   "sombra": {
    "vistos": [
     "LAD",
