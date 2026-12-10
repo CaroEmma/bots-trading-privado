@@ -332,6 +332,7 @@ ANTA|Antalpha Platform Holding Company - Class A Ordinary Shares
 ANTX|AN2 Therapeutics, Inc. - Common Stock
 ANVS|Annovis Bio, Inc. Common Stock
 AOD|abrdn Total Dynamic Dividend Fund Common Shares of Beneficial Interest
+AOMC|American Ocean Minerals Corporation - Common Stock
 AOMR|Angel Oak Mortgage REIT, Inc. Common Stock
 AON|Aon plc Class A Ordinary Shares (Ireland)
 AORT|Artivion, Inc. Common Stock
@@ -3564,6 +3565,7 @@ NA|Nano Labs Ltd - Class A Ordinary Shares
 NAAS|NaaS Technology Inc. - American Depositary Shares
 NABL|N-able, Inc. Common Stock
 NAC|Nuveen California Quality Municipal Income Fund
+NACB|National Capital Bancorp, Inc. - Common Stock
 NAD|Nuveen Municipal Income Fund Shares of Beneficial Interest
 NAGE|Niagen Bioscience, Inc. - Common Stock
 NAII|Natural Alternatives International, Inc. - Common Stock
@@ -3922,7 +3924,6 @@ OMC|Omnicom Group Inc. Common Stock
 OMCL|Omnicell, Inc. - Common Stock
 OMDA|Omada Health, Inc. - Common Stock
 OMER|Omeros Corporation - Common Stock
-OMEX|Odyssey Marine Exploration, Inc. - Common Stock
 OMF|OneMain Holdings, Inc. Common Stock
 OMSE|OMS Energy Technologies Inc. - Ordinary Shares
 OMSW|Ohmyswift Limited - Class A Ordinary Shares
@@ -4576,7 +4577,6 @@ RPAY|Repay Holdings Corporation - Class A Common Stock
 RPC|Ridgepost Capital, Inc. Class A Common Stock
 RPD|Rapid7, Inc. - Common Stock
 RPGL|Republic Power Group Limited - Class A Ordinary Shares
-RPID|Rapid Micro Biosystems, Inc. - Class A Common Stock
 RPM|RPM International Inc. Common Stock
 RPRX|Royalty Pharma plc - Class A Ordinary Shares
 RPT|Rithm Property Trust Inc. Common stock
@@ -5163,7 +5163,6 @@ TG|Tredegar Corporation Common Stock
 TGB|Trekor Metals Limited Common Shares
 TGE|The Generation Essentials Group Class A Ordinary Shares
 TGEN|Tecogen Inc. Common Stock
-TGHL|The GrowHub Limited - Class A Ordinary Shares
 TGLS|Tecnoglass Holdings Inc. Common Stock
 TGS|Transportadora de Gas del Sur SA TGS Common Stock
 TGT|Target Corporation Common Stock

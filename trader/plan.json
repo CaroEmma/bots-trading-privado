@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "NYT",
+  "side": "buy",
+  "date": "2026-12-10",
+  "setup": "orb",
+  "entry": 74.24,
+  "entry_time": "9:50 AM",
+  "entry_bar": 3,
+  "interval": "5m",
+  "opening_range": {
+    "high": 74.24,
+    "low": 73.72,
+    "minutes": 15
+  },
+  "stop": 73.98,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 74.76,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 0.26,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($74.24 + $73.72) / 2 = $73.98",
+  "created_at": "2026-12-10T14:53:49Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

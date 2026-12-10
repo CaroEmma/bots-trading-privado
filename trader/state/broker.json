@@ -1095,6 +1095,32 @@
       "qty": "7",
       "price": 12.74,
       "plain": "SELL 7 NU at 12.74"
+    },
+    {
+      "at": "2026-12-10T09:50-05:00",
+      "date": "2026-12-10",
+      "index": 1,
+      "fingerprint": "801845f68fa78dbf",
+      "symbol": "NYT",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.26,
+      "stop": 73.98,
+      "plain": "buy 1 NYT (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "804bfb6b-c734-431a-8cc8-a407ac793b4d",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-10T09:53:52-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "NYT",
+      "side": "buy",
+      "qty": "1",
+      "price": 74.24,
+      "plain": "BUY 1 NYT at 74.24"
     }
   ]
 }
