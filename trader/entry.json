@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SJM",
+  "symbol": "MAA",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-10",
   "status": "triggered",
-  "time": "2:40 PM",
-  "bar_start": "14:35",
-  "bar_index": 61,
-  "price": 132.15,
-  "level": 132.04,
+  "time": "12:00 PM",
+  "bar_start": "11:55",
+  "bar_index": 29,
+  "price": 115.85,
+  "level": 115.38,
   "interval": "5m",
   "opening_range": {
-    "high": 132.04,
-    "low": 129.48,
+    "high": 115.38,
+    "low": 114.86,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T19:45:07Z",
-  "reason": "the 14:35 bar closed above the range high"
+  "checked_at": "2026-12-10T20:05:36Z",
+  "reason": "the 11:55 bar closed above the range high"
 }
