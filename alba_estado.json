@@ -1,8 +1,27 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "LNT": {
+   "orden_id": "498227b1-6484-4180-a414-d765ca68b2c7",
+   "qty": 1,
+   "entrada": 72.47,
+   "stop": 72.19,
+   "target": 72.85,
+   "fecha": "2026-12-10",
+   "hora": "11:09",
+   "max_loss": 0.27,
+   "tm": {
+    "mc_avg_R": 0.121,
+    "p_target": 0.3176,
+    "p_stop": 0.5692,
+    "hist_disparos": 40,
+    "hist_avg_R": 0.009,
+    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 31.8 % vs stop first 56.9 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-10",
-  "entradas": 1,
+  "entradas": 2,
   "pnl": -0.45999999999999375,
   "r": -1.7692307692308071,
   "evaluados": {
@@ -46,12 +65,13 @@
    "NVMI": "omitida: señal vieja (67 min)",
    "CMS": "omitida: señal vieja (12 min)",
    "ON": "omitida: señal vieja (72 min)",
-   "SNOW": "omitida: señal vieja (77 min)"
+   "SNOW": "omitida: señal vieja (77 min)",
+   "LNT": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796918650.054593,
+  "ultimo_scan": 1796918966.512529,
   "sombra": {
    "vistos": [
     "LAD",
@@ -142,7 +162,11 @@
     "TMUS",
     "P",
     "CMS",
-    "T"
+    "T",
+    "LNT",
+    "INSM",
+    "VSXY",
+    "NCLH"
    ],
    "perdidos": [
     "TME",
@@ -169,7 +193,7 @@
     "LQDA",
     "BH.A"
    ],
-   "ultimo_scan": 1796914570.568586,
+   "ultimo_scan": 1796919286.116889,
    "limitado": 0,
    "errores": 0
   }

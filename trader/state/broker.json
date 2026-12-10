@@ -1131,6 +1131,32 @@
       "qty": "1",
       "price": 73.78,
       "plain": "SELL 1 NYT at 73.78"
+    },
+    {
+      "at": "2026-12-10T11:09-05:00",
+      "date": "2026-12-10",
+      "index": 1,
+      "fingerprint": "1bc33b0f47d3616f",
+      "symbol": "LNT",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.27,
+      "stop": 72.19,
+      "plain": "buy 1 LNT (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "498227b1-6484-4180-a414-d765ca68b2c7",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-10T11:12:43-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "LNT",
+      "side": "buy",
+      "qty": "1",
+      "price": 72.47,
+      "plain": "BUY 1 LNT at 72.47"
     }
   ]
 }

@@ -1278,3 +1278,4 @@
 {"fecha": "2026-12-10", "hora": "11:04", "simbolo": "CMS", "accion": "omitir", "motivo": "señal vieja (12 min)"}
 {"fecha": "2026-12-10", "hora": "11:04", "simbolo": "ON", "accion": "omitir", "motivo": "señal vieja (72 min)"}
 {"fecha": "2026-12-10", "hora": "11:04", "simbolo": "SNOW", "accion": "omitir", "motivo": "señal vieja (77 min)"}
+{"fecha": "2026-12-10", "hora": "11:09", "simbolo": "LNT", "accion": "comprar", "motivo": "todas las skills en verde", "qty": 1, "fill": 72.47, "stop": 72.19, "target": 72.85, "tm": {"mc_avg_R": 0.121, "p_target": 0.3176, "p_stop": 0.5692, "hist_disparos": 40, "hist_avg_R": 0.009, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 31.8 % vs stop first 56.9 %)."}}
