@@ -118,12 +118,15 @@
    "SHAZ": "omitida: señal vieja (279 min)",
    "LION": "omitida: señal vieja (229 min)",
    "CORZ": "omitida: señal vieja (284 min)",
-   "FWONK": "omitida: señal vieja (104 min)"
+   "FWONK": "omitida: señal vieja (104 min)",
+   "TXT": "omitida: timemachine: R promedio simulado -0.011 no es > 0",
+   "YUM": "omitida: timemachine: R promedio simulado -0.015 no es > 0",
+   "SJM": "omitida: timemachine: R promedio simulado -0.005 no es > 0"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796931104.818471,
+  "ultimo_scan": 1796931723.435853,
   "sombra": {
    "vistos": [
     "LAD",
@@ -232,7 +235,10 @@
     "ABBV",
     "AWK",
     "CROX",
-    "KHC"
+    "KHC",
+    "TXT",
+    "YUM",
+    "SJM"
    ],
    "perdidos": [
     "TME",
