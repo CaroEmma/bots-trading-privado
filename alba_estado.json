@@ -101,12 +101,18 @@
    "NTSK": "omitida: señal vieja (144 min)",
    "FEIM": "omitida: señal vieja (249 min)",
    "ADBE": "omitida: señal vieja (234 min)",
-   "VAC": "omitida: señal vieja (229 min)"
+   "VAC": "omitida: señal vieja (229 min)",
+   "CPT": "omitida: señal vieja (134 min)",
+   "APP": "omitida: señal vieja (249 min)",
+   "LSCC": "omitida: señal vieja (239 min)",
+   "DOC": "omitida: señal vieja (139 min)",
+   "VKTX": "omitida: señal vieja (159 min)",
+   "SLS": "omitida: señal vieja (259 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796929262.767294,
+  "ultimo_scan": 1796929876.310769,
   "sombra": {
    "vistos": [
     "LAD",
@@ -249,7 +255,8 @@
     "BJ",
     "LDOS",
     "VSAT",
-    "TSN"
+    "TSN",
+    "DOC"
    ],
    "ultimo_scan": 1796923649.926854,
    "limitado": 0,
