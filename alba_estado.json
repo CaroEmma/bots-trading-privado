@@ -86,12 +86,18 @@
    "AAL": "omitida: señal vieja (217 min)",
    "ANF": "omitida: señal vieja (222 min)",
    "CPRT": "omitida: señal vieja (222 min)",
-   "LHX": "omitida: señal vieja (202 min)"
+   "LHX": "omitida: señal vieja (202 min)",
+   "AWK": "omitida: budget: No order: one share of AWK costs $157.80, more than your cash limit (cash $588.71 in trader/portfolio.json minus the $500 buffer = $88.71 / 157.80). No order.",
+   "UAL": "omitida: señal vieja (208 min)",
+   "ANT": "omitida: señal vieja (228 min)",
+   "TSN": "omitida: señal vieja (218 min)",
+   "TD": "omitida: señal vieja (233 min)",
+   "CHTR": "omitida: señal vieja (233 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796927677.076123,
+  "ultimo_scan": 1796928306.917267,
   "sombra": {
    "vistos": [
     "LAD",
@@ -197,7 +203,8 @@
     "WST",
     "FWONK",
     "SNAP",
-    "ABBV"
+    "ABBV",
+    "AWK"
    ],
    "perdidos": [
     "TME",
@@ -230,7 +237,8 @@
     "CPT",
     "BJ",
     "LDOS",
-    "VSAT"
+    "VSAT",
+    "TSN"
    ],
    "ultimo_scan": 1796923649.926854,
    "limitado": 0,

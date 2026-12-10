@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "LHX",
+  "symbol": "CHTR",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-10",
   "status": "triggered",
-  "time": "10:15 AM",
-  "bar_start": "10:10",
-  "bar_index": 8,
-  "price": 264.92,
-  "level": 264.04,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 182.27,
+  "level": 181.63,
   "interval": "5m",
   "opening_range": {
-    "high": 264.04,
-    "low": 261.02,
+    "high": 181.63,
+    "low": 179.5,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T18:37:50Z",
-  "reason": "the 10:10 bar closed above the range high"
+  "checked_at": "2026-12-10T18:48:19Z",
+  "reason": "the 9:50 bar closed above the range high"
 }
