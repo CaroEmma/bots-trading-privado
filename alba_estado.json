@@ -74,12 +74,18 @@
    "OC": "omitida: señal vieja (156 min)",
    "AVGO": "omitida: señal vieja (206 min)",
    "CLS": "omitida: señal vieja (201 min)",
-   "MTN": "omitida: señal vieja (176 min)"
+   "MTN": "omitida: señal vieja (176 min)",
+   "BJ": "omitida: señal vieja (167 min)",
+   "RCL": "omitida: señal vieja (187 min)",
+   "MBX": "omitida: señal vieja (182 min)",
+   "ABBV": "omitida: timemachine: R promedio simulado -0.063 no es > 0",
+   "LDOS": "omitida: señal vieja (97 min)",
+   "RGTI": "omitida: señal vieja (212 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796926416.300354,
+  "ultimo_scan": 1796927047.315135,
   "sombra": {
    "vistos": [
     "LAD",
@@ -184,7 +190,8 @@
     "DIS",
     "WST",
     "FWONK",
-    "SNAP"
+    "SNAP",
+    "ABBV"
    ],
    "perdidos": [
     "TME",
@@ -214,7 +221,10 @@
     "PNW",
     "JKHY",
     "USFD",
-    "CPT"
+    "CPT",
+    "BJ",
+    "LDOS",
+    "VSAT"
    ],
    "ultimo_scan": 1796923649.926854,
    "limitado": 0,
