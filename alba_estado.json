@@ -170,7 +170,8 @@
     "NTSK",
     "VKTX",
     "ORLY",
-    "GM"
+    "GM",
+    "ATO"
    ],
    "perdidos": [
     "TME",
@@ -199,7 +200,7 @@
     "CW",
     "PNW"
    ],
-   "ultimo_scan": 1796921783.575414,
+   "ultimo_scan": 1796922409.361877,
    "limitado": 0,
    "errores": 0
   }
