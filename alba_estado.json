@@ -56,12 +56,18 @@
    "ORLY": "omitida: señal vieja (45 min)",
    "VLO": "omitida: budget: No order: one share of VLO costs $347.59, more than your cash limit (cash $588.71 in trader/portfolio.json minus the $500 buffer = $88.71 / 347.59). No order.",
    "BAH": "omitida: señal vieja (120 min)",
-   "IONQ": "omitida: señal vieja (165 min)"
+   "IONQ": "omitida: señal vieja (165 min)",
+   "DIS": "omitida: budget: No order: one share of DIS costs $132.98, more than your cash limit (cash $588.71 in trader/portfolio.json minus the $500 buffer = $88.71 / 132.98). No order.",
+   "USFD": "omitida: señal vieja (135 min)",
+   "TSLA": "omitida: señal vieja (180 min)",
+   "WST": "omitida: timemachine: R promedio simulado -0.104 no es > 0",
+   "KTOS": "omitida: señal vieja (160 min)",
+   "T": "omitida: señal vieja (115 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796924526.859743,
+  "ultimo_scan": 1796925157.072166,
   "sombra": {
    "vistos": [
     "LAD",
@@ -162,7 +168,10 @@
     "ORLY",
     "GM",
     "ATO",
-    "VLO"
+    "VLO",
+    "DIS",
+    "WST",
+    "FWONK"
    ],
    "perdidos": [
     "TME",
