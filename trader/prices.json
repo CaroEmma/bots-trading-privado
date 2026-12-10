@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T16:12:40Z",
+  "as_of": "2026-12-10T17:45:20Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -91,7 +91,8 @@
     "CASY": 752.465,
     "TDG": 1283.99,
     "P": 112.88,
-    "LNT": 72.46
+    "LNT": 72.46,
+    "VLO": 347.17
   },
   "detail": {
     "SPCX": {
@@ -627,6 +628,12 @@
       "time": "2026-12-10T16:12:36Z",
       "source": "yahoo",
       "fetched": "2026-12-10T16:12:40Z"
+    },
+    "VLO": {
+      "prev_close": 347.56,
+      "time": "2026-12-10T17:45:06Z",
+      "source": "yahoo",
+      "fetched": "2026-12-10T17:45:20Z"
     }
   }
 }

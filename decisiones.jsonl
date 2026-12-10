@@ -1282,3 +1282,9 @@
 {"fecha": "2026-12-10", "hora": "12:31", "simbolo": "INSM", "accion": "omitir", "motivo": "señal vieja (84 min)"}
 {"fecha": "2026-12-10", "hora": "12:31", "simbolo": "VSXY", "accion": "omitir", "motivo": "señal vieja (84 min)"}
 {"fecha": "2026-12-10", "hora": "12:31", "simbolo": "PNW", "accion": "omitir", "motivo": "señal vieja (64 min)"}
+{"fecha": "2026-12-10", "hora": "12:36", "simbolo": "ATO", "accion": "omitir", "motivo": "señal vieja (40 min)"}
+{"fecha": "2026-12-10", "hora": "12:36", "simbolo": "CW", "accion": "omitir", "motivo": "señal vieja (110 min)"}
+{"fecha": "2026-12-10", "hora": "12:36", "simbolo": "ORLY", "accion": "omitir", "motivo": "señal vieja (45 min)"}
+{"fecha": "2026-12-10", "hora": "12:42", "simbolo": "VLO", "accion": "omitir", "motivo": "budget: No order: one share of VLO costs $347.59, more than your cash limit (cash $588.71 in trader/portfolio.json minus the $500 buffer = $88.71 / 347.59). No order.", "tm": {"mc_avg_R": 0.094, "p_target": 0.3297, "p_stop": 0.6026, "hist_disparos": 31, "hist_avg_R": -0.1, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 35 % (target first 33.0 % vs stop first 60.3 %)."}}
+{"fecha": "2026-12-10", "hora": "12:42", "simbolo": "BAH", "accion": "omitir", "motivo": "señal vieja (120 min)"}
+{"fecha": "2026-12-10", "hora": "12:42", "simbolo": "IONQ", "accion": "omitir", "motivo": "señal vieja (165 min)"}

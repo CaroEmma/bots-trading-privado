@@ -50,12 +50,18 @@
    "LNT": "COMPRADA",
    "INSM": "omitida: señal vieja (84 min)",
    "VSXY": "omitida: señal vieja (84 min)",
-   "PNW": "omitida: señal vieja (64 min)"
+   "PNW": "omitida: señal vieja (64 min)",
+   "ATO": "omitida: señal vieja (40 min)",
+   "CW": "omitida: señal vieja (110 min)",
+   "ORLY": "omitida: señal vieja (45 min)",
+   "VLO": "omitida: budget: No order: one share of VLO costs $347.59, more than your cash limit (cash $588.71 in trader/portfolio.json minus the $500 buffer = $88.71 / 347.59). No order.",
+   "BAH": "omitida: señal vieja (120 min)",
+   "IONQ": "omitida: señal vieja (165 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1796923899.529319,
+  "ultimo_scan": 1796924526.859743,
   "sombra": {
    "vistos": [
     "LAD",
@@ -155,7 +161,8 @@
     "VKTX",
     "ORLY",
     "GM",
-    "ATO"
+    "ATO",
+    "VLO"
    ],
    "perdidos": [
     "TME",
@@ -183,7 +190,9 @@
     "BH.A",
     "CW",
     "PNW",
-    "JKHY"
+    "JKHY",
+    "USFD",
+    "CPT"
    ],
    "ultimo_scan": 1796923649.926854,
    "limitado": 0,
