@@ -143,12 +143,18 @@
    "QCOM": "omitida: señal vieja (146 min)",
    "GS": "omitida: señal vieja (237 min)",
    "CRM": "omitida: señal vieja (187 min)",
-   "INTC": "omitida: señal vieja (242 min)"
+   "INTC": "omitida: señal vieja (242 min)",
+   "JCI": "omitida: señal vieja (247 min)",
+   "ALNY": "omitida: señal vieja (157 min)",
+   "KMB": "omitida: señal vieja (237 min)",
+   "TMUS": "omitida: señal vieja (243 min)",
+   "RTX": "omitida: señal vieja (238 min)",
+   "UAL": "omitida: señal vieja (228 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797014935.063751,
+  "ultimo_scan": 1797015596.849091,
   "sombra": {
    "vistos": [
     "PCAR",
