@@ -1462,3 +1462,9 @@
 {"fecha": "2026-12-11", "hora": "12:50", "simbolo": "NTRA", "accion": "omitir", "motivo": "señal vieja (93 min)"}
 {"fecha": "2026-12-11", "hora": "12:50", "simbolo": "C", "accion": "omitir", "motivo": "señal vieja (78 min)"}
 {"fecha": "2026-12-11", "hora": "12:50", "simbolo": "AMD", "accion": "omitir", "motivo": "señal vieja (183 min)"}
+{"fecha": "2026-12-11", "hora": "12:55", "simbolo": "DELL", "accion": "omitir", "motivo": "señal vieja (184 min)"}
+{"fecha": "2026-12-11", "hora": "12:55", "simbolo": "VKTX", "accion": "omitir", "motivo": "señal vieja (184 min)"}
+{"fecha": "2026-12-11", "hora": "12:55", "simbolo": "TT", "accion": "omitir", "motivo": "señal vieja (174 min)"}
+{"fecha": "2026-12-11", "hora": "13:01", "simbolo": "BIDU", "accion": "omitir", "motivo": "señal vieja (149 min)"}
+{"fecha": "2026-12-11", "hora": "13:01", "simbolo": "PLTR", "accion": "omitir", "motivo": "señal vieja (134 min)"}
+{"fecha": "2026-12-11", "hora": "13:01", "simbolo": "SYK", "accion": "omitir", "motivo": "señal vieja (194 min)"}

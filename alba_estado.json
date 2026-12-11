@@ -110,12 +110,18 @@
    "MDB": "omitida: señal vieja (98 min)",
    "NTRA": "omitida: señal vieja (93 min)",
    "C": "omitida: señal vieja (78 min)",
-   "AMD": "omitida: señal vieja (183 min)"
+   "AMD": "omitida: señal vieja (183 min)",
+   "DELL": "omitida: señal vieja (184 min)",
+   "VKTX": "omitida: señal vieja (184 min)",
+   "TT": "omitida: señal vieja (174 min)",
+   "BIDU": "omitida: señal vieja (149 min)",
+   "PLTR": "omitida: señal vieja (134 min)",
+   "SYK": "omitida: señal vieja (194 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797011442.413935,
+  "ultimo_scan": 1797012066.476524,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -369,7 +375,9 @@
     "AXP",
     "LYV",
     "CDNS",
-    "COR"
+    "COR",
+    "VMC",
+    "GWRE"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
