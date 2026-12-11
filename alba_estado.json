@@ -68,12 +68,18 @@
    "FANG": "omitida: señal vieja (25 min)",
    "NOK": "omitida: timemachine: R promedio simulado -0.13 no es > 0",
    "AAOI": "omitida: señal vieja (75 min)",
-   "AMAT": "omitida: señal vieja (110 min)"
+   "AMAT": "omitida: señal vieja (110 min)",
+   "MSI": "omitida: señal vieja (115 min)",
+   "ROST": "omitida: señal vieja (110 min)",
+   "JNJ": "omitida: señal vieja (105 min)",
+   "TTWO": "omitida: señal vieja (101 min)",
+   "NFLX": "omitida: señal vieja (86 min)",
+   "MRVL": "omitida: señal vieja (121 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797007049.166295,
+  "ultimo_scan": 1797007676.369714,
   "sombra": {
    "vistos": [
     "PCAR",

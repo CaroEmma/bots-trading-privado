@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "AMAT",
+  "symbol": "MRVL",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
@@ -8,15 +8,15 @@
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 303.19,
-  "level": 303.0,
+  "price": 145.72,
+  "level": 145.61,
   "interval": "5m",
   "opening_range": {
-    "high": 303.0,
-    "low": 299.1,
+    "high": 145.61,
+    "low": 142.34,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T16:40:39Z",
+  "checked_at": "2026-12-11T16:51:07Z",
   "reason": "the 9:45 bar closed above the range high"
 }
