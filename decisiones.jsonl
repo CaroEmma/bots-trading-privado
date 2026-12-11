@@ -1456,3 +1456,9 @@
 {"fecha": "2026-12-11", "hora": "12:40", "simbolo": "CDNS", "accion": "omitir", "motivo": "señal vieja (138 min)"}
 {"fecha": "2026-12-11", "hora": "12:40", "simbolo": "PLD", "accion": "omitir", "motivo": "señal vieja (153 min)"}
 {"fecha": "2026-12-11", "hora": "12:40", "simbolo": "DIS", "accion": "omitir", "motivo": "señal vieja (128 min)"}
+{"fecha": "2026-12-11", "hora": "12:45", "simbolo": "META", "accion": "omitir", "motivo": "señal vieja (133 min)"}
+{"fecha": "2026-12-11", "hora": "12:45", "simbolo": "MSFT", "accion": "omitir", "motivo": "señal vieja (118 min)"}
+{"fecha": "2026-12-11", "hora": "12:45", "simbolo": "MDB", "accion": "omitir", "motivo": "señal vieja (98 min)"}
+{"fecha": "2026-12-11", "hora": "12:50", "simbolo": "NTRA", "accion": "omitir", "motivo": "señal vieja (93 min)"}
+{"fecha": "2026-12-11", "hora": "12:50", "simbolo": "C", "accion": "omitir", "motivo": "señal vieja (78 min)"}
+{"fecha": "2026-12-11", "hora": "12:50", "simbolo": "AMD", "accion": "omitir", "motivo": "señal vieja (183 min)"}
