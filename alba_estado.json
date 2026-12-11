@@ -191,12 +191,18 @@
    "ABT": "omitida: señal vieja (312 min)",
    "AFRM": "omitida: señal vieja (292 min)",
    "BURL": "omitida: señal vieja (322 min)",
-   "STX": "omitida: señal vieja (292 min)"
+   "STX": "omitida: señal vieja (292 min)",
+   "ADBE": "omitida: señal vieja (332 min)",
+   "CBRS": "omitida: señal vieja (312 min)",
+   "ON": "omitida: señal vieja (242 min)",
+   "GDDY": "omitida: señal vieja (323 min)",
+   "FFIV": "omitida: señal vieja (338 min)",
+   "PL": "omitida: señal vieja (278 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797020066.813057,
+  "ultimo_scan": 1797020692.192096,
   "sombra": {
    "vistos": [
     "PCAR",
