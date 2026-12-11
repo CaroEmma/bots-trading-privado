@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SPGI",
+  "symbol": "UNP",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
   "status": "triggered",
-  "time": "11:20 AM",
-  "bar_start": "11:15",
-  "bar_index": 21,
-  "price": 463.56,
-  "level": 463.22,
+  "time": "10:20 AM",
+  "bar_start": "10:15",
+  "bar_index": 9,
+  "price": 286.04,
+  "level": 285.81,
   "interval": "5m",
   "opening_range": {
-    "high": 463.22,
-    "low": 458.45,
+    "high": 285.81,
+    "low": 282.89,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T17:01:32Z",
-  "reason": "the 11:15 bar closed above the range high"
+  "checked_at": "2026-12-11T17:12:03Z",
+  "reason": "the 10:15 bar closed above the range high"
 }

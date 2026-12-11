@@ -80,12 +80,18 @@
    "WDC": "omitida: señal vieja (106 min)",
    "CSCO": "omitida: señal vieja (71 min)",
    "BABA": "omitida: señal vieja (61 min)",
-   "SPGI": "omitida: señal vieja (41 min)"
+   "SPGI": "omitida: señal vieja (41 min)",
+   "DVN": "omitida: timemachine: R promedio simulado -0.244 no es > 0",
+   "APA": "omitida: timemachine: R promedio simulado -0.174 no es > 0",
+   "PANW": "omitida: señal vieja (136 min)",
+   "CARR": "omitida: señal vieja (102 min)",
+   "LUV": "omitida: señal vieja (137 min)",
+   "UNP": "omitida: señal vieja (112 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797008298.712812,
+  "ultimo_scan": 1797008930.931148,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -272,7 +278,9 @@
     "MRNA",
     "NOK",
     "VRT",
-    "C"
+    "C",
+    "DVN",
+    "APA"
    ],
    "perdidos": [
     "TSM",
