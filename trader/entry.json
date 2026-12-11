@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "AKAM",
+  "symbol": "GWRE",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
   "status": "triggered",
-  "time": "10:25 AM",
-  "bar_start": "10:20",
-  "bar_index": 10,
-  "price": 110.31,
-  "level": 109.96,
+  "time": "12:10 PM",
+  "bar_start": "12:05",
+  "bar_index": 31,
+  "price": 134.01,
+  "level": 133.54,
   "interval": "5m",
   "opening_range": {
-    "high": 109.96,
-    "low": 107.12,
+    "high": 133.54,
+    "low": 131.8,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T19:46:15Z",
-  "reason": "the 10:20 bar closed above the range high"
+  "checked_at": "2026-12-11T19:56:42Z",
+  "reason": "the 12:05 bar closed above the range high"
 }

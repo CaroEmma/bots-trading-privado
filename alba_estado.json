@@ -173,12 +173,18 @@
    "CMI": "omitida: señal vieja (256 min)",
    "CRDO": "omitida: señal vieja (291 min)",
    "MS": "omitida: señal vieja (276 min)",
-   "AKAM": "omitida: señal vieja (261 min)"
+   "AKAM": "omitida: señal vieja (261 min)",
+   "GKOS": "omitida: señal vieja (301 min)",
+   "LULU": "omitida: señal vieja (291 min)",
+   "ARM": "omitida: señal vieja (296 min)",
+   "GLW": "omitida: señal vieja (216 min)",
+   "SE": "omitida: señal vieja (291 min)",
+   "GWRE": "omitida: señal vieja (166 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797018180.792347,
+  "ultimo_scan": 1797018809.574611,
   "sombra": {
    "vistos": [
     "PCAR",
