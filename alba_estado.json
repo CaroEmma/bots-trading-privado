@@ -149,12 +149,18 @@
    "KMB": "omitida: señal vieja (237 min)",
    "TMUS": "omitida: señal vieja (243 min)",
    "RTX": "omitida: señal vieja (238 min)",
-   "UAL": "omitida: señal vieja (228 min)"
+   "UAL": "omitida: señal vieja (228 min)",
+   "PH": "omitida: señal vieja (238 min)",
+   "DAL": "omitida: señal vieja (228 min)",
+   "UPS": "omitida: señal vieja (228 min)",
+   "EL": "omitida: señal vieja (254 min)",
+   "NXPI": "omitida: señal vieja (64 min)",
+   "LITE": "omitida: señal vieja (264 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797015596.849091,
+  "ultimo_scan": 1797016246.006061,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -412,7 +418,9 @@
     "CDNS",
     "COR",
     "VMC",
-    "GWRE"
+    "GWRE",
+    "BURL",
+    "HONA"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
