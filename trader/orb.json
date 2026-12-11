@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-11T19:21:30Z",
+  "created_at": "2026-12-11T19:32:26Z",
   "mode": "orb",
-  "as_of": "2026-12-11 14:21 ET",
+  "as_of": "2026-12-11 14:32 ET",
   "universe": 5907,
-  "scanned": 927,
+  "scanned": 907,
   "failed": 0,
-  "unconfirmed": 545,
+  "unconfirmed": 532,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -483,6 +483,19 @@
       "or_high": 140.0,
       "or_low": 136.01,
       "pct_over": 0.04
+    },
+    {
+      "symbol": "LUV",
+      "setups": [
+        "orb"
+      ],
+      "price": 44.06,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 44.03,
+      "or_low": 42.65,
+      "pct_over": 0.08
     },
     {
       "symbol": "MPWR",
@@ -1081,19 +1094,6 @@
       "or_high": 195.0,
       "or_low": 191.36,
       "pct_over": 0.14
-    },
-    {
-      "symbol": "RVMD",
-      "setups": [
-        "orb"
-      ],
-      "price": 183.76,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 182.38,
-      "or_low": 180.0,
-      "pct_over": 0.75
     },
     {
       "symbol": "SKHY",
@@ -1837,19 +1837,6 @@
       "pct_over": 0.07
     },
     {
-      "symbol": "CMG",
-      "setups": [
-        "orb"
-      ],
-      "price": 40.94,
-      "at": "11:00 AM",
-      "bar_start": "10:55",
-      "bar_index": 17,
-      "or_high": 40.82,
-      "or_low": 40.22,
-      "pct_over": 0.31
-    },
-    {
       "symbol": "COR",
       "setups": [
         "orb"
@@ -2147,6 +2134,19 @@
       "or_high": 71.46,
       "or_low": 67.77,
       "pct_over": 0.01
+    },
+    {
+      "symbol": "ROK",
+      "setups": [
+        "orb"
+      ],
+      "price": 386.91,
+      "at": "1:45 PM",
+      "bar_start": "13:40",
+      "bar_index": 50,
+      "or_high": 386.9,
+      "or_low": 382.73,
+      "pct_over": 0.0
     }
   ]
 }

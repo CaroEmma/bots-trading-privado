@@ -1513,3 +1513,9 @@
 {"fecha": "2026-12-11", "hora": "14:21", "simbolo": "MLM", "accion": "omitir", "motivo": "señal vieja (234 min)"}
 {"fecha": "2026-12-11", "hora": "14:21", "simbolo": "U", "accion": "omitir", "motivo": "señal vieja (209 min)"}
 {"fecha": "2026-12-11", "hora": "14:21", "simbolo": "AMZN", "accion": "omitir", "motivo": "señal vieja (229 min)"}
+{"fecha": "2026-12-11", "hora": "14:26", "simbolo": "FITB", "accion": "omitir", "motivo": "señal vieja (250 min)"}
+{"fecha": "2026-12-11", "hora": "14:26", "simbolo": "CRWD", "accion": "omitir", "motivo": "señal vieja (280 min)"}
+{"fecha": "2026-12-11", "hora": "14:26", "simbolo": "ALAB", "accion": "omitir", "motivo": "señal vieja (245 min)"}
+{"fecha": "2026-12-11", "hora": "14:32", "simbolo": "ROK", "accion": "omitir", "motivo": "señal vieja (50 min)"}
+{"fecha": "2026-12-11", "hora": "14:32", "simbolo": "NTSK", "accion": "omitir", "motivo": "señal vieja (285 min)"}
+{"fecha": "2026-12-11", "hora": "14:32", "simbolo": "PWR", "accion": "omitir", "motivo": "señal vieja (185 min)"}

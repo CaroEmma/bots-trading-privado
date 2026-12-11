@@ -161,12 +161,18 @@
    "ADI": "omitida: señal vieja (229 min)",
    "MLM": "omitida: señal vieja (234 min)",
    "U": "omitida: señal vieja (209 min)",
-   "AMZN": "omitida: señal vieja (229 min)"
+   "AMZN": "omitida: señal vieja (229 min)",
+   "FITB": "omitida: señal vieja (250 min)",
+   "CRWD": "omitida: señal vieja (280 min)",
+   "ALAB": "omitida: señal vieja (245 min)",
+   "ROK": "omitida: señal vieja (50 min)",
+   "NTSK": "omitida: señal vieja (285 min)",
+   "PWR": "omitida: señal vieja (185 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797016890.540058,
+  "ultimo_scan": 1797017546.828553,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -426,7 +432,8 @@
     "VMC",
     "GWRE",
     "BURL",
-    "HONA"
+    "HONA",
+    "ROK"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
