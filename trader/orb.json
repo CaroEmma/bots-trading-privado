@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-11T19:53:29Z",
+  "created_at": "2026-12-11T20:03:59Z",
   "mode": "orb",
-  "as_of": "2026-12-11 14:53 ET",
+  "as_of": "2026-12-11 15:03 ET",
   "universe": 5907,
-  "scanned": 889,
+  "scanned": 874,
   "failed": 0,
-  "unconfirmed": 523,
+  "unconfirmed": 510,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -1029,19 +1029,6 @@
       "or_high": 299.45,
       "or_low": 290.11,
       "pct_over": 0.07
-    },
-    {
-      "symbol": "AZN",
-      "setups": [
-        "orb"
-      ],
-      "price": 184.81,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 184.77,
-      "or_low": 183.84,
-      "pct_over": 0.02
     },
     {
       "symbol": "CSX",
@@ -2095,6 +2082,19 @@
       "or_high": 256.53,
       "or_low": 250.79,
       "pct_over": 0.21
+    },
+    {
+      "symbol": "TLN",
+      "setups": [
+        "orb"
+      ],
+      "price": 367.62,
+      "at": "1:10 PM",
+      "bar_start": "13:05",
+      "bar_index": 43,
+      "or_high": 367.56,
+      "or_low": 358.79,
+      "pct_over": 0.02
     },
     {
       "symbol": "FLEX",
