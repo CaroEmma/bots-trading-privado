@@ -134,12 +134,18 @@
    "USB": "omitida: señal vieja (190 min)",
    "ANT": "omitida: señal vieja (186 min)",
    "DHR": "omitida: señal vieja (176 min)",
-   "HCA": "omitida: señal vieja (86 min)"
+   "HCA": "omitida: señal vieja (86 min)",
+   "FLEX": "omitida: timemachine: R promedio simulado -0.062 no es > 0",
+   "BKNG": "omitida: señal vieja (226 min)",
+   "SPOT": "omitida: señal vieja (191 min)",
+   "VMC": "omitida: señal vieja (196 min)",
+   "COR": "omitida: señal vieja (166 min)",
+   "QCOM": "omitida: señal vieja (146 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797013962.774656,
+  "ultimo_scan": 1797014607.83895,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -330,7 +336,8 @@
     "DVN",
     "APA",
     "HCA",
-    "NXPI"
+    "NXPI",
+    "FLEX"
    ],
    "perdidos": [
     "TSM",

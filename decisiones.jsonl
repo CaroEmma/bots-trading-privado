@@ -1486,3 +1486,9 @@
 {"fecha": "2026-12-11", "hora": "13:32", "simbolo": "ANT", "accion": "omitir", "motivo": "señal vieja (186 min)"}
 {"fecha": "2026-12-11", "hora": "13:32", "simbolo": "DHR", "accion": "omitir", "motivo": "señal vieja (176 min)"}
 {"fecha": "2026-12-11", "hora": "13:32", "simbolo": "HCA", "accion": "omitir", "motivo": "señal vieja (86 min)"}
+{"fecha": "2026-12-11", "hora": "13:38", "simbolo": "FLEX", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.062 no es > 0", "tm": {"mc_avg_R": -0.062, "p_target": 0.0007, "p_stop": 0.0978, "hist_disparos": 33, "hist_avg_R": -0.018, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 1 % (target first 0.1 % vs stop first 9.8 %)."}}
+{"fecha": "2026-12-11", "hora": "13:38", "simbolo": "BKNG", "accion": "omitir", "motivo": "señal vieja (226 min)"}
+{"fecha": "2026-12-11", "hora": "13:38", "simbolo": "SPOT", "accion": "omitir", "motivo": "señal vieja (191 min)"}
+{"fecha": "2026-12-11", "hora": "13:43", "simbolo": "VMC", "accion": "omitir", "motivo": "señal vieja (196 min)"}
+{"fecha": "2026-12-11", "hora": "13:43", "simbolo": "COR", "accion": "omitir", "motivo": "señal vieja (166 min)"}
+{"fecha": "2026-12-11", "hora": "13:43", "simbolo": "QCOM", "accion": "omitir", "motivo": "señal vieja (146 min)"}

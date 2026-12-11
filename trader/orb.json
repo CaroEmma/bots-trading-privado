@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-11T18:32:42Z",
+  "created_at": "2026-12-11T18:43:27Z",
   "mode": "orb",
-  "as_of": "2026-12-11 13:32 ET",
+  "as_of": "2026-12-11 13:43 ET",
   "universe": 5907,
-  "scanned": 1098,
+  "scanned": 1070,
   "failed": 0,
-  "unconfirmed": 669,
+  "unconfirmed": 651,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -654,19 +654,6 @@
       "pct_over": 0.04
     },
     {
-      "symbol": "HSY",
-      "setups": [
-        "orb"
-      ],
-      "price": 183.31,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 183.14,
-      "or_low": 179.1,
-      "pct_over": 0.09
-    },
-    {
       "symbol": "JNJ",
       "setups": [
         "orb"
@@ -1278,19 +1265,6 @@
       "pct_over": 0.2
     },
     {
-      "symbol": "AFRM",
-      "setups": [
-        "orb"
-      ],
-      "price": 64.33,
-      "at": "10:25 AM",
-      "bar_start": "10:20",
-      "bar_index": 10,
-      "or_high": 64.01,
-      "or_low": 62.52,
-      "pct_over": 0.5
-    },
-    {
       "symbol": "AKAM",
       "setups": [
         "orb"
@@ -1460,6 +1434,19 @@
       "pct_over": 0.1
     },
     {
+      "symbol": "CARR",
+      "setups": [
+        "orb"
+      ],
+      "price": 51.14,
+      "at": "10:30 AM",
+      "bar_start": "10:25",
+      "bar_index": 11,
+      "or_high": 51.11,
+      "or_low": 50.22,
+      "pct_over": 0.06
+    },
+    {
       "symbol": "COF",
       "setups": [
         "orb"
@@ -1471,6 +1458,19 @@
       "or_high": 172.14,
       "or_low": 169.48,
       "pct_over": 0.04
+    },
+    {
+      "symbol": "DG",
+      "setups": [
+        "orb"
+      ],
+      "price": 139.43,
+      "at": "10:30 AM",
+      "bar_start": "10:25",
+      "bar_index": 11,
+      "or_high": 139.4,
+      "or_low": 136.8,
+      "pct_over": 0.03
     },
     {
       "symbol": "F",
@@ -1549,19 +1549,6 @@
       "or_high": 562.66,
       "or_low": 549.57,
       "pct_over": 0.23
-    },
-    {
-      "symbol": "ORLY",
-      "setups": [
-        "orb"
-      ],
-      "price": 92.27,
-      "at": "10:30 AM",
-      "bar_start": "10:25",
-      "bar_index": 11,
-      "or_high": 92.25,
-      "or_low": 90.95,
-      "pct_over": 0.02
     },
     {
       "symbol": "SPOT",
@@ -2019,6 +2006,19 @@
       "pct_over": 0.34
     },
     {
+      "symbol": "NTRA",
+      "setups": [
+        "orb"
+      ],
+      "price": 283.66,
+      "at": "11:20 AM",
+      "bar_start": "11:15",
+      "bar_index": 21,
+      "or_high": 283.38,
+      "or_low": 278.26,
+      "pct_over": 0.1
+    },
+    {
       "symbol": "NVDA",
       "setups": [
         "orb"
@@ -2212,6 +2212,19 @@
       "or_high": 256.53,
       "or_low": 250.79,
       "pct_over": 0.21
+    },
+    {
+      "symbol": "FLEX",
+      "setups": [
+        "orb"
+      ],
+      "price": 71.47,
+      "at": "1:35 PM",
+      "bar_start": "13:30",
+      "bar_index": 48,
+      "or_high": 71.46,
+      "or_low": 67.77,
+      "pct_over": 0.01
     }
   ]
 }
