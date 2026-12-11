@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "HSY",
+  "symbol": "VLTO",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "status": "triggered",
-  "time": "3:25 PM",
-  "bar_start": "15:20",
-  "bar_index": 70,
-  "price": 177.45,
-  "level": 177.44,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 115.95,
+  "level": 115.94,
   "interval": "5m",
   "opening_range": {
-    "high": 177.44,
-    "low": 174.31,
+    "high": 115.94,
+    "low": 114.93,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-10T20:31:11Z",
-  "reason": "the 15:20 bar closed above the range high"
+  "checked_at": "2026-12-11T14:53:27Z",
+  "reason": "the 9:45 bar closed above the range high"
 }

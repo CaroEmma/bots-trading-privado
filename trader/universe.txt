@@ -225,7 +225,6 @@ ALGS|Aligos Therapeutics, Inc. - Common stock
 ALGT|Allegiant Travel Company - Common Stock
 ALH|Alliance Laundry Holdings Inc. Common Stock
 ALHC|Alignment Healthcare, Inc. - Common Stock
-ALIS|Calisa Acquisition Corp - Ordinary shares
 ALIT|Alight, Inc. Class A Common Stock
 ALK|Alaska Air Group, Inc. Common Stock
 ALKS|Alkermes plc - Ordinary Shares
@@ -889,7 +888,6 @@ BUI|BlackRock Utility, Infrastructure & Power Opportunities Trust
 BULL|Webull Corporation - Class A Ordinary Shares
 BUR|Burford Capital Limited Ordinary Shares
 BURL|Burlington Stores, Inc. Common Stock
-BURU|Nuburu, Inc. Common Stock
 BUSE|First Busey Corporation - Common Stock
 BUUU|BUUU Group Limited - Class A Ordinary Share
 BV|BrightView Holdings, Inc. Common Stock
@@ -2391,6 +2389,7 @@ GURE|Gulf Resources, Inc. - Common Stock
 GUT|Gabelli Utility Trust (The) Common Stock
 GUTS|Fractyl Health, Inc. - Common Stock
 GVA|Granite Construction Incorporated Common Stock
+GVAI|Goodvision AI Holding Limited - Class A Ordinary shares
 GVH|Globavend Holdings Limited - Ord Shares
 GWAV|Greenwave Technology Solutions, Inc. - Common Stock
 GWRE|Guidewire Software, Inc. Common Stock
@@ -2743,7 +2742,6 @@ INTT|inTest Corporation Common Stock
 INTU|Intuit Inc. - Common Stock
 INTZ|Intrusion Inc. - Common Stock
 INUV|Inuvo, Inc.
-INV|Innventure, Inc. - Common Stock
 INVA|Innoviva, Inc. - Common Stock
 INVE|INVE Technologies, Inc. - Common Stock
 INVH|Invitation Homes Inc. Common Stock
@@ -4460,7 +4458,6 @@ RECT|Rectitude Holdings Ltd - Ordinary Shares
 REED|Reed's, Inc. Common Stock
 REF|Reformation Inc. Common Stock
 REFI|Chicago Atlantic Real Estate Finance, Inc. - Common Stock
-REFR|Research Frontiers Incorporated - Common Stock
 REG|Regency Centers Corporation - Common Stock
 REGN|Regeneron Pharmaceuticals, Inc. - Common Stock
 REI|Ring Energy, Inc. Common Stock
@@ -4625,7 +4622,7 @@ RYAAY|Ryanair Holdings plc - American Depositary Shares, each representing five 
 RYAM|Rayonier Advanced Materials Inc. Common Stock
 RYAN|Ryan Specialty Holdings, Inc. Class A Common Stock
 RYDE|Ryde Group Ltd. Class A Ordinary Shares
-RYET|Ruanyun Edai Technology Inc. - Ordinary shares
+RYET|Ruanyun Edai Technology Inc. - Class A Ordinary Shares
 RYM|RYTHM, Inc. - Common Stock
 RYN|Rayonier Inc. REIT Common Stock
 RYOJ|rYojbaba Co., Ltd. - Common Shares

@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "PCAR": "omitida: timemachine: R promedio simulado -0.078 no es > 0",
+   "TIGO": "omitida: timemachine: R promedio simulado -0.087 no es > 0",
+   "VLTO": "omitida: budget: No order: one share of VLTO costs $115.95, more than your cash limit (cash $588.71 in trader/portfolio.json minus the $500 buffer = $88.71 / 115.95). No order."
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1797000611.675455,
+  "sombra": {
+   "vistos": [
+    "PCAR",
+    "TIGO",
+    "VLTO",
+    "BDX",
+    "TJX",
+    "BUD",
+    "KLAC",
+    "RYAAY",
+    "DASH",
+    "GKOS",
+    "MDT",
+    "MGA",
+    "MOD",
+    "RYTM",
+    "MICC"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }
