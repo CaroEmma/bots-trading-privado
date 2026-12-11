@@ -116,12 +116,18 @@
    "TT": "omitida: señal vieja (174 min)",
    "BIDU": "omitida: señal vieja (149 min)",
    "PLTR": "omitida: señal vieja (134 min)",
-   "SYK": "omitida: señal vieja (194 min)"
+   "SYK": "omitida: señal vieja (194 min)",
+   "CL": "omitida: señal vieja (194 min)",
+   "AAL": "omitida: señal vieja (189 min)",
+   "PEP": "omitida: señal vieja (189 min)",
+   "URI": "omitida: señal vieja (169 min)",
+   "GM": "omitida: señal vieja (159 min)",
+   "MRK": "omitida: señal vieja (154 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797012066.476524,
+  "ultimo_scan": 1797012693.938326,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -311,7 +317,8 @@
     "C",
     "DVN",
     "APA",
-    "HCA"
+    "HCA",
+    "NXPI"
    ],
    "perdidos": [
     "TSM",
