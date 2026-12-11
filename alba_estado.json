@@ -167,12 +167,18 @@
    "ALAB": "omitida: señal vieja (245 min)",
    "ROK": "omitida: señal vieja (50 min)",
    "NTSK": "omitida: señal vieja (285 min)",
-   "PWR": "omitida: señal vieja (185 min)"
+   "PWR": "omitida: señal vieja (185 min)",
+   "GH": "omitida: señal vieja (235 min)",
+   "TLN": "omitida: señal vieja (91 min)",
+   "CMI": "omitida: señal vieja (256 min)",
+   "CRDO": "omitida: señal vieja (291 min)",
+   "MS": "omitida: señal vieja (276 min)",
+   "AKAM": "omitida: señal vieja (261 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797017546.828553,
+  "ultimo_scan": 1797018180.792347,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -433,7 +439,10 @@
     "GWRE",
     "BURL",
     "HONA",
-    "ROK"
+    "ROK",
+    "GH",
+    "TLN",
+    "CMI"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
