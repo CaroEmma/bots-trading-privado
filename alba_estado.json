@@ -56,12 +56,18 @@
    "VALE": "omitida: señal vieja (84 min)",
    "AMGN": "omitida: señal vieja (79 min)",
    "AXP": "omitida: señal vieja (59 min)",
-   "SHW": "omitida: señal vieja (59 min)"
+   "SHW": "omitida: señal vieja (59 min)",
+   "PFE": "omitida: timemachine: R promedio simulado -0.064 no es > 0",
+   "HTHT": "omitida: timemachine: R promedio simulado -0.037 no es > 0",
+   "V": "omitida: señal vieja (64 min)",
+   "BKR": "omitida: timemachine: R promedio simulado -0.075 no es > 0",
+   "LOW": "omitida: señal vieja (60 min)",
+   "ABBV": "omitida: señal vieja (20 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797005782.188293,
+  "ultimo_scan": 1797006411.834336,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -230,7 +236,18 @@
     "FANG",
     "MDB",
     "HPE",
-    "RBLX"
+    "RBLX",
+    "PFE",
+    "HTHT",
+    "SPGI",
+    "NVDA",
+    "NTRA",
+    "QCOM",
+    "ALNY",
+    "GLW",
+    "ON",
+    "BKR",
+    "ANET"
    ],
    "perdidos": [
     "TSM",
