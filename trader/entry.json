@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "KLAC",
+  "symbol": "PNC",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 139.32,
-  "level": 139.29,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 200.18,
+  "level": 200.15,
   "interval": "5m",
   "opening_range": {
-    "high": 139.29,
-    "low": 136.4,
+    "high": 200.15,
+    "low": 198.33,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T15:15:10Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-11T15:25:49Z",
+  "reason": "the 10:05 bar closed above the range high"
 }
