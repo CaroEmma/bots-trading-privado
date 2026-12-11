@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "MRK",
+  "symbol": "JPM",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
   "status": "triggered",
-  "time": "10:40 AM",
-  "bar_start": "10:35",
-  "bar_index": 13,
-  "price": 140.56,
-  "level": 140.38,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 304.52,
+  "level": 304.06,
   "interval": "5m",
   "opening_range": {
-    "high": 140.38,
-    "low": 139.51,
+    "high": 304.06,
+    "low": 301.0,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T18:14:46Z",
-  "reason": "the 10:35 bar closed above the range high"
+  "checked_at": "2026-12-11T18:25:23Z",
+  "reason": "the 10:05 bar closed above the range high"
 }

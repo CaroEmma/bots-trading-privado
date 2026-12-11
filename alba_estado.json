@@ -122,12 +122,18 @@
    "PEP": "omitida: señal vieja (189 min)",
    "URI": "omitida: señal vieja (169 min)",
    "GM": "omitida: señal vieja (159 min)",
-   "MRK": "omitida: señal vieja (154 min)"
+   "MRK": "omitida: señal vieja (154 min)",
+   "PDD": "omitida: señal vieja (150 min)",
+   "LPLA": "omitida: señal vieja (205 min)",
+   "OKTA": "omitida: señal vieja (185 min)",
+   "HD": "omitida: señal vieja (175 min)",
+   "BA": "omitida: señal vieja (205 min)",
+   "JPM": "omitida: señal vieja (195 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797012693.938326,
+  "ultimo_scan": 1797013331.897721,
   "sombra": {
    "vistos": [
     "PCAR",
