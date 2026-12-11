@@ -197,12 +197,15 @@
    "ON": "omitida: señal vieja (242 min)",
    "GDDY": "omitida: señal vieja (323 min)",
    "FFIV": "omitida: señal vieja (338 min)",
-   "PL": "omitida: señal vieja (278 min)"
+   "PL": "omitida: señal vieja (278 min)",
+   "MU": "omitida: señal vieja (308 min)",
+   "RIVN": "omitida: señal vieja (328 min)",
+   "FTNT": "omitida: señal vieja (343 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797020692.192096,
+  "ultimo_scan": 1797021004.383737,
   "sombra": {
    "vistos": [
     "PCAR",

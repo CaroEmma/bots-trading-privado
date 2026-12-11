@@ -1549,3 +1549,6 @@
 {"fecha": "2026-12-11", "hora": "15:24", "simbolo": "GDDY", "accion": "omitir", "motivo": "señal vieja (323 min)"}
 {"fecha": "2026-12-11", "hora": "15:24", "simbolo": "FFIV", "accion": "omitir", "motivo": "señal vieja (338 min)"}
 {"fecha": "2026-12-11", "hora": "15:24", "simbolo": "PL", "accion": "omitir", "motivo": "señal vieja (278 min)"}
+{"fecha": "2026-12-11", "hora": "15:30", "simbolo": "MU", "accion": "omitir", "motivo": "señal vieja (308 min)"}
+{"fecha": "2026-12-11", "hora": "15:30", "simbolo": "RIVN", "accion": "omitir", "motivo": "señal vieja (328 min)"}
+{"fecha": "2026-12-11", "hora": "15:30", "simbolo": "FTNT", "accion": "omitir", "motivo": "señal vieja (343 min)"}
