@@ -38,12 +38,18 @@
    "LLY": "omitida: señal vieja (32 min)",
    "LYV": "omitida: señal vieja (17 min)",
    "CSX": "omitida: señal vieja (32 min)",
-   "SKHY": "omitida: señal vieja (32 min)"
+   "SKHY": "omitida: señal vieja (32 min)",
+   "ABNB": "omitida: señal vieja (17 min)",
+   "DASH": "omitida: señal vieja (62 min)",
+   "MDT": "omitida: señal vieja (62 min)",
+   "EQIX": "omitida: timemachine: R promedio simulado -0.004 no es > 0",
+   "LSCC": "omitida: señal vieja (63 min)",
+   "ZS": "omitida: señal vieja (63 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797003867.869107,
+  "ultimo_scan": 1797004499.306113,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -191,7 +197,15 @@
     "SOFI",
     "GM",
     "MRK",
-    "DHR"
+    "DHR",
+    "CRM",
+    "EQIX",
+    "CSCO",
+    "TXN",
+    "MSFT",
+    "PLTR",
+    "PDD",
+    "PL"
    ],
    "perdidos": [
     "TSM",

@@ -1390,3 +1390,9 @@
 {"fecha": "2026-12-11", "hora": "10:44", "simbolo": "LYV", "accion": "omitir", "motivo": "señal vieja (17 min)"}
 {"fecha": "2026-12-11", "hora": "10:44", "simbolo": "CSX", "accion": "omitir", "motivo": "señal vieja (32 min)"}
 {"fecha": "2026-12-11", "hora": "10:44", "simbolo": "SKHY", "accion": "omitir", "motivo": "señal vieja (32 min)"}
+{"fecha": "2026-12-11", "hora": "10:49", "simbolo": "ABNB", "accion": "omitir", "motivo": "señal vieja (17 min)"}
+{"fecha": "2026-12-11", "hora": "10:49", "simbolo": "DASH", "accion": "omitir", "motivo": "señal vieja (62 min)"}
+{"fecha": "2026-12-11", "hora": "10:49", "simbolo": "MDT", "accion": "omitir", "motivo": "señal vieja (62 min)"}
+{"fecha": "2026-12-11", "hora": "10:54", "simbolo": "EQIX", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.004 no es > 0", "tm": {"mc_avg_R": -0.004, "p_target": 0.2628, "p_stop": 0.606, "hist_disparos": 32, "hist_avg_R": 0.036, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 26.3 % vs stop first 60.6 %)."}}
+{"fecha": "2026-12-11", "hora": "10:54", "simbolo": "LSCC", "accion": "omitir", "motivo": "señal vieja (63 min)"}
+{"fecha": "2026-12-11", "hora": "10:54", "simbolo": "ZS", "accion": "omitir", "motivo": "señal vieja (63 min)"}
