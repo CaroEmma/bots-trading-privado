@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ISRG",
+  "symbol": "SKHY",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 400.65,
-  "level": 400.55,
+  "time": "10:15 AM",
+  "bar_start": "10:10",
+  "bar_index": 8,
+  "price": 125.76,
+  "level": 125.73,
   "interval": "5m",
   "opening_range": {
-    "high": 400.55,
-    "low": 396.99,
+    "high": 125.73,
+    "low": 123.4,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T15:36:46Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-11T15:47:42Z",
+  "reason": "the 10:10 bar closed above the range high"
 }

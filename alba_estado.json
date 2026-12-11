@@ -32,12 +32,18 @@
    "TWLO": "omitida: budget: No order: one share of TWLO costs $168.08, more than your cash limit (cash $588.71 in trader/portfolio.json minus the $500 buffer = $88.71 / 168.08). No order.",
    "ORLY": "omitida: timemachine: R promedio simulado -0.122 no es > 0",
    "TDG": "omitida: señal vieja (41 min)",
-   "ISRG": "omitida: señal vieja (31 min)"
+   "ISRG": "omitida: señal vieja (31 min)",
+   "FIX": "omitida: señal vieja (17 min)",
+   "ORCL": "omitida: timemachine: R promedio simulado -0.115 no es > 0",
+   "LLY": "omitida: señal vieja (32 min)",
+   "LYV": "omitida: señal vieja (17 min)",
+   "CSX": "omitida: señal vieja (32 min)",
+   "SKHY": "omitida: señal vieja (32 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797003215.573936,
+  "ultimo_scan": 1797003867.869107,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -167,7 +173,25 @@
     "ADI",
     "MLM",
     "CRH",
-    "F"
+    "F",
+    "ORCL",
+    "ABNB",
+    "PYPL",
+    "IBKR",
+    "AVGO",
+    "HOOD",
+    "DIS",
+    "META",
+    "BIDU",
+    "CPNG",
+    "BLK",
+    "DG",
+    "ASX",
+    "AMZN",
+    "SOFI",
+    "GM",
+    "MRK",
+    "DHR"
    ],
    "perdidos": [
     "TSM",
@@ -228,7 +252,8 @@
     "COHR",
     "SAIL",
     "PNC",
-    "AXP"
+    "AXP",
+    "LYV"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
