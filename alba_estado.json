@@ -185,12 +185,18 @@
    "TER": "omitida: señal vieja (276 min)",
    "ASML": "omitida: señal vieja (317 min)",
    "ULTA": "omitida: señal vieja (302 min)",
-   "RKT": "omitida: señal vieja (312 min)"
+   "RKT": "omitida: señal vieja (312 min)",
+   "AXON": "omitida: señal vieja (317 min)",
+   "MRNA": "omitida: señal vieja (222 min)",
+   "ABT": "omitida: señal vieja (312 min)",
+   "AFRM": "omitida: señal vieja (292 min)",
+   "BURL": "omitida: señal vieja (322 min)",
+   "STX": "omitida: señal vieja (292 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797019439.429218,
+  "ultimo_scan": 1797020066.813057,
   "sombra": {
    "vistos": [
     "PCAR",
