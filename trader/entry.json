@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "JPM",
+  "symbol": "HCA",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
   "status": "triggered",
-  "time": "10:10 AM",
-  "bar_start": "10:05",
-  "bar_index": 7,
-  "price": 304.52,
-  "level": 304.06,
+  "time": "12:10 PM",
+  "bar_start": "12:05",
+  "bar_index": 31,
+  "price": 485.27,
+  "level": 484.49,
   "interval": "5m",
   "opening_range": {
-    "high": 304.06,
-    "low": 301.0,
+    "high": 484.49,
+    "low": 478.0,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T18:25:23Z",
-  "reason": "the 10:05 bar closed above the range high"
+  "checked_at": "2026-12-11T18:36:01Z",
+  "reason": "the 12:05 bar closed above the range high"
 }

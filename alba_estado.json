@@ -128,12 +128,18 @@
    "OKTA": "omitida: señal vieja (185 min)",
    "HD": "omitida: señal vieja (175 min)",
    "BA": "omitida: señal vieja (205 min)",
-   "JPM": "omitida: señal vieja (195 min)"
+   "JPM": "omitida: señal vieja (195 min)",
+   "HPE": "omitida: señal vieja (140 min)",
+   "CHTR": "omitida: señal vieja (200 min)",
+   "USB": "omitida: señal vieja (190 min)",
+   "ANT": "omitida: señal vieja (186 min)",
+   "DHR": "omitida: señal vieja (176 min)",
+   "HCA": "omitida: señal vieja (86 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797013331.897721,
+  "ultimo_scan": 1797013962.774656,
   "sombra": {
    "vistos": [
     "PCAR",

@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-11T18:22:12Z",
+  "created_at": "2026-12-11T18:32:42Z",
   "mode": "orb",
-  "as_of": "2026-12-11 13:22 ET",
+  "as_of": "2026-12-11 13:32 ET",
   "universe": 5907,
-  "scanned": 1133,
+  "scanned": 1098,
   "failed": 0,
-  "unconfirmed": 691,
+  "unconfirmed": 669,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -1226,6 +1226,19 @@
       "pct_over": 0.08
     },
     {
+      "symbol": "UPS",
+      "setups": [
+        "orb"
+      ],
+      "price": 110.27,
+      "at": "10:20 AM",
+      "bar_start": "10:15",
+      "bar_index": 9,
+      "or_high": 110.04,
+      "or_low": 108.5,
+      "pct_over": 0.2
+    },
+    {
       "symbol": "USB",
       "setups": [
         "orb"
@@ -1330,6 +1343,19 @@
       "pct_over": 0.01
     },
     {
+      "symbol": "HWM",
+      "setups": [
+        "orb"
+      ],
+      "price": 231.35,
+      "at": "10:25 AM",
+      "bar_start": "10:20",
+      "bar_index": 10,
+      "or_high": 231.31,
+      "or_low": 226.14,
+      "pct_over": 0.02
+    },
+    {
       "symbol": "MU",
       "setups": [
         "orb"
@@ -1432,19 +1458,6 @@
       "or_high": 74.0,
       "or_low": 73.07,
       "pct_over": 0.1
-    },
-    {
-      "symbol": "CARR",
-      "setups": [
-        "orb"
-      ],
-      "price": 51.14,
-      "at": "10:30 AM",
-      "bar_start": "10:25",
-      "bar_index": 11,
-      "or_high": 51.11,
-      "or_low": 50.22,
-      "pct_over": 0.06
     },
     {
       "symbol": "COF",
@@ -1965,19 +1978,6 @@
       "or_high": 173.4,
       "or_low": 170.63,
       "pct_over": 0.05
-    },
-    {
-      "symbol": "HPE",
-      "setups": [
-        "orb"
-      ],
-      "price": 42.85,
-      "at": "11:10 AM",
-      "bar_start": "11:05",
-      "bar_index": 19,
-      "or_high": 42.79,
-      "or_low": 41.53,
-      "pct_over": 0.15
     },
     {
       "symbol": "MDB",
