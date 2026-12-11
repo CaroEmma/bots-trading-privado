@@ -92,12 +92,18 @@
    "TXN": "omitida: señal vieja (87 min)",
    "SHOP": "omitida: señal vieja (147 min)",
    "HOOD": "omitida: señal vieja (107 min)",
-   "NVDA": "omitida: señal vieja (62 min)"
+   "NVDA": "omitida: señal vieja (62 min)",
+   "BSX": "omitida: señal vieja (157 min)",
+   "LRCX": "omitida: señal vieja (157 min)",
+   "CLS": "omitida: señal vieja (152 min)",
+   "SPCX": "omitida: señal vieja (147 min)",
+   "APH": "omitida: señal vieja (122 min)",
+   "BLK": "omitida: señal vieja (118 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797009557.132671,
+  "ultimo_scan": 1797010186.575627,
   "sombra": {
    "vistos": [
     "PCAR",
