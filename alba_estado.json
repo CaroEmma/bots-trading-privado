@@ -74,12 +74,18 @@
    "JNJ": "omitida: señal vieja (105 min)",
    "TTWO": "omitida: señal vieja (101 min)",
    "NFLX": "omitida: señal vieja (86 min)",
-   "MRVL": "omitida: señal vieja (121 min)"
+   "MRVL": "omitida: señal vieja (121 min)",
+   "VZ": "omitida: señal vieja (121 min)",
+   "CVNA": "omitida: señal vieja (111 min)",
+   "WDC": "omitida: señal vieja (106 min)",
+   "CSCO": "omitida: señal vieja (71 min)",
+   "BABA": "omitida: señal vieja (61 min)",
+   "SPGI": "omitida: señal vieja (41 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797007676.369714,
+  "ultimo_scan": 1797008298.712812,
   "sombra": {
    "vistos": [
     "PCAR",
