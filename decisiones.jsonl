@@ -1396,3 +1396,9 @@
 {"fecha": "2026-12-11", "hora": "10:54", "simbolo": "EQIX", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.004 no es > 0", "tm": {"mc_avg_R": -0.004, "p_target": 0.2628, "p_stop": 0.606, "hist_disparos": 32, "hist_avg_R": 0.036, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 26.3 % vs stop first 60.6 %)."}}
 {"fecha": "2026-12-11", "hora": "10:54", "simbolo": "LSCC", "accion": "omitir", "motivo": "señal vieja (63 min)"}
 {"fecha": "2026-12-11", "hora": "10:54", "simbolo": "ZS", "accion": "omitir", "motivo": "señal vieja (63 min)"}
+{"fecha": "2026-12-11", "hora": "11:00", "simbolo": "HLT", "accion": "omitir", "motivo": "budget: No order: one share of HLT costs $371.17, more than your cash limit (cash $588.71 in trader/portfolio.json minus the $500 buffer = $88.71 / 371.17). No order.", "tm": {"mc_avg_R": 0.11, "p_target": 0.1493, "p_stop": 0.4055, "hist_disparos": 29, "hist_avg_R": 0.058, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 14.9 % vs stop first 40.6 %)."}}
+{"fecha": "2026-12-11", "hora": "11:00", "simbolo": "GILD", "accion": "omitir", "motivo": "señal vieja (63 min)"}
+{"fecha": "2026-12-11", "hora": "11:00", "simbolo": "CIEN", "accion": "omitir", "motivo": "señal vieja (58 min)"}
+{"fecha": "2026-12-11", "hora": "11:05", "simbolo": "MELI", "accion": "omitir", "motivo": "señal vieja (64 min)"}
+{"fecha": "2026-12-11", "hora": "11:05", "simbolo": "KKR", "accion": "omitir", "motivo": "señal vieja (59 min)"}
+{"fecha": "2026-12-11", "hora": "11:05", "simbolo": "COF", "accion": "omitir", "motivo": "señal vieja (39 min)"}

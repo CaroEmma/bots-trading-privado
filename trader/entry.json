@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ZS",
+  "symbol": "COF",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 261.99,
-  "level": 261.89,
+  "time": "10:30 AM",
+  "bar_start": "10:25",
+  "bar_index": 11,
+  "price": 172.21,
+  "level": 172.14,
   "interval": "5m",
   "opening_range": {
-    "high": 261.89,
-    "low": 255.99,
+    "high": 172.14,
+    "low": 169.48,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T15:58:21Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-11T16:09:01Z",
+  "reason": "the 10:25 bar closed above the range high"
 }

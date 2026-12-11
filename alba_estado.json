@@ -44,12 +44,18 @@
    "MDT": "omitida: señal vieja (62 min)",
    "EQIX": "omitida: timemachine: R promedio simulado -0.004 no es > 0",
    "LSCC": "omitida: señal vieja (63 min)",
-   "ZS": "omitida: señal vieja (63 min)"
+   "ZS": "omitida: señal vieja (63 min)",
+   "HLT": "omitida: budget: No order: one share of HLT costs $371.17, more than your cash limit (cash $588.71 in trader/portfolio.json minus the $500 buffer = $88.71 / 371.17). No order.",
+   "GILD": "omitida: señal vieja (63 min)",
+   "CIEN": "omitida: señal vieja (58 min)",
+   "MELI": "omitida: señal vieja (64 min)",
+   "KKR": "omitida: señal vieja (59 min)",
+   "COF": "omitida: señal vieja (39 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797004499.306113,
+  "ultimo_scan": 1797005149.945656,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -205,7 +211,15 @@
     "MSFT",
     "PLTR",
     "PDD",
-    "PL"
+    "PL",
+    "HLT",
+    "BABA",
+    "JD",
+    "S",
+    "COIN",
+    "U",
+    "CMG",
+    "TEVA"
    ],
    "perdidos": [
     "TSM",
