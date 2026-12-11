@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "PNC",
+  "symbol": "ISRG",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
   "status": "triggered",
-  "time": "10:10 AM",
-  "bar_start": "10:05",
-  "bar_index": 7,
-  "price": 200.18,
-  "level": 200.15,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 400.65,
+  "level": 400.55,
   "interval": "5m",
   "opening_range": {
-    "high": 200.15,
-    "low": 198.33,
+    "high": 400.55,
+    "low": 396.99,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T15:25:49Z",
-  "reason": "the 10:05 bar closed above the range high"
+  "checked_at": "2026-12-11T15:36:46Z",
+  "reason": "the 10:00 bar closed above the range high"
 }

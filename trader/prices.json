@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11T15:25:48Z",
+  "as_of": "2026-12-11T15:31:20Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -97,7 +97,9 @@
     "VLTO": 115.59,
     "TJX": 136.52,
     "ADP": 314.105,
-    "HON": 230.27
+    "HON": 230.27,
+    "HWM": 232.84,
+    "TWLO": 168.08
   },
   "detail": {
     "SPCX": {
@@ -669,6 +671,18 @@
       "time": "2026-12-11T15:20:26Z",
       "source": "yahoo",
       "fetched": "2026-12-11T15:20:27Z"
+    },
+    "HWM": {
+      "prev_close": 222.01,
+      "time": "2026-12-11T15:31:08Z",
+      "source": "yahoo",
+      "fetched": "2026-12-11T15:31:18Z"
+    },
+    "TWLO": {
+      "prev_close": 169.13,
+      "time": "2026-12-11T15:31:19Z",
+      "source": "yahoo",
+      "fetched": "2026-12-11T15:31:20Z"
     }
   }
 }
