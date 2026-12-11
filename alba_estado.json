@@ -86,12 +86,18 @@
    "PANW": "omitida: señal vieja (136 min)",
    "CARR": "omitida: señal vieja (102 min)",
    "LUV": "omitida: señal vieja (137 min)",
-   "UNP": "omitida: señal vieja (112 min)"
+   "UNP": "omitida: señal vieja (112 min)",
+   "MA": "omitida: señal vieja (107 min)",
+   "AVGO": "omitida: señal vieja (102 min)",
+   "TXN": "omitida: señal vieja (87 min)",
+   "SHOP": "omitida: señal vieja (147 min)",
+   "HOOD": "omitida: señal vieja (107 min)",
+   "NVDA": "omitida: señal vieja (62 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797008930.931148,
+  "ultimo_scan": 1797009557.132671,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -280,7 +286,8 @@
     "VRT",
     "C",
     "DVN",
-    "APA"
+    "APA",
+    "HCA"
    ],
    "perdidos": [
     "TSM",
