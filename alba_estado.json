@@ -50,12 +50,18 @@
    "CIEN": "omitida: señal vieja (58 min)",
    "MELI": "omitida: señal vieja (64 min)",
    "KKR": "omitida: señal vieja (59 min)",
-   "COF": "omitida: señal vieja (39 min)"
+   "COF": "omitida: señal vieja (39 min)",
+   "TEVA": "omitida: timemachine: R promedio simulado -0.134 no es > 0",
+   "TSM": "omitida: señal vieja (84 min)",
+   "VALE": "omitida: señal vieja (84 min)",
+   "AMGN": "omitida: señal vieja (79 min)",
+   "AXP": "omitida: señal vieja (59 min)",
+   "SHW": "omitida: señal vieja (59 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797005149.945656,
+  "ultimo_scan": 1797005782.188293,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -219,7 +225,12 @@
     "COIN",
     "U",
     "CMG",
-    "TEVA"
+    "TEVA",
+    "ABBV",
+    "FANG",
+    "MDB",
+    "HPE",
+    "RBLX"
    ],
    "perdidos": [
     "TSM",

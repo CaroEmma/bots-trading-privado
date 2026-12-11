@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "COF",
+  "symbol": "SHW",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
   "status": "triggered",
-  "time": "10:30 AM",
-  "bar_start": "10:25",
-  "bar_index": 11,
-  "price": 172.21,
-  "level": 172.14,
+  "time": "10:20 AM",
+  "bar_start": "10:15",
+  "bar_index": 9,
+  "price": 355.33,
+  "level": 355.15,
   "interval": "5m",
   "opening_range": {
-    "high": 172.14,
-    "low": 169.48,
+    "high": 355.15,
+    "low": 347.55,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T16:09:01Z",
-  "reason": "the 10:25 bar closed above the range high"
+  "checked_at": "2026-12-11T16:19:31Z",
+  "reason": "the 10:15 bar closed above the range high"
 }

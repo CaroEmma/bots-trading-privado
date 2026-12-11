@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-11T16:05:50Z",
+  "created_at": "2026-12-11T16:16:22Z",
   "mode": "orb",
-  "as_of": "2026-12-11 11:05 ET",
+  "as_of": "2026-12-11 11:16 ET",
   "universe": 5907,
-  "scanned": 1698,
+  "scanned": 1686,
   "failed": 0,
-  "unconfirmed": 935,
+  "unconfirmed": 953,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -758,19 +758,6 @@
       "pct_over": 0.04
     },
     {
-      "symbol": "HSY",
-      "setups": [
-        "orb"
-      ],
-      "price": 183.31,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 183.14,
-      "or_low": 179.1,
-      "pct_over": 0.09
-    },
-    {
       "symbol": "JNJ",
       "setups": [
         "orb"
@@ -1109,19 +1096,6 @@
       "pct_over": 0.15
     },
     {
-      "symbol": "KKR",
-      "setups": [
-        "orb"
-      ],
-      "price": 89.11,
-      "at": "10:10 AM",
-      "bar_start": "10:05",
-      "bar_index": 7,
-      "or_high": 89.07,
-      "or_low": 87.55,
-      "pct_over": 0.04
-    },
-    {
       "symbol": "LLY",
       "setups": [
         "orb"
@@ -1315,32 +1289,6 @@
       "or_high": 46.85,
       "or_low": 46.6,
       "pct_over": 0.25
-    },
-    {
-      "symbol": "JBHT",
-      "setups": [
-        "orb"
-      ],
-      "price": 221.22,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 220.79,
-      "or_low": 216.94,
-      "pct_over": 0.19
-    },
-    {
-      "symbol": "MMM",
-      "setups": [
-        "orb"
-      ],
-      "price": 188.27,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 187.97,
-      "or_low": 184.41,
-      "pct_over": 0.16
     },
     {
       "symbol": "SHW",
@@ -1863,6 +1811,19 @@
       "pct_over": 0.01
     },
     {
+      "symbol": "PYPL",
+      "setups": [
+        "orb"
+      ],
+      "price": 55.02,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 54.99,
+      "or_low": 54.51,
+      "pct_over": 0.05
+    },
+    {
       "symbol": "SOFI",
       "setups": [
         "orb"
@@ -1926,19 +1887,6 @@
       "or_high": 116.36,
       "or_low": 114.66,
       "pct_over": 0.07
-    },
-    {
-      "symbol": "EQIX",
-      "setups": [
-        "orb"
-      ],
-      "price": 990.1,
-      "at": "10:50 AM",
-      "bar_start": "10:45",
-      "bar_index": 15,
-      "or_high": 989.79,
-      "or_low": 977.54,
-      "pct_over": 0.03
     },
     {
       "symbol": "MSFT",
@@ -2045,6 +1993,19 @@
       "pct_over": 0.19
     },
     {
+      "symbol": "U",
+      "setups": [
+        "orb"
+      ],
+      "price": 53.11,
+      "at": "10:55 AM",
+      "bar_start": "10:50",
+      "bar_index": 16,
+      "or_high": 52.99,
+      "or_low": 51.5,
+      "pct_over": 0.23
+    },
+    {
       "symbol": "BABA",
       "setups": [
         "orb"
@@ -2095,6 +2056,71 @@
       "or_high": 37.69,
       "or_low": 36.9,
       "pct_over": 0.04
+    },
+    {
+      "symbol": "ABBV",
+      "setups": [
+        "orb"
+      ],
+      "price": 294.64,
+      "at": "11:10 AM",
+      "bar_start": "11:05",
+      "bar_index": 19,
+      "or_high": 294.49,
+      "or_low": 292.0,
+      "pct_over": 0.05
+    },
+    {
+      "symbol": "FANG",
+      "setups": [
+        "orb"
+      ],
+      "price": 173.48,
+      "at": "11:10 AM",
+      "bar_start": "11:05",
+      "bar_index": 19,
+      "or_high": 173.4,
+      "or_low": 170.63,
+      "pct_over": 0.05
+    },
+    {
+      "symbol": "HPE",
+      "setups": [
+        "orb"
+      ],
+      "price": 42.85,
+      "at": "11:10 AM",
+      "bar_start": "11:05",
+      "bar_index": 19,
+      "or_high": 42.79,
+      "or_low": 41.53,
+      "pct_over": 0.15
+    },
+    {
+      "symbol": "MDB",
+      "setups": [
+        "orb"
+      ],
+      "price": 261.29,
+      "at": "11:10 AM",
+      "bar_start": "11:05",
+      "bar_index": 19,
+      "or_high": 261.03,
+      "or_low": 253.59,
+      "pct_over": 0.1
+    },
+    {
+      "symbol": "RBLX",
+      "setups": [
+        "orb"
+      ],
+      "price": 73.99,
+      "at": "11:10 AM",
+      "bar_start": "11:05",
+      "bar_index": 19,
+      "or_high": 73.61,
+      "or_low": 71.01,
+      "pct_over": 0.52
     }
   ]
 }
