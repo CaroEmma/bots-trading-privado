@@ -62,12 +62,18 @@
    "V": "omitida: señal vieja (64 min)",
    "BKR": "omitida: timemachine: R promedio simulado -0.075 no es > 0",
    "LOW": "omitida: señal vieja (60 min)",
-   "ABBV": "omitida: señal vieja (20 min)"
+   "ABBV": "omitida: señal vieja (20 min)",
+   "ETN": "omitida: budget: No order: one share of ETN costs $323.57, more than your cash limit (cash $588.71 in trader/portfolio.json minus the $500 buffer = $88.71 / 323.57). No order.",
+   "SNPS": "omitida: budget: No order: one share of SNPS costs $445.20, more than your cash limit (cash $588.71 in trader/portfolio.json minus the $500 buffer = $88.71 / 445.20). No order.",
+   "FANG": "omitida: señal vieja (25 min)",
+   "NOK": "omitida: timemachine: R promedio simulado -0.13 no es > 0",
+   "AAOI": "omitida: señal vieja (75 min)",
+   "AMAT": "omitida: señal vieja (110 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797006411.834336,
+  "ultimo_scan": 1797007049.166295,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -247,7 +253,14 @@
     "GLW",
     "ON",
     "BKR",
-    "ANET"
+    "ANET",
+    "ETN",
+    "SNPS",
+    "PWR",
+    "MRNA",
+    "NOK",
+    "VRT",
+    "C"
    ],
    "perdidos": [
     "TSM",

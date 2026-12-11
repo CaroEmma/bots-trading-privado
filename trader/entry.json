@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ABBV",
+  "symbol": "AMAT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
   "status": "triggered",
-  "time": "11:10 AM",
-  "bar_start": "11:05",
-  "bar_index": 19,
-  "price": 294.64,
-  "level": 294.49,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 303.19,
+  "level": 303.0,
   "interval": "5m",
   "opening_range": {
-    "high": 294.49,
-    "low": 292.0,
+    "high": 303.0,
+    "low": 299.1,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T16:30:05Z",
-  "reason": "the 11:05 bar closed above the range high"
+  "checked_at": "2026-12-11T16:40:39Z",
+  "reason": "the 9:45 bar closed above the range high"
 }
