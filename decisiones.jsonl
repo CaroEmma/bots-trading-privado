@@ -1492,3 +1492,6 @@
 {"fecha": "2026-12-11", "hora": "13:43", "simbolo": "VMC", "accion": "omitir", "motivo": "señal vieja (196 min)"}
 {"fecha": "2026-12-11", "hora": "13:43", "simbolo": "COR", "accion": "omitir", "motivo": "señal vieja (166 min)"}
 {"fecha": "2026-12-11", "hora": "13:43", "simbolo": "QCOM", "accion": "omitir", "motivo": "señal vieja (146 min)"}
+{"fecha": "2026-12-11", "hora": "13:48", "simbolo": "GS", "accion": "omitir", "motivo": "señal vieja (237 min)"}
+{"fecha": "2026-12-11", "hora": "13:48", "simbolo": "CRM", "accion": "omitir", "motivo": "señal vieja (187 min)"}
+{"fecha": "2026-12-11", "hora": "13:48", "simbolo": "INTC", "accion": "omitir", "motivo": "señal vieja (242 min)"}

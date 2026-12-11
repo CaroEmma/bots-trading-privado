@@ -140,12 +140,15 @@
    "SPOT": "omitida: señal vieja (191 min)",
    "VMC": "omitida: señal vieja (196 min)",
    "COR": "omitida: señal vieja (166 min)",
-   "QCOM": "omitida: señal vieja (146 min)"
+   "QCOM": "omitida: señal vieja (146 min)",
+   "GS": "omitida: señal vieja (237 min)",
+   "CRM": "omitida: señal vieja (187 min)",
+   "INTC": "omitida: señal vieja (242 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797014607.83895,
+  "ultimo_scan": 1797014935.063751,
   "sombra": {
    "vistos": [
     "PCAR",
