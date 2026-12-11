@@ -1450,3 +1450,9 @@
 {"fecha": "2026-12-11", "hora": "12:29", "simbolo": "SPCX", "accion": "omitir", "motivo": "señal vieja (147 min)"}
 {"fecha": "2026-12-11", "hora": "12:29", "simbolo": "APH", "accion": "omitir", "motivo": "señal vieja (122 min)"}
 {"fecha": "2026-12-11", "hora": "12:29", "simbolo": "BLK", "accion": "omitir", "motivo": "señal vieja (118 min)"}
+{"fecha": "2026-12-11", "hora": "12:35", "simbolo": "DG", "accion": "omitir", "motivo": "señal vieja (128 min)"}
+{"fecha": "2026-12-11", "hora": "12:35", "simbolo": "IBKR", "accion": "omitir", "motivo": "señal vieja (123 min)"}
+{"fecha": "2026-12-11", "hora": "12:35", "simbolo": "HSY", "accion": "omitir", "motivo": "señal vieja (158 min)"}
+{"fecha": "2026-12-11", "hora": "12:40", "simbolo": "CDNS", "accion": "omitir", "motivo": "señal vieja (138 min)"}
+{"fecha": "2026-12-11", "hora": "12:40", "simbolo": "PLD", "accion": "omitir", "motivo": "señal vieja (153 min)"}
+{"fecha": "2026-12-11", "hora": "12:40", "simbolo": "DIS", "accion": "omitir", "motivo": "señal vieja (128 min)"}

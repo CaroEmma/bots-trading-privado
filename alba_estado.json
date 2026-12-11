@@ -98,12 +98,18 @@
    "CLS": "omitida: señal vieja (152 min)",
    "SPCX": "omitida: señal vieja (147 min)",
    "APH": "omitida: señal vieja (122 min)",
-   "BLK": "omitida: señal vieja (118 min)"
+   "BLK": "omitida: señal vieja (118 min)",
+   "DG": "omitida: señal vieja (128 min)",
+   "IBKR": "omitida: señal vieja (123 min)",
+   "HSY": "omitida: señal vieja (158 min)",
+   "CDNS": "omitida: señal vieja (138 min)",
+   "PLD": "omitida: señal vieja (153 min)",
+   "DIS": "omitida: señal vieja (128 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797010186.575627,
+  "ultimo_scan": 1797010815.138779,
   "sombra": {
    "vistos": [
     "PCAR",
@@ -355,7 +361,9 @@
     "SAIL",
     "PNC",
     "AXP",
-    "LYV"
+    "LYV",
+    "CDNS",
+    "COR"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

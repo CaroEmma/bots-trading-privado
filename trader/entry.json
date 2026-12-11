@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "BLK",
+  "symbol": "DIS",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-11",
@@ -8,15 +8,15 @@
   "time": "10:35 AM",
   "bar_start": "10:30",
   "bar_index": 12,
-  "price": 1099.94,
-  "level": 1098.86,
+  "price": 133.69,
+  "level": 133.55,
   "interval": "5m",
   "opening_range": {
-    "high": 1098.86,
-    "low": 1083.17,
+    "high": 133.55,
+    "low": 132.5,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T17:33:00Z",
+  "checked_at": "2026-12-11T17:43:25Z",
   "reason": "the 10:30 bar closed above the range high"
 }
