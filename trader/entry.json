@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "HOOD",
+  "symbol": "VST",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-14",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 68.28,
-  "level": 68.24,
+  "time": "12:40 PM",
+  "bar_start": "12:35",
+  "bar_index": 37,
+  "price": 129.16,
+  "level": 129.1,
   "interval": "5m",
   "opening_range": {
-    "high": 68.24,
-    "low": 66.98,
+    "high": 129.1,
+    "low": 125.5,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-14T19:17:00Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-14T19:28:47Z",
+  "reason": "the 12:35 bar closed above the range high"
 }
