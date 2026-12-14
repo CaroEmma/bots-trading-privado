@@ -112,7 +112,12 @@
     "NOW",
     "CDNS",
     "MDB",
-    "DXCM"
+    "DXCM",
+    "TJX",
+    "HCA",
+    "KMB",
+    "AMGN",
+    "CMCSA"
    ],
    "perdidos": [
     "AA",
@@ -174,9 +179,10 @@
     "INCY",
     "ANT",
     "CIEN",
-    "PRM"
+    "PRM",
+    "TLN"
    ],
-   "ultimo_scan": 1797262435.136324,
+   "ultimo_scan": 1797263077.223715,
    "limitado": 0,
    "errores": 0
   }
