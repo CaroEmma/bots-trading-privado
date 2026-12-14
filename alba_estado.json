@@ -25,12 +25,18 @@
    "MOD": "omitida: señal vieja (219 min)",
    "TT": "omitida: señal vieja (175 min)",
    "IBM": "omitida: señal vieja (255 min)",
-   "MU": "omitida: señal vieja (255 min)"
+   "MU": "omitida: señal vieja (255 min)",
+   "ALL": "omitida: señal vieja (256 min)",
+   "BRK.B": "omitida: señal vieja (246 min)",
+   "ABT": "omitida: señal vieja (176 min)",
+   "MRSH": "omitida: señal vieja (171 min)",
+   "BA": "omitida: señal vieja (56 min)",
+   "HOOD": "omitida: señal vieja (267 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797274879.793213,
+  "ultimo_scan": 1797275593.052702,
   "sombra": {
    "vistos": [
     "BRZE",
@@ -198,7 +204,10 @@
     "ALL",
     "AEP",
     "CPAY",
-    "SRE"
+    "SRE",
+    "PATH",
+    "BURL",
+    "FANG"
    ],
    "ultimo_scan": 1797273611.902922,
    "limitado": 0,

@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "MU",
+  "symbol": "HOOD",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-14",
@@ -8,15 +8,15 @@
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 798.47,
-  "level": 798.15,
+  "price": 68.28,
+  "level": 68.24,
   "interval": "5m",
   "opening_range": {
-    "high": 798.15,
-    "low": 765.69,
+    "high": 68.24,
+    "low": 66.98,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-14T19:05:11Z",
+  "checked_at": "2026-12-14T19:17:00Z",
   "reason": "the 9:45 bar closed above the range high"
 }
