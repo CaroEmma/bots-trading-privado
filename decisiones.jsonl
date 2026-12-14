@@ -1563,3 +1563,6 @@
 {"fecha": "2026-12-14", "hora": "13:44", "simbolo": "CPAY", "accion": "omitir", "motivo": "señal vieja (212 min)"}
 {"fecha": "2026-12-14", "hora": "13:44", "simbolo": "ETN", "accion": "omitir", "motivo": "señal vieja (207 min)"}
 {"fecha": "2026-12-14", "hora": "13:44", "simbolo": "V", "accion": "omitir", "motivo": "señal vieja (207 min)"}
+{"fecha": "2026-12-14", "hora": "13:49", "simbolo": "TJX", "accion": "omitir", "motivo": "señal vieja (198 min)"}
+{"fecha": "2026-12-14", "hora": "13:49", "simbolo": "ROST", "accion": "omitir", "motivo": "señal vieja (183 min)"}
+{"fecha": "2026-12-14", "hora": "13:49", "simbolo": "CME", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.093 no es > 0", "tm": {"mc_avg_R": -0.093, "p_target": 0.1929, "p_stop": 0.5934, "hist_disparos": 40, "hist_avg_R": -0.499, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 25 % (target first 19.3 % vs stop first 59.3 %)."}}

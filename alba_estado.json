@@ -16,12 +16,15 @@
    "FER": "COMPRADA",
    "CPAY": "omitida: señal vieja (212 min)",
    "ETN": "omitida: señal vieja (207 min)",
-   "V": "omitida: señal vieja (207 min)"
+   "V": "omitida: señal vieja (207 min)",
+   "TJX": "omitida: señal vieja (198 min)",
+   "ROST": "omitida: señal vieja (183 min)",
+   "CME": "omitida: timemachine: R promedio simulado -0.093 no es > 0"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797273870.968627,
+  "ultimo_scan": 1797274193.042138,
   "sombra": {
    "vistos": [
     "BRZE",
@@ -113,7 +116,8 @@
     "MRSH",
     "VST",
     "CPRT",
-    "BA"
+    "BA",
+    "CME"
    ],
    "perdidos": [
     "AA",

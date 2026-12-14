@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "CME",
+  "side": "buy",
+  "date": "2026-12-14",
+  "setup": "orb",
+  "entry": 315.65,
+  "entry_time": "1:45 PM",
+  "entry_bar": 50,
+  "interval": "5m",
+  "opening_range": {
+    "high": 315.62,
+    "low": 313.77,
+    "minutes": 15
+  },
+  "stop": 314.69,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 317.57,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 0.96,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($315.62 + $313.77) / 2 = $314.695, rounded down",
+  "created_at": "2026-12-14T18:53:11Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}
