@@ -19,12 +19,18 @@
    "V": "omitida: señal vieja (207 min)",
    "TJX": "omitida: señal vieja (198 min)",
    "ROST": "omitida: señal vieja (183 min)",
-   "CME": "omitida: timemachine: R promedio simulado -0.093 no es > 0"
+   "CME": "omitida: timemachine: R promedio simulado -0.093 no es > 0",
+   "INSM": "omitida: señal vieja (184 min)",
+   "AON": "omitida: señal vieja (154 min)",
+   "MOD": "omitida: señal vieja (219 min)",
+   "TT": "omitida: señal vieja (175 min)",
+   "IBM": "omitida: señal vieja (255 min)",
+   "MU": "omitida: señal vieja (255 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797274193.042138,
+  "ultimo_scan": 1797274879.793213,
   "sombra": {
    "vistos": [
     "BRZE",

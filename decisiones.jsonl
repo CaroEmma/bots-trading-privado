@@ -1566,3 +1566,9 @@
 {"fecha": "2026-12-14", "hora": "13:49", "simbolo": "TJX", "accion": "omitir", "motivo": "señal vieja (198 min)"}
 {"fecha": "2026-12-14", "hora": "13:49", "simbolo": "ROST", "accion": "omitir", "motivo": "señal vieja (183 min)"}
 {"fecha": "2026-12-14", "hora": "13:49", "simbolo": "CME", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.093 no es > 0", "tm": {"mc_avg_R": -0.093, "p_target": 0.1929, "p_stop": 0.5934, "hist_disparos": 40, "hist_avg_R": -0.499, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 25 % (target first 19.3 % vs stop first 59.3 %)."}}
+{"fecha": "2026-12-14", "hora": "13:55", "simbolo": "INSM", "accion": "omitir", "motivo": "señal vieja (184 min)"}
+{"fecha": "2026-12-14", "hora": "13:55", "simbolo": "AON", "accion": "omitir", "motivo": "señal vieja (154 min)"}
+{"fecha": "2026-12-14", "hora": "13:55", "simbolo": "MOD", "accion": "omitir", "motivo": "señal vieja (219 min)"}
+{"fecha": "2026-12-14", "hora": "14:01", "simbolo": "TT", "accion": "omitir", "motivo": "señal vieja (175 min)"}
+{"fecha": "2026-12-14", "hora": "14:01", "simbolo": "IBM", "accion": "omitir", "motivo": "señal vieja (255 min)"}
+{"fecha": "2026-12-14", "hora": "14:01", "simbolo": "MU", "accion": "omitir", "motivo": "señal vieja (255 min)"}
