@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "FER",
+  "symbol": "V",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-14",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 61.18,
-  "level": 61.16,
+  "time": "10:20 AM",
+  "bar_start": "10:15",
+  "bar_index": 9,
+  "price": 431.46,
+  "level": 431.41,
   "interval": "5m",
   "opening_range": {
-    "high": 61.16,
-    "low": 60.79,
+    "high": 431.41,
+    "low": 428.63,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-14T15:04:49Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-14T18:47:51Z",
+  "reason": "the 10:15 bar closed above the range high"
 }

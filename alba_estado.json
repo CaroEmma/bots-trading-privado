@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "FER": {
-   "orden_id": "e086a4e1-de13-4cc0-ac3d-d29ba228c54b",
-   "qty": 1,
-   "entrada": 61.04,
-   "stop": 60.97,
-   "target": 61.6,
-   "fecha": "2026-12-14",
-   "hora": "10:01",
-   "max_loss": 0.21,
-   "tm": {
-    "mc_avg_R": 0.009,
-    "p_target": 0.3321,
-    "p_stop": 0.6589,
-    "hist_disparos": 43,
-    "hist_avg_R": -0.244,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 33.2 % vs stop first 65.9 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-14",
   "entradas": 1,
-  "pnl": 0.0,
-  "r": 0.0,
+  "pnl": 0.5600000000000023,
+  "r": 8.0,
   "evaluados": {
    "BRZE": "omitida: timemachine: R promedio simulado -0.164 no es > 0",
    "PM": "omitida: timemachine: R promedio simulado -0.001 no es > 0",
@@ -32,12 +13,15 @@
    "PBR": "omitida: timemachine: R promedio simulado -0.122 no es > 0",
    "PLD": "omitida: timemachine: R promedio simulado -0.139 no es > 0",
    "ISRG": "omitida: timemachine: R promedio simulado -0.061 no es > 0",
-   "FER": "COMPRADA"
+   "FER": "COMPRADA",
+   "CPAY": "omitida: señal vieja (212 min)",
+   "ETN": "omitida: señal vieja (207 min)",
+   "V": "omitida: señal vieja (207 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797260489.533966,
+  "ultimo_scan": 1797273870.968627,
   "sombra": {
    "vistos": [
     "BRZE",
@@ -203,9 +187,10 @@
     "ATI",
     "ALL",
     "AEP",
-    "CPAY"
+    "CPAY",
+    "SRE"
    ],
-   "ultimo_scan": 1797273292.886483,
+   "ultimo_scan": 1797273611.902922,
    "limitado": 0,
    "errores": 0
   }

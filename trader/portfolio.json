@@ -1,5 +1,5 @@
 {
-  "cash": 527.67,
+  "cash": 589.27,
   "positions": [
     {
       "ticker": "SO",
@@ -22,18 +22,6 @@
           "date": "2026-11-27",
           "shares": 2.0,
           "cost": 669.37
-        }
-      ]
-    },
-    {
-      "ticker": "FER",
-      "shares": 1.0,
-      "lots": [
-        {
-          "id": "FER-1",
-          "date": "2026-12-14",
-          "shares": 1.0,
-          "cost": 61.04
         }
       ]
     }
