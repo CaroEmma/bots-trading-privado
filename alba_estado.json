@@ -106,7 +106,13 @@
     "KEYS",
     "BMNR",
     "NTRA",
-    "ILMN"
+    "ILMN",
+    "SNPS",
+    "DELL",
+    "NOW",
+    "CDNS",
+    "MDB",
+    "DXCM"
    ],
    "perdidos": [
     "AA",
@@ -170,7 +176,7 @@
     "CIEN",
     "PRM"
    ],
-   "ultimo_scan": 1797261786.297124,
+   "ultimo_scan": 1797262435.136324,
    "limitado": 0,
    "errores": 0
   }
