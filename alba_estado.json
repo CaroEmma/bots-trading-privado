@@ -126,7 +126,8 @@
     "TT",
     "SCHW",
     "LLY",
-    "MRSH"
+    "MRSH",
+    "VST"
    ],
    "perdidos": [
     "AA",
@@ -192,9 +193,11 @@
     "TLN",
     "CDE",
     "ABT",
-    "CMI"
+    "CMI",
+    "DG",
+    "CVE"
    ],
-   "ultimo_scan": 1797269462.606312,
+   "ultimo_scan": 1797270102.902408,
    "limitado": 0,
    "errores": 0
   }
