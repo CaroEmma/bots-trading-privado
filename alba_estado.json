@@ -200,9 +200,12 @@
     "CVE",
     "NRG",
     "AON",
-    "ATI"
+    "ATI",
+    "ALL",
+    "AEP",
+    "CPAY"
    ],
-   "ultimo_scan": 1797272652.079232,
+   "ultimo_scan": 1797273292.886483,
    "limitado": 0,
    "errores": 0
   }
