@@ -93,7 +93,20 @@
     "FIS",
     "NOC",
     "CHWY",
-    "CAT"
+    "CAT",
+    "DHR",
+    "MDT",
+    "ETN",
+    "V",
+    "MOD",
+    "TMO",
+    "ADI",
+    "HWM",
+    "MET",
+    "KEYS",
+    "BMNR",
+    "NTRA",
+    "ILMN"
    ],
    "perdidos": [
     "AA",
@@ -153,9 +166,11 @@
     "TSEM",
     "BSP",
     "INCY",
-    "ANT"
+    "ANT",
+    "CIEN",
+    "PRM"
    ],
-   "ultimo_scan": 1797261148.310218,
+   "ultimo_scan": 1797261786.297124,
    "limitado": 0,
    "errores": 0
   }
