@@ -1167,6 +1167,32 @@
       "qty": "1",
       "price": 72.19,
       "plain": "SELL 1 LNT at 72.19"
+    },
+    {
+      "at": "2026-12-14T10:01-05:00",
+      "date": "2026-12-14",
+      "index": 1,
+      "fingerprint": "688d29fe14741fc2",
+      "symbol": "FER",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.21,
+      "stop": 60.97,
+      "plain": "buy 1 FER (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "e086a4e1-de13-4cc0-ac3d-d29ba228c54b",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-14T10:04:52-05:00",
+      "date": "2026-12-14",
+      "status": "filled",
+      "symbol": "FER",
+      "side": "buy",
+      "qty": "1",
+      "price": 61.04,
+      "plain": "BUY 1 FER at 61.04"
     }
   ]
 }

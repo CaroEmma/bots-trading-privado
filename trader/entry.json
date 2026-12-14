@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "MKSI",
+  "symbol": "FER",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-14",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 202.73,
-  "level": 202.69,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 61.18,
+  "level": 61.16,
   "interval": "5m",
   "opening_range": {
-    "high": 202.69,
-    "low": 196.62,
+    "high": 61.16,
+    "low": 60.79,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-14T14:53:45Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-14T15:04:49Z",
+  "reason": "the 9:50 bar closed above the range high"
 }
