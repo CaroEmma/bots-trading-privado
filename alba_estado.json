@@ -121,7 +121,8 @@
     "ROST",
     "INSM",
     "ROK",
-    "CARR"
+    "CARR",
+    "TMUS"
    ],
    "perdidos": [
     "AA",
@@ -186,7 +187,7 @@
     "PRM",
     "TLN"
    ],
-   "ultimo_scan": 1797263709.075562,
+   "ultimo_scan": 1797264350.256785,
    "limitado": 0,
    "errores": 0
   }
