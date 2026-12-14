@@ -117,7 +117,11 @@
     "HCA",
     "KMB",
     "AMGN",
-    "CMCSA"
+    "CMCSA",
+    "ROST",
+    "INSM",
+    "ROK",
+    "CARR"
    ],
    "perdidos": [
     "AA",
@@ -182,7 +186,7 @@
     "PRM",
     "TLN"
    ],
-   "ultimo_scan": 1797263077.223715,
+   "ultimo_scan": 1797263709.075562,
    "limitado": 0,
    "errores": 0
   }
