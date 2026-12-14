@@ -127,7 +127,8 @@
     "SCHW",
     "LLY",
     "MRSH",
-    "VST"
+    "VST",
+    "CPRT"
    ],
    "perdidos": [
     "AA",
@@ -200,7 +201,7 @@
     "AON",
     "ATI"
    ],
-   "ultimo_scan": 1797271382.522241,
+   "ultimo_scan": 1797272015.528907,
    "limitado": 0,
    "errores": 0
   }
