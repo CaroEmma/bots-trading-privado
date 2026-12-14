@@ -124,7 +124,9 @@
     "CARR",
     "TMUS",
     "TT",
-    "SCHW"
+    "SCHW",
+    "LLY",
+    "MRSH"
    ],
    "perdidos": [
     "AA",
@@ -190,7 +192,7 @@
     "TLN",
     "CDE"
    ],
-   "ultimo_scan": 1797264986.70313,
+   "ultimo_scan": 1797265624.513481,
    "limitado": 0,
    "errores": 0
   }
