@@ -1608,3 +1608,9 @@
 {"fecha": "2026-12-14", "hora": "15:12", "simbolo": "SCHW", "accion": "omitir", "motivo": "señal vieja (241 min)"}
 {"fecha": "2026-12-14", "hora": "15:12", "simbolo": "TMO", "accion": "omitir", "motivo": "señal vieja (296 min)"}
 {"fecha": "2026-12-14", "hora": "15:12", "simbolo": "MRK", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.079 no es > 0", "tm": {"mc_avg_R": -0.079, "p_target": 0.0007, "p_stop": 0.1148, "hist_disparos": 30, "hist_avg_R": -0.076, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 1 % (target first 0.1 % vs stop first 11.5 %)."}}
+{"fecha": "2026-12-14", "hora": "15:17", "simbolo": "CMI", "accion": "omitir", "motivo": "señal vieja (311 min)"}
+{"fecha": "2026-12-14", "hora": "15:17", "simbolo": "NOW", "accion": "omitir", "motivo": "señal vieja (296 min)"}
+{"fecha": "2026-12-14", "hora": "15:17", "simbolo": "DG", "accion": "omitir", "motivo": "señal vieja (276 min)"}
+{"fecha": "2026-12-14", "hora": "15:22", "simbolo": "TKO", "accion": "omitir", "motivo": "señal vieja (116 min)"}
+{"fecha": "2026-12-14", "hora": "15:22", "simbolo": "GKOS", "accion": "omitir", "motivo": "señal vieja (251 min)"}
+{"fecha": "2026-12-14", "hora": "15:22", "simbolo": "BSX", "accion": "omitir", "motivo": "señal vieja (336 min)"}

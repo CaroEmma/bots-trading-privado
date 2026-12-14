@@ -61,12 +61,18 @@
    "FFIV": "omitida: señal vieja (320 min)",
    "SCHW": "omitida: señal vieja (241 min)",
    "TMO": "omitida: señal vieja (296 min)",
-   "MRK": "omitida: timemachine: R promedio simulado -0.079 no es > 0"
+   "MRK": "omitida: timemachine: R promedio simulado -0.079 no es > 0",
+   "CMI": "omitida: señal vieja (311 min)",
+   "NOW": "omitida: señal vieja (296 min)",
+   "DG": "omitida: señal vieja (276 min)",
+   "TKO": "omitida: señal vieja (116 min)",
+   "GKOS": "omitida: señal vieja (251 min)",
+   "BSX": "omitida: señal vieja (336 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797279128.632792,
+  "ultimo_scan": 1797279732.706795,
   "sombra": {
    "vistos": [
     "BRZE",
@@ -242,7 +248,11 @@
     "FANG",
     "AEE",
     "BBIO",
-    "ENTG"
+    "ENTG",
+    "EIX",
+    "TKO",
+    "GKOS",
+    "UTHR"
    ],
    "ultimo_scan": 1797273611.902922,
    "limitado": 0,
