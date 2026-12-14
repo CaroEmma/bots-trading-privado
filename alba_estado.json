@@ -122,7 +122,9 @@
     "INSM",
     "ROK",
     "CARR",
-    "TMUS"
+    "TMUS",
+    "TT",
+    "SCHW"
    ],
    "perdidos": [
     "AA",
@@ -185,9 +187,10 @@
     "ANT",
     "CIEN",
     "PRM",
-    "TLN"
+    "TLN",
+    "CDE"
    ],
-   "ultimo_scan": 1797264350.256785,
+   "ultimo_scan": 1797264986.70313,
    "limitado": 0,
    "errores": 0
   }
