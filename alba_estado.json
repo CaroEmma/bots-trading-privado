@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "BRZE": "omitida: timemachine: R promedio simulado -0.164 no es > 0",
+   "PM": "omitida: timemachine: R promedio simulado -0.001 no es > 0",
+   "MKSI": "omitida: timemachine: R promedio simulado -0.039 no es > 0"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1797259825.034014,
+  "sombra": {
+   "vistos": [
+    "BRZE",
+    "PM",
+    "MKSI",
+    "PBR",
+    "AFRM",
+    "MU",
+    "SAP",
+    "HOOD",
+    "LIN",
+    "MS",
+    "PLD",
+    "ROIV",
+    "FCX",
+    "MA",
+    "TSM"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }

@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "FTNT",
+  "symbol": "MKSI",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "status": "triggered",
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 174.46,
-  "level": 172.7,
+  "price": 202.73,
+  "level": 202.69,
   "interval": "5m",
   "opening_range": {
-    "high": 172.7,
-    "low": 169.04,
+    "high": 202.69,
+    "low": 196.62,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T20:33:24Z",
+  "checked_at": "2026-12-14T14:53:45Z",
   "reason": "the 9:45 bar closed above the range high"
 }
