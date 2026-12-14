@@ -1590,3 +1590,9 @@
 {"fecha": "2026-12-14", "hora": "14:36", "simbolo": "SBUX", "accion": "omitir", "motivo": "budget: No order: one share of SBUX costs $104.09, more than your cash limit (cash $589.27 in trader/portfolio.json minus the $500 buffer = $89.27 / 104.09). No order.", "tm": {"mc_avg_R": 0.058, "p_target": 0.0372, "p_stop": 0.2474, "hist_disparos": 34, "hist_avg_R": 0.122, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 13 % (target first 3.7 % vs stop first 24.7 %)."}}
 {"fecha": "2026-12-14", "hora": "14:36", "simbolo": "HWM", "accion": "omitir", "motivo": "señal vieja (265 min)"}
 {"fecha": "2026-12-14", "hora": "14:36", "simbolo": "SNPS", "accion": "omitir", "motivo": "señal vieja (255 min)"}
+{"fecha": "2026-12-14", "hora": "14:42", "simbolo": "ROK", "accion": "omitir", "motivo": "señal vieja (236 min)"}
+{"fecha": "2026-12-14", "hora": "14:42", "simbolo": "BP", "accion": "omitir", "motivo": "señal vieja (296 min)"}
+{"fecha": "2026-12-14", "hora": "14:42", "simbolo": "SHOP", "accion": "omitir", "motivo": "señal vieja (296 min)"}
+{"fecha": "2026-12-14", "hora": "14:48", "simbolo": "DELL", "accion": "omitir", "motivo": "señal vieja (267 min)"}
+{"fecha": "2026-12-14", "hora": "14:48", "simbolo": "VRT", "accion": "omitir", "motivo": "señal vieja (297 min)"}
+{"fecha": "2026-12-14", "hora": "14:48", "simbolo": "NXPI", "accion": "omitir", "motivo": "señal vieja (302 min)"}

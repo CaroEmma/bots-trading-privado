@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-14T19:36:42Z",
+  "created_at": "2026-12-14T19:48:34Z",
   "mode": "orb",
-  "as_of": "2026-12-14 14:36 ET",
+  "as_of": "2026-12-14 14:48 ET",
   "universe": 5909,
-  "scanned": 960,
+  "scanned": 936,
   "failed": 0,
-  "unconfirmed": 456,
+  "unconfirmed": 437,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -251,6 +251,19 @@
       "pct_over": 0.72
     },
     {
+      "symbol": "ENTG",
+      "setups": [
+        "orb"
+      ],
+      "price": 143.88,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 142.93,
+      "or_low": 139.82,
+      "pct_over": 0.67
+    },
+    {
       "symbol": "FANG",
       "setups": [
         "orb"
@@ -418,6 +431,19 @@
       "or_high": 202.69,
       "or_low": 196.62,
       "pct_over": 0.02
+    },
+    {
+      "symbol": "MP",
+      "setups": [
+        "orb"
+      ],
+      "price": 34.73,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 34.6,
+      "or_low": 33.48,
+      "pct_over": 0.38
     },
     {
       "symbol": "MPWR",
@@ -758,19 +784,6 @@
       "pct_over": 0.78
     },
     {
-      "symbol": "NRG",
-      "setups": [
-        "orb"
-      ],
-      "price": 100.12,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 99.84,
-      "or_low": 97.74,
-      "pct_over": 0.28
-    },
-    {
       "symbol": "SKYD",
       "setups": [
         "orb"
@@ -979,19 +992,6 @@
       "pct_over": 0.1
     },
     {
-      "symbol": "XEL",
-      "setups": [
-        "orb"
-      ],
-      "price": 76.3,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 76.24,
-      "or_low": 75.54,
-      "pct_over": 0.08
-    },
-    {
       "symbol": "BRK.B",
       "setups": [
         "orb"
@@ -1133,6 +1133,19 @@
       "or_high": 197.69,
       "or_low": 196.45,
       "pct_over": 0.05
+    },
+    {
+      "symbol": "BMNR",
+      "setups": [
+        "orb"
+      ],
+      "price": 11.8,
+      "at": "10:20 AM",
+      "bar_start": "10:15",
+      "bar_index": 9,
+      "or_high": 11.77,
+      "or_low": 11.49,
+      "pct_over": 0.26
     },
     {
       "symbol": "ETN",
@@ -1289,19 +1302,6 @@
       "or_high": 474.15,
       "or_low": 468.0,
       "pct_over": 0.37
-    },
-    {
-      "symbol": "CMCSA",
-      "setups": [
-        "orb"
-      ],
-      "price": 26.75,
-      "at": "10:35 AM",
-      "bar_start": "10:30",
-      "bar_index": 12,
-      "or_high": 26.62,
-      "or_low": 26.05,
-      "pct_over": 0.49
     },
     {
       "symbol": "KMB",

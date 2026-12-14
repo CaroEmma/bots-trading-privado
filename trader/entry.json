@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SNPS",
+  "symbol": "NXPI",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-14",
   "status": "triggered",
-  "time": "10:25 AM",
-  "bar_start": "10:20",
-  "bar_index": 10,
-  "price": 452.28,
-  "level": 451.99,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 251.21,
+  "level": 250.95,
   "interval": "5m",
   "opening_range": {
-    "high": 451.99,
-    "low": 429.17,
+    "high": 250.95,
+    "low": 247.47,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-14T19:40:36Z",
-  "reason": "the 10:20 bar closed above the range high"
+  "checked_at": "2026-12-14T19:52:24Z",
+  "reason": "the 9:45 bar closed above the range high"
 }

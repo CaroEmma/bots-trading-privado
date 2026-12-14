@@ -43,12 +43,18 @@
    "TSM": "omitida: señal vieja (284 min)",
    "SBUX": "omitida: budget: No order: one share of SBUX costs $104.09, more than your cash limit (cash $589.27 in trader/portfolio.json minus the $500 buffer = $89.27 / 104.09). No order.",
    "HWM": "omitida: señal vieja (265 min)",
-   "SNPS": "omitida: señal vieja (255 min)"
+   "SNPS": "omitida: señal vieja (255 min)",
+   "ROK": "omitida: señal vieja (236 min)",
+   "BP": "omitida: señal vieja (296 min)",
+   "SHOP": "omitida: señal vieja (296 min)",
+   "DELL": "omitida: señal vieja (267 min)",
+   "VRT": "omitida: señal vieja (297 min)",
+   "NXPI": "omitida: señal vieja (302 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797277001.999936,
+  "ultimo_scan": 1797277714.043051,
   "sombra": {
    "vistos": [
     "BRZE",
@@ -222,7 +228,8 @@
     "BURL",
     "FANG",
     "AEE",
-    "BBIO"
+    "BBIO",
+    "ENTG"
    ],
    "ultimo_scan": 1797273611.902922,
    "limitado": 0,
