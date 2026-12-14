@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "VST",
+  "symbol": "SNPS",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-14",
   "status": "triggered",
-  "time": "12:40 PM",
-  "bar_start": "12:35",
-  "bar_index": 37,
-  "price": 129.16,
-  "level": 129.1,
+  "time": "10:25 AM",
+  "bar_start": "10:20",
+  "bar_index": 10,
+  "price": 452.28,
+  "level": 451.99,
   "interval": "5m",
   "opening_range": {
-    "high": 129.1,
-    "low": 125.5,
+    "high": 451.99,
+    "low": 429.17,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-14T19:28:47Z",
-  "reason": "the 12:35 bar closed above the range high"
+  "checked_at": "2026-12-14T19:40:36Z",
+  "reason": "the 10:20 bar closed above the range high"
 }

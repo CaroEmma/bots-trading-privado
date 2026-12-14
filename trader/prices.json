@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T15:04:51Z",
+  "as_of": "2026-12-14T19:40:35Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -103,7 +103,8 @@
     "HLT": 371.06,
     "ETN": 323.57,
     "MSI": 556.77,
-    "FER": 61.04
+    "FER": 61.04,
+    "SBUX": 103.97
   },
   "detail": {
     "SPCX": {
@@ -711,6 +712,12 @@
       "time": "2026-12-14T15:04:28Z",
       "source": "yahoo",
       "fetched": "2026-12-14T15:04:51Z"
+    },
+    "SBUX": {
+      "prev_close": 102.76,
+      "time": "2026-12-14T19:40:25Z",
+      "source": "yahoo",
+      "fetched": "2026-12-14T19:40:35Z"
     }
   }
 }
