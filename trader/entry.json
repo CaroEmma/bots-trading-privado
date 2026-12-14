@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "NXPI",
+  "symbol": "DHR",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-14",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 251.21,
-  "level": 250.95,
+  "time": "10:15 AM",
+  "bar_start": "10:10",
+  "bar_index": 8,
+  "price": 224.65,
+  "level": 224.38,
   "interval": "5m",
   "opening_range": {
-    "high": 250.95,
-    "low": 247.47,
+    "high": 224.38,
+    "low": 222.74,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-14T19:52:24Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-14T20:04:16Z",
+  "reason": "the 10:10 bar closed above the range high"
 }

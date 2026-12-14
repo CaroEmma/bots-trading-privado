@@ -49,12 +49,18 @@
    "SHOP": "omitida: señal vieja (296 min)",
    "DELL": "omitida: señal vieja (267 min)",
    "VRT": "omitida: señal vieja (297 min)",
-   "NXPI": "omitida: señal vieja (302 min)"
+   "NXPI": "omitida: señal vieja (302 min)",
+   "WULF": "omitida: señal vieja (303 min)",
+   "MCD": "omitida: señal vieja (298 min)",
+   "VRTX": "omitida: señal vieja (298 min)",
+   "PFG": "omitida: señal vieja (314 min)",
+   "NKE": "omitida: señal vieja (314 min)",
+   "DHR": "omitida: señal vieja (289 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797277714.043051,
+  "ultimo_scan": 1797278419.818096,
   "sombra": {
    "vistos": [
     "BRZE",
