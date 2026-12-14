@@ -67,12 +67,15 @@
    "DG": "omitida: señal vieja (276 min)",
    "TKO": "omitida: señal vieja (116 min)",
    "GKOS": "omitida: señal vieja (251 min)",
-   "BSX": "omitida: señal vieja (336 min)"
+   "BSX": "omitida: señal vieja (336 min)",
+   "LLY": "omitida: señal vieja (252 min)",
+   "CPRT": "omitida: señal vieja (142 min)",
+   "DASH": "omitida: señal vieja (342 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797279732.706795,
+  "ultimo_scan": 1797280087.776029,
   "sombra": {
    "vistos": [
     "BRZE",
