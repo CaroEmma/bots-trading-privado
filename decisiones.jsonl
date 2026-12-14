@@ -1602,3 +1602,9 @@
 {"fecha": "2026-12-14", "hora": "15:00", "simbolo": "PFG", "accion": "omitir", "motivo": "señal vieja (314 min)"}
 {"fecha": "2026-12-14", "hora": "15:00", "simbolo": "NKE", "accion": "omitir", "motivo": "señal vieja (314 min)"}
 {"fecha": "2026-12-14", "hora": "15:00", "simbolo": "DHR", "accion": "omitir", "motivo": "señal vieja (289 min)"}
+{"fecha": "2026-12-14", "hora": "15:06", "simbolo": "TMUS", "accion": "omitir", "motivo": "señal vieja (250 min)"}
+{"fecha": "2026-12-14", "hora": "15:06", "simbolo": "KMB", "accion": "omitir", "motivo": "señal vieja (275 min)"}
+{"fecha": "2026-12-14", "hora": "15:06", "simbolo": "FFIV", "accion": "omitir", "motivo": "señal vieja (320 min)"}
+{"fecha": "2026-12-14", "hora": "15:12", "simbolo": "SCHW", "accion": "omitir", "motivo": "señal vieja (241 min)"}
+{"fecha": "2026-12-14", "hora": "15:12", "simbolo": "TMO", "accion": "omitir", "motivo": "señal vieja (296 min)"}
+{"fecha": "2026-12-14", "hora": "15:12", "simbolo": "MRK", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.079 no es > 0", "tm": {"mc_avg_R": -0.079, "p_target": 0.0007, "p_stop": 0.1148, "hist_disparos": 30, "hist_avg_R": -0.076, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 1 % (target first 0.1 % vs stop first 11.5 %)."}}

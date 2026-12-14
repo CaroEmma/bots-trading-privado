@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "DHR",
+  "symbol": "MRK",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-14",
   "status": "triggered",
-  "time": "10:15 AM",
-  "bar_start": "10:10",
-  "bar_index": 8,
-  "price": 224.65,
-  "level": 224.38,
+  "time": "3:10 PM",
+  "bar_start": "15:05",
+  "bar_index": 67,
+  "price": 138.83,
+  "level": 138.63,
   "interval": "5m",
   "opening_range": {
-    "high": 224.38,
-    "low": 222.74,
+    "high": 138.63,
+    "low": 136.98,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-14T20:04:16Z",
-  "reason": "the 10:10 bar closed above the range high"
+  "checked_at": "2026-12-14T20:16:07Z",
+  "reason": "the 15:05 bar closed above the range high"
 }

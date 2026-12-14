@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "MRK",
+  "side": "buy",
+  "date": "2026-12-14",
+  "setup": "orb",
+  "entry": 138.83,
+  "entry_time": "3:10 PM",
+  "entry_bar": 67,
+  "interval": "5m",
+  "opening_range": {
+    "high": 138.63,
+    "low": 136.98,
+    "minutes": 15
+  },
+  "stop": 137.8,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 140.89,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 1.03,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($138.63 + $136.98) / 2 = $137.805, rounded down",
+  "created_at": "2026-12-14T20:16:07Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

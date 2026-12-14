@@ -55,12 +55,18 @@
    "VRTX": "omitida: señal vieja (298 min)",
    "PFG": "omitida: señal vieja (314 min)",
    "NKE": "omitida: señal vieja (314 min)",
-   "DHR": "omitida: señal vieja (289 min)"
+   "DHR": "omitida: señal vieja (289 min)",
+   "TMUS": "omitida: señal vieja (250 min)",
+   "KMB": "omitida: señal vieja (275 min)",
+   "FFIV": "omitida: señal vieja (320 min)",
+   "SCHW": "omitida: señal vieja (241 min)",
+   "TMO": "omitida: señal vieja (296 min)",
+   "MRK": "omitida: timemachine: R promedio simulado -0.079 no es > 0"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797278419.818096,
+  "ultimo_scan": 1797279128.632792,
   "sombra": {
    "vistos": [
     "BRZE",
@@ -154,7 +160,8 @@
     "CPRT",
     "BA",
     "CME",
-    "SBUX"
+    "SBUX",
+    "MRK"
    ],
    "perdidos": [
     "AA",
