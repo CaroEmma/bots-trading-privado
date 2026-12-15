@@ -1229,6 +1229,16 @@
       "qty": "4",
       "price": 19.74,
       "plain": "BUY 4 XERS at 19.74"
+    },
+    {
+      "at": "2026-12-15T11:14:28-05:00",
+      "date": "2026-12-15",
+      "status": "filled",
+      "symbol": "XERS",
+      "side": "sell",
+      "qty": "4",
+      "price": 20.2,
+      "plain": "SELL 4 XERS at 20.20"
     }
   ]
 }

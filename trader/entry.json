@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "XERS",
+  "symbol": "WMB",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-15",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 19.7,
-  "level": 19.7,
+  "time": "10:25 AM",
+  "bar_start": "10:20",
+  "bar_index": 10,
+  "price": 70.38,
+  "level": 70.36,
   "interval": "5m",
   "opening_range": {
-    "high": 19.7,
-    "low": 19.21,
+    "high": 70.36,
+    "low": 69.0,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-15T14:54:32Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-15T16:23:25Z",
+  "reason": "the 10:20 bar closed above the range high"
 }

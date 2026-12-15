@@ -1,36 +1,23 @@
 {
- "abiertas": {
-  "XERS": {
-   "orden_id": "5dc865e3-b8b0-4860-947d-395a453838f4",
-   "qty": 4,
-   "entrada": 19.74,
-   "stop": 19.45,
-   "target": 20.2,
-   "fecha": "2026-12-15",
-   "hora": "09:50",
-   "max_loss": 1.08,
-   "tm": {
-    "mc_avg_R": 0.04,
-    "p_target": 0.3069,
-    "p_stop": 0.6152,
-    "hist_disparos": 36,
-    "hist_avg_R": -0.223,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 33 % (target first 30.7 % vs stop first 61.5 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-15",
   "entradas": 1,
-  "pnl": 0.0,
-  "r": 0.0,
+  "pnl": 1.8400000000000034,
+  "r": 1.5862068965517317,
   "evaluados": {
-   "XERS": "COMPRADA"
+   "XERS": "COMPRADA",
+   "ILMN": "omitida: señal vieja (83 min)",
+   "PTC": "omitida: señal vieja (53 min)",
+   "CRS": "omitida: señal vieja (83 min)",
+   "COP": "omitida: señal vieja (93 min)",
+   "BKR": "omitida: señal vieja (88 min)",
+   "WMB": "omitida: señal vieja (58 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797346236.212751,
+  "ultimo_scan": 1797351570.388896,
   "sombra": {
    "vistos": [
     "XERS",
@@ -116,7 +103,20 @@
     "QBTS",
     "ABVX",
     "DDOG",
-    "NTAP"
+    "NTAP",
+    "CRWD",
+    "WULF",
+    "ZS",
+    "ANET",
+    "AFRM",
+    "FTNT",
+    "NTSK",
+    "NVO",
+    "LYV",
+    "HUT",
+    "DEO",
+    "IDXX",
+    "CRWV"
    ],
    "perdidos": [
     "SHEL",
