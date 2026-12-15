@@ -54,12 +54,18 @@
    "CRWV": "omitida: señal vieja (81 min)",
    "BCS": "omitida: señal vieja (166 min)",
    "FLEX": "omitida: señal vieja (166 min)",
-   "JBL": "omitida: señal vieja (166 min)"
+   "JBL": "omitida: señal vieja (166 min)",
+   "RBRK": "omitida: señal vieja (157 min)",
+   "TWLO": "omitida: señal vieja (147 min)",
+   "TEVA": "omitida: señal vieja (147 min)",
+   "FIX": "omitida: timemachine: R promedio simulado -0.037 no es > 0",
+   "NVO": "omitida: señal vieja (103 min)",
+   "AFL": "omitida: señal vieja (179 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797356291.13139,
+  "ultimo_scan": 1797356999.032268,
   "sombra": {
    "vistos": [
     "XERS",
@@ -179,7 +185,8 @@
     "ORCL",
     "STM",
     "CBRS",
-    "BSP"
+    "BSP",
+    "FIX"
    ],
    "perdidos": [
     "SHEL",

@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "JBL",
+  "symbol": "AFL",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-15",
@@ -8,15 +8,15 @@
   "time": "9:55 AM",
   "bar_start": "09:50",
   "bar_index": 4,
-  "price": 239.42,
-  "level": 239.17,
+  "price": 112.32,
+  "level": 112.19,
   "interval": "5m",
   "opening_range": {
-    "high": 239.17,
-    "low": 233.74,
+    "high": 112.19,
+    "low": 111.12,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-15T17:41:59Z",
+  "checked_at": "2026-12-15T17:54:00Z",
   "reason": "the 9:50 bar closed above the range high"
 }
