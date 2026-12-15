@@ -96,7 +96,15 @@
     "HONA",
     "NET",
     "NTRA",
-    "PDD"
+    "PDD",
+    "PTC",
+    "WMB",
+    "HPE",
+    "PANW",
+    "FFIV",
+    "ANT",
+    "MDB",
+    "VSAT"
    ],
    "perdidos": [
     "SHEL",
@@ -165,9 +173,10 @@
     "HLN",
     "CVE",
     "LHX",
-    "ES"
+    "ES",
+    "WCN"
    ],
-   "ultimo_scan": 1797348223.341919,
+   "ultimo_scan": 1797348853.352402,
    "limitado": 0,
    "errores": 0
   }
