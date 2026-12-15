@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "FIS",
+  "symbol": "ZS",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-15",
   "status": "triggered",
-  "time": "11:40 AM",
-  "bar_start": "11:35",
-  "bar_index": 25,
-  "price": 23.16,
-  "level": 23.15,
+  "time": "11:10 AM",
+  "bar_start": "11:05",
+  "bar_index": 19,
+  "price": 258.38,
+  "level": 258.26,
   "interval": "5m",
   "opening_range": {
-    "high": 23.15,
-    "low": 22.67,
+    "high": 258.26,
+    "low": 247.71,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-15T16:44:48Z",
-  "reason": "the 11:35 bar closed above the range high"
+  "checked_at": "2026-12-15T16:54:49Z",
+  "reason": "the 11:05 bar closed above the range high"
 }

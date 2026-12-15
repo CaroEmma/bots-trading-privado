@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15T14:54:34Z",
+  "as_of": "2026-12-15T16:54:47Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -105,7 +105,8 @@
     "MSI": 556.77,
     "FER": 61.04,
     "SBUX": 103.97,
-    "XERS": 19.72
+    "XERS": 19.72,
+    "URI": 1038.135
   },
   "detail": {
     "SPCX": {
@@ -725,6 +726,12 @@
       "time": "2026-12-15T14:54:27Z",
       "source": "yahoo",
       "fetched": "2026-12-15T14:54:34Z"
+    },
+    "URI": {
+      "prev_close": 1027.01,
+      "time": "2026-12-15T16:54:05Z",
+      "source": "yahoo",
+      "fetched": "2026-12-15T16:54:47Z"
     }
   }
 }

@@ -24,12 +24,18 @@
    "PLD": "omitida: señal vieja (104 min)",
    "BUD": "omitida: señal vieja (64 min)",
    "DVN": "omitida: señal vieja (109 min)",
-   "FIS": "omitida: timemachine: R promedio simulado -0.028 no es > 0"
+   "FIS": "omitida: timemachine: R promedio simulado -0.028 no es > 0",
+   "CVX": "omitida: señal vieja (109 min)",
+   "XEL": "omitida: señal vieja (109 min)",
+   "CRWD": "omitida: señal vieja (39 min)",
+   "URI": "omitida: budget: No order: one share of URI costs $1,038.14, more than your cash limit (cash $591.11 in trader/portfolio.json minus the $500 buffer = $91.11 / 1038.14). No order",
+   "WULF": "omitida: señal vieja (44 min)",
+   "ZS": "omitida: señal vieja (44 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797352843.502834,
+  "ultimo_scan": 1797353457.682501,
   "sombra": {
    "vistos": [
     "XERS",
@@ -140,7 +146,9 @@
     "CDNS",
     "WAT",
     "TEM",
-    "FIS"
+    "FIS",
+    "URI",
+    "GDDY"
    ],
    "perdidos": [
     "SHEL",
