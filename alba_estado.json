@@ -224,7 +224,8 @@
     "BSX",
     "AMD",
     "CPNG",
-    "MDLN"
+    "MDLN",
+    "MDT"
    ],
    "perdidos": [
     "SHEL",
@@ -302,7 +303,7 @@
     "VEEV",
     "NWGL"
    ],
-   "ultimo_scan": 1797361122.486557,
+   "ultimo_scan": 1797361822.202805,
    "limitado": 0,
    "errores": 0
   }
