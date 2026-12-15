@@ -36,12 +36,18 @@
    "GDDY": "omitida: señal vieja (15 min)",
    "CAH": "omitida: señal vieja (131 min)",
    "GME": "omitida: señal vieja (131 min)",
-   "ANET": "omitida: señal vieja (56 min)"
+   "ANET": "omitida: señal vieja (56 min)",
+   "AKAM": "omitida: señal vieja (17 min)",
+   "AU": "omitida: señal vieja (137 min)",
+   "ECHO": "omitida: señal vieja (137 min)",
+   "IDXX": "omitida: señal vieja (63 min)",
+   "GH": "omitida: señal vieja (98 min)",
+   "AFRM": "omitida: señal vieja (68 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797354165.901392,
+  "ultimo_scan": 1797354865.554103,
   "sombra": {
    "vistos": [
     "XERS",

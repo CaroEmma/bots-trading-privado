@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ANET",
+  "symbol": "AFRM",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-15",
@@ -8,15 +8,15 @@
   "time": "11:10 AM",
   "bar_start": "11:05",
   "bar_index": 19,
-  "price": 194.31,
-  "level": 194.18,
+  "price": 65.38,
+  "level": 65.33,
   "interval": "5m",
   "opening_range": {
-    "high": 194.18,
-    "low": 189.0,
+    "high": 65.33,
+    "low": 63.78,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-15T17:06:35Z",
+  "checked_at": "2026-12-15T17:18:18Z",
   "reason": "the 11:05 bar closed above the range high"
 }
