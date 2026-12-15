@@ -60,12 +60,18 @@
    "TEVA": "omitida: señal vieja (147 min)",
    "FIX": "omitida: timemachine: R promedio simulado -0.037 no es > 0",
    "NVO": "omitida: señal vieja (103 min)",
-   "AFL": "omitida: señal vieja (179 min)"
+   "AFL": "omitida: señal vieja (179 min)",
+   "B": "omitida: señal vieja (183 min)",
+   "SPOT": "omitida: señal vieja (188 min)",
+   "LYV": "omitida: señal vieja (108 min)",
+   "SU": "omitida: señal vieja (194 min)",
+   "PINS": "omitida: señal vieja (99 min)",
+   "FANG": "omitida: señal vieja (194 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797356999.032268,
+  "ultimo_scan": 1797357659.366316,
   "sombra": {
    "vistos": [
     "XERS",
