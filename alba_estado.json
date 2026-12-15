@@ -110,7 +110,11 @@
     "HWM",
     "BB",
     "TME",
-    "RKLB"
+    "RKLB",
+    "IONQ",
+    "RGTI",
+    "QBTS",
+    "ABVX"
    ],
    "perdidos": [
     "SHEL",
@@ -183,7 +187,7 @@
     "WCN",
     "ALKS"
    ],
-   "ultimo_scan": 1797349560.454032,
+   "ultimo_scan": 1797350267.98157,
    "limitado": 0,
    "errores": 0
   }
