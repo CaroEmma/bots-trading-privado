@@ -230,7 +230,8 @@
     "EQIX",
     "VKTX",
     "CASY",
-    "ARGX"
+    "ARGX",
+    "DLR"
    ],
    "perdidos": [
     "SHEL",
@@ -309,7 +310,7 @@
     "NWGL",
     "FROG"
    ],
-   "ultimo_scan": 1797363192.096034,
+   "ultimo_scan": 1797363901.048398,
    "limitado": 0,
    "errores": 0
   }
