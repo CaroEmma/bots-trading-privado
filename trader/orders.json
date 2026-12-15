@@ -1,0 +1,31 @@
+{
+  "created_by": "trader-budget",
+  "created_at": "2026-12-15T18:22:27Z",
+  "status": "proposed",
+  "paper": true,
+  "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
+  "source": "trader/plan.json (MDLN orb 2026-12-15)",
+  "orders": [
+    {
+      "symbol": "MDLN",
+      "side": "buy",
+      "qty": "2",
+      "type": "market",
+      "time_in_force": "day",
+      "order_class": "bracket",
+      "take_profit_limit_price": "41.52",
+      "stop_loss_stop_price": "40.86",
+      "why": "opening-range breakout on MDLN: 2 shares, bound by your cash after the buffer (2 x 0.22 = $0.44 at the stop)",
+      "plan": {
+        "entry": 41.08,
+        "stop": 40.86,
+        "target": 41.52,
+        "risk_per_share": 0.22,
+        "max_loss": 0.44,
+        "setup": "orb",
+        "entry_time": "1:15 PM",
+        "flat_by": "15:55"
+      }
+    }
+  ]
+}

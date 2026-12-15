@@ -1,5 +1,5 @@
 {
-  "cash": 591.11,
+  "cash": 508.95,
   "positions": [
     {
       "ticker": "SO",
@@ -22,6 +22,18 @@
           "date": "2026-11-27",
           "shares": 2.0,
           "cost": 669.37
+        }
+      ]
+    },
+    {
+      "ticker": "MDLN",
+      "shares": 2.0,
+      "lots": [
+        {
+          "id": "MDLN-1",
+          "date": "2026-12-15",
+          "shares": 2.0,
+          "cost": 82.16
         }
       ]
     }

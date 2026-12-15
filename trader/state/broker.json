@@ -1239,6 +1239,32 @@
       "qty": "4",
       "price": 20.2,
       "plain": "SELL 4 XERS at 20.20"
+    },
+    {
+      "at": "2026-12-15T13:18-05:00",
+      "date": "2026-12-15",
+      "index": 1,
+      "fingerprint": "c2b33ee569172eec",
+      "symbol": "MDLN",
+      "side": "buy",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 0.44,
+      "stop": 40.86,
+      "plain": "buy 2 MDLN (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "f36664e5-2f52-4196-99c6-f3040d1d6c9d",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-15T13:22:30-05:00",
+      "date": "2026-12-15",
+      "status": "filled",
+      "symbol": "MDLN",
+      "side": "buy",
+      "qty": "2",
+      "price": 41.08,
+      "plain": "BUY 2 MDLN at 41.08"
     }
   ]
 }

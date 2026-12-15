@@ -1,8 +1,27 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "MDLN": {
+   "orden_id": "f36664e5-2f52-4196-99c6-f3040d1d6c9d",
+   "qty": 2,
+   "entrada": 41.08,
+   "stop": 40.86,
+   "target": 41.52,
+   "fecha": "2026-12-15",
+   "hora": "13:18",
+   "max_loss": 0.44,
+   "tm": {
+    "mc_avg_R": 0.071,
+    "p_target": 0.3035,
+    "p_stop": 0.588,
+    "hist_disparos": 35,
+    "hist_avg_R": 0.157,
+    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 30.3 % vs stop first 58.8 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-15",
-  "entradas": 1,
+  "entradas": 2,
   "pnl": 1.8400000000000034,
   "r": 1.5862068965517317,
   "evaluados": {
@@ -72,12 +91,13 @@
    "APP": "omitida: señal vieja (75 min)",
    "CPNG": "omitida: timemachine: R promedio simulado -0.028 no es > 0",
    "PODD": "omitida: señal vieja (201 min)",
-   "HONA": "omitida: señal vieja (176 min)"
+   "HONA": "omitida: señal vieja (176 min)",
+   "MDLN": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797358360.830774,
+  "ultimo_scan": 1797358703.91955,
   "sombra": {
    "vistos": [
     "XERS",
@@ -203,7 +223,8 @@
     "LSCC",
     "BSX",
     "AMD",
-    "CPNG"
+    "CPNG",
+    "MDLN"
    ],
    "perdidos": [
     "SHEL",
@@ -276,9 +297,10 @@
     "WCN",
     "ALKS",
     "PODD",
-    "FTI"
+    "FTI",
+    "CDW"
    ],
-   "ultimo_scan": 1797350977.310091,
+   "ultimo_scan": 1797359012.893214,
    "limitado": 0,
    "errores": 0
   }

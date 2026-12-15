@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "HONA",
+  "symbol": "MDLN",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-15",
   "status": "triggered",
-  "time": "10:20 AM",
-  "bar_start": "10:15",
-  "bar_index": 9,
-  "price": 164.25,
-  "level": 163.99,
+  "time": "1:15 PM",
+  "bar_start": "13:10",
+  "bar_index": 44,
+  "price": 41.08,
+  "level": 41.07,
   "interval": "5m",
   "opening_range": {
-    "high": 163.99,
-    "low": 162.11,
+    "high": 41.07,
+    "low": 40.66,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-15T18:16:20Z",
-  "reason": "the 10:15 bar closed above the range high"
+  "checked_at": "2026-12-15T18:22:25Z",
+  "reason": "the 13:10 bar closed above the range high"
 }
