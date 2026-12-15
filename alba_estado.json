@@ -232,7 +232,8 @@
     "CASY",
     "ARGX",
     "DLR",
-    "HUM"
+    "HUM",
+    "KYMR"
    ],
    "perdidos": [
     "SHEL",
@@ -313,7 +314,7 @@
     "VYLR",
     "SUNB"
    ],
-   "ultimo_scan": 1797364609.946175,
+   "ultimo_scan": 1797365315.978528,
    "limitado": 0,
    "errores": 0
   }
