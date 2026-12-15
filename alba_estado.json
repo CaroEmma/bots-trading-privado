@@ -104,7 +104,13 @@
     "FFIV",
     "ANT",
     "MDB",
-    "VSAT"
+    "VSAT",
+    "PGR",
+    "GH",
+    "HWM",
+    "BB",
+    "TME",
+    "RKLB"
    ],
    "perdidos": [
     "SHEL",
@@ -174,9 +180,10 @@
     "CVE",
     "LHX",
     "ES",
-    "WCN"
+    "WCN",
+    "ALKS"
    ],
-   "ultimo_scan": 1797348853.352402,
+   "ultimo_scan": 1797349560.454032,
    "limitado": 0,
    "errores": 0
   }
