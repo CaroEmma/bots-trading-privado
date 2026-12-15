@@ -1642,3 +1642,9 @@
 {"fecha": "2026-12-15", "hora": "11:50", "simbolo": "URI", "accion": "omitir", "motivo": "budget: No order: one share of URI costs $1,038.14, more than your cash limit (cash $591.11 in trader/portfolio.json minus the $500 buffer = $91.11 / 1038.14). No order", "tm": {"mc_avg_R": 0.118, "p_target": 0.3496, "p_stop": 0.6019, "hist_disparos": 38, "hist_avg_R": 0.041, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 37 % (target first 35.0 % vs stop first 60.2 %)."}}
 {"fecha": "2026-12-15", "hora": "11:50", "simbolo": "WULF", "accion": "omitir", "motivo": "señal vieja (44 min)"}
 {"fecha": "2026-12-15", "hora": "11:50", "simbolo": "ZS", "accion": "omitir", "motivo": "señal vieja (44 min)"}
+{"fecha": "2026-12-15", "hora": "11:56", "simbolo": "AJG", "accion": "omitir", "motivo": "señal vieja (120 min)"}
+{"fecha": "2026-12-15", "hora": "11:56", "simbolo": "BTI", "accion": "omitir", "motivo": "señal vieja (35 min)"}
+{"fecha": "2026-12-15", "hora": "11:56", "simbolo": "GDDY", "accion": "omitir", "motivo": "señal vieja (15 min)"}
+{"fecha": "2026-12-15", "hora": "12:02", "simbolo": "CAH", "accion": "omitir", "motivo": "señal vieja (131 min)"}
+{"fecha": "2026-12-15", "hora": "12:02", "simbolo": "GME", "accion": "omitir", "motivo": "señal vieja (131 min)"}
+{"fecha": "2026-12-15", "hora": "12:02", "simbolo": "ANET", "accion": "omitir", "motivo": "señal vieja (56 min)"}

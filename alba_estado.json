@@ -30,12 +30,18 @@
    "CRWD": "omitida: señal vieja (39 min)",
    "URI": "omitida: budget: No order: one share of URI costs $1,038.14, more than your cash limit (cash $591.11 in trader/portfolio.json minus the $500 buffer = $91.11 / 1038.14). No order",
    "WULF": "omitida: señal vieja (44 min)",
-   "ZS": "omitida: señal vieja (44 min)"
+   "ZS": "omitida: señal vieja (44 min)",
+   "AJG": "omitida: señal vieja (120 min)",
+   "BTI": "omitida: señal vieja (35 min)",
+   "GDDY": "omitida: señal vieja (15 min)",
+   "CAH": "omitida: señal vieja (131 min)",
+   "GME": "omitida: señal vieja (131 min)",
+   "ANET": "omitida: señal vieja (56 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797353457.682501,
+  "ultimo_scan": 1797354165.901392,
   "sombra": {
    "vistos": [
     "XERS",
@@ -148,7 +154,13 @@
     "TEM",
     "FIS",
     "URI",
-    "GDDY"
+    "GDDY",
+    "AKAM",
+    "APP",
+    "ENTG",
+    "ORCL",
+    "STM",
+    "CBRS"
    ],
    "perdidos": [
     "SHEL",
@@ -219,7 +231,8 @@
     "LHX",
     "ES",
     "WCN",
-    "ALKS"
+    "ALKS",
+    "PODD"
    ],
    "ultimo_scan": 1797350977.310091,
    "limitado": 0,
