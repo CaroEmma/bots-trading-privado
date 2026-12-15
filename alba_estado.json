@@ -228,7 +228,9 @@
     "MDT",
     "STZ",
     "EQIX",
-    "VKTX"
+    "VKTX",
+    "CASY",
+    "ARGX"
    ],
    "perdidos": [
     "SHEL",
@@ -307,7 +309,7 @@
     "NWGL",
     "FROG"
    ],
-   "ultimo_scan": 1797362534.074104,
+   "ultimo_scan": 1797363192.096034,
    "limitado": 0,
    "errores": 0
   }
