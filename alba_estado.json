@@ -18,12 +18,18 @@
    "DUK": "omitida: señal vieja (98 min)",
    "DEO": "omitida: señal vieja (19 min)",
    "CNQ": "omitida: señal vieja (104 min)",
-   "EXC": "omitida: señal vieja (104 min)"
+   "EXC": "omitida: señal vieja (104 min)",
+   "KMI": "omitida: señal vieja (109 min)",
+   "PM": "omitida: señal vieja (109 min)",
+   "PLD": "omitida: señal vieja (104 min)",
+   "BUD": "omitida: señal vieja (64 min)",
+   "DVN": "omitida: señal vieja (109 min)",
+   "FIS": "omitida: timemachine: R promedio simulado -0.028 no es > 0"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797352228.566754,
+  "ultimo_scan": 1797352843.502834,
   "sombra": {
    "vistos": [
     "XERS",
@@ -133,7 +139,8 @@
     "PINS",
     "CDNS",
     "WAT",
-    "TEM"
+    "TEM",
+    "FIS"
    ],
    "perdidos": [
     "SHEL",

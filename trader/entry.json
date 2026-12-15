@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "EXC",
+  "symbol": "FIS",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-15",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 43.5,
-  "level": 43.48,
+  "time": "11:40 AM",
+  "bar_start": "11:35",
+  "bar_index": 25,
+  "price": 23.16,
+  "level": 23.15,
   "interval": "5m",
   "opening_range": {
-    "high": 43.48,
-    "low": 43.11,
+    "high": 23.15,
+    "low": 22.67,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-15T16:34:33Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-15T16:44:48Z",
+  "reason": "the 11:35 bar closed above the range high"
 }
