@@ -225,7 +225,10 @@
     "AMD",
     "CPNG",
     "MDLN",
-    "MDT"
+    "MDT",
+    "STZ",
+    "EQIX",
+    "VKTX"
    ],
    "perdidos": [
     "SHEL",
@@ -301,9 +304,10 @@
     "FTI",
     "CDW",
     "VEEV",
-    "NWGL"
+    "NWGL",
+    "FROG"
    ],
-   "ultimo_scan": 1797361822.202805,
+   "ultimo_scan": 1797362534.074104,
    "limitado": 0,
    "errores": 0
   }
