@@ -85,7 +85,18 @@
     "SRE",
     "RLAY",
     "TSN",
-    "RBRK"
+    "RBRK",
+    "DT",
+    "CBOE",
+    "TWLO",
+    "ASND",
+    "ZM",
+    "QNT",
+    "TEVA",
+    "HONA",
+    "NET",
+    "NTRA",
+    "PDD"
    ],
    "perdidos": [
     "SHEL",
@@ -151,9 +162,12 @@
     "TECK",
     "WSM",
     "ERAS",
-    "HLN"
+    "HLN",
+    "CVE",
+    "LHX",
+    "ES"
    ],
-   "ultimo_scan": 1797347522.708825,
+   "ultimo_scan": 1797348223.341919,
    "limitado": 0,
    "errores": 0
   }
