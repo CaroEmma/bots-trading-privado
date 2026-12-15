@@ -114,7 +114,9 @@
     "IONQ",
     "RGTI",
     "QBTS",
-    "ABVX"
+    "ABVX",
+    "DDOG",
+    "NTAP"
    ],
    "perdidos": [
     "SHEL",
@@ -187,7 +189,7 @@
     "WCN",
     "ALKS"
    ],
-   "ultimo_scan": 1797350267.98157,
+   "ultimo_scan": 1797350977.310091,
    "limitado": 0,
    "errores": 0
   }
