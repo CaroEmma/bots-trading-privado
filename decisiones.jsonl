@@ -1654,3 +1654,9 @@
 {"fecha": "2026-12-15", "hora": "12:14", "simbolo": "IDXX", "accion": "omitir", "motivo": "señal vieja (63 min)"}
 {"fecha": "2026-12-15", "hora": "12:14", "simbolo": "GH", "accion": "omitir", "motivo": "señal vieja (98 min)"}
 {"fecha": "2026-12-15", "hora": "12:14", "simbolo": "AFRM", "accion": "omitir", "motivo": "señal vieja (68 min)"}
+{"fecha": "2026-12-15", "hora": "12:20", "simbolo": "BSP", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.007 no es > 0", "tm": {"mc_avg_R": -0.007, "p_target": 0.2442, "p_stop": 0.5981, "hist_disparos": 31, "hist_avg_R": -0.009, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 24.4 % vs stop first 59.8 %)."}}
+{"fecha": "2026-12-15", "hora": "12:20", "simbolo": "FTNT", "accion": "omitir", "motivo": "señal vieja (74 min)"}
+{"fecha": "2026-12-15", "hora": "12:20", "simbolo": "IQV", "accion": "omitir", "motivo": "señal vieja (59 min)"}
+{"fecha": "2026-12-15", "hora": "12:26", "simbolo": "NTAP", "accion": "omitir", "motivo": "señal vieja (85 min)"}
+{"fecha": "2026-12-15", "hora": "12:26", "simbolo": "SHEL", "accion": "omitir", "motivo": "señal vieja (160 min)"}
+{"fecha": "2026-12-15", "hora": "12:26", "simbolo": "QNT", "accion": "omitir", "motivo": "señal vieja (130 min)"}

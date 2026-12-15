@@ -42,12 +42,18 @@
    "ECHO": "omitida: señal vieja (137 min)",
    "IDXX": "omitida: señal vieja (63 min)",
    "GH": "omitida: señal vieja (98 min)",
-   "AFRM": "omitida: señal vieja (68 min)"
+   "AFRM": "omitida: señal vieja (68 min)",
+   "BSP": "omitida: timemachine: R promedio simulado -0.007 no es > 0",
+   "FTNT": "omitida: señal vieja (74 min)",
+   "IQV": "omitida: señal vieja (59 min)",
+   "NTAP": "omitida: señal vieja (85 min)",
+   "SHEL": "omitida: señal vieja (160 min)",
+   "QNT": "omitida: señal vieja (130 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797354865.554103,
+  "ultimo_scan": 1797355579.439313,
   "sombra": {
    "vistos": [
     "XERS",
@@ -166,7 +172,8 @@
     "ENTG",
     "ORCL",
     "STM",
-    "CBRS"
+    "CBRS",
+    "BSP"
    ],
    "perdidos": [
     "SHEL",
@@ -238,7 +245,8 @@
     "ES",
     "WCN",
     "ALKS",
-    "PODD"
+    "PODD",
+    "FTI"
    ],
    "ultimo_scan": 1797350977.310091,
    "limitado": 0,
