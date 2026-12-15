@@ -231,7 +231,8 @@
     "VKTX",
     "CASY",
     "ARGX",
-    "DLR"
+    "DLR",
+    "HUM"
    ],
    "perdidos": [
     "SHEL",
@@ -308,9 +309,11 @@
     "CDW",
     "VEEV",
     "NWGL",
-    "FROG"
+    "FROG",
+    "VYLR",
+    "SUNB"
    ],
-   "ultimo_scan": 1797363901.048398,
+   "ultimo_scan": 1797364609.946175,
    "limitado": 0,
    "errores": 0
   }
