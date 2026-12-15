@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "FANG",
+  "symbol": "HONA",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-15",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 166.79,
-  "level": 166.54,
+  "time": "10:20 AM",
+  "bar_start": "10:15",
+  "bar_index": 9,
+  "price": 164.25,
+  "level": 163.99,
   "interval": "5m",
   "opening_range": {
-    "high": 166.54,
-    "low": 164.15,
+    "high": 163.99,
+    "low": 162.11,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-15T18:04:45Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-15T18:16:20Z",
+  "reason": "the 10:15 bar closed above the range high"
 }

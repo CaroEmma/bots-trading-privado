@@ -66,12 +66,18 @@
    "LYV": "omitida: señal vieja (108 min)",
    "SU": "omitida: señal vieja (194 min)",
    "PINS": "omitida: señal vieja (99 min)",
-   "FANG": "omitida: señal vieja (194 min)"
+   "FANG": "omitida: señal vieja (194 min)",
+   "CLS": "omitida: timemachine: R promedio simulado -0.028 no es > 0",
+   "MP": "omitida: señal vieja (110 min)",
+   "APP": "omitida: señal vieja (75 min)",
+   "CPNG": "omitida: timemachine: R promedio simulado -0.028 no es > 0",
+   "PODD": "omitida: señal vieja (201 min)",
+   "HONA": "omitida: señal vieja (176 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797357659.366316,
+  "ultimo_scan": 1797358360.830774,
   "sombra": {
    "vistos": [
     "XERS",
@@ -192,7 +198,12 @@
     "STM",
     "CBRS",
     "BSP",
-    "FIX"
+    "FIX",
+    "CLS",
+    "LSCC",
+    "BSX",
+    "AMD",
+    "CPNG"
    ],
    "perdidos": [
     "SHEL",

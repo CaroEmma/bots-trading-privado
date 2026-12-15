@@ -1678,3 +1678,9 @@
 {"fecha": "2026-12-15", "hora": "13:00", "simbolo": "SU", "accion": "omitir", "motivo": "señal vieja (194 min)"}
 {"fecha": "2026-12-15", "hora": "13:00", "simbolo": "PINS", "accion": "omitir", "motivo": "señal vieja (99 min)"}
 {"fecha": "2026-12-15", "hora": "13:00", "simbolo": "FANG", "accion": "omitir", "motivo": "señal vieja (194 min)"}
+{"fecha": "2026-12-15", "hora": "13:06", "simbolo": "CLS", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.028 no es > 0", "tm": {"mc_avg_R": -0.028, "p_target": 0.0659, "p_stop": 0.3597, "hist_disparos": 27, "hist_avg_R": 0.11, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 15 % (target first 6.6 % vs stop first 36.0 %)."}}
+{"fecha": "2026-12-15", "hora": "13:06", "simbolo": "MP", "accion": "omitir", "motivo": "señal vieja (110 min)"}
+{"fecha": "2026-12-15", "hora": "13:06", "simbolo": "APP", "accion": "omitir", "motivo": "señal vieja (75 min)"}
+{"fecha": "2026-12-15", "hora": "13:12", "simbolo": "CPNG", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.028 no es > 0", "tm": {"mc_avg_R": -0.028, "p_target": 0.2004, "p_stop": 0.5529, "hist_disparos": 33, "hist_avg_R": 0.25, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 20.0 % vs stop first 55.3 %)."}}
+{"fecha": "2026-12-15", "hora": "13:12", "simbolo": "PODD", "accion": "omitir", "motivo": "señal vieja (201 min)"}
+{"fecha": "2026-12-15", "hora": "13:12", "simbolo": "HONA", "accion": "omitir", "motivo": "señal vieja (176 min)"}
