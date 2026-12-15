@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "DASH",
+  "symbol": "XERS",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "status": "triggered",
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 176.85,
-  "level": 176.52,
+  "price": 19.7,
+  "level": 19.7,
   "interval": "5m",
   "opening_range": {
-    "high": 176.52,
-    "low": 172.66,
+    "high": 19.7,
+    "low": 19.21,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-14T20:32:03Z",
+  "checked_at": "2026-12-15T14:54:32Z",
   "reason": "the 9:45 bar closed above the range high"
 }

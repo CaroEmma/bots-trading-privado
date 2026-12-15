@@ -1589,7 +1589,6 @@ DRH|Diamondrock Hospitality Company - Common Stock
 DRI|Darden Restaurants, Inc. Common Stock
 DRIO|DarioHealth Corp. - Common Stock
 DRK|DarkHorse Technologies Inc. - Common Shares
-DRMA|Dermata Therapeutics, Inc. - Common Stock
 DRS|Leonardo DRS, Inc. - Common Stock
 DRTS|Alpha Tau Medical Ltd. - Ordinary Shares
 DRUG|Bright Minds Biosciences Inc. - common stock
@@ -2127,7 +2126,6 @@ FTW|Presidio Production Company Class A Common Stock
 FUBO|FuboTV Inc. Class A Common Stock
 FUFU|BitFuFu Inc. - Class A Ordinary Shares
 FUL|H. B. Fuller Company Common Stock
-FULC|Fulcrum Therapeutics, Inc. - Common Stock
 FULT|Fulton Financial Corporation - Common Stock
 FUN|Six Flags Entertainment Corporation Common Stock New
 FUNC|First United Corporation - Common Stock
@@ -2827,7 +2825,6 @@ IZEA|IZEA Worldwide, Inc. - Common Stock
 IZM|ICZOOM Group Inc. - Class A Ordinary Shares
 J|Jacobs Solutions Inc. Common Stock
 JACK|Jack In The Box Inc. - Common Stock
-JACS|Jackson Acquisition Company II Class A Ordinary Shares
 JAGU|Jaguar Uranium Corp. Class A Common Shares
 JAGX|Jaguar Health, Inc. - Common Stock
 JAKK|JAKKS Pacific, Inc. - Common Stock
@@ -3896,7 +3893,6 @@ OGE|OGE Energy Corp Common Stock
 OGEN|Oragenics Inc. Common Stock
 OGG|Osisko Gold Group Inc. Common Shares
 OGI|Organigram Global Inc. - Common Shares
-OGN|Organon & Co. Common Stock
 OGS|ONE Gas, Inc. Common Stock
 OHAC|Oceanhawk Acquisition Corp. - Class A Ordinary Shares
 OHI|Omega Healthcare Investors, Inc. Common Stock
@@ -4841,6 +4837,7 @@ SLRC|SLR Investment Corp. - Closed End Fund
 SLS|SELLAS Life Sciences Group, Inc. - Common Stock
 SLSN|Solesence, Inc. - Common stock
 SLSR|Solaris Resources Inc. Common Shares
+SLTE|Slate Medicines, Inc. - Common Stock
 SLVM|Sylvamo Corporation Common Stock
 SLXN|Silexion Therapeutics Corp - Ordinary Shares
 SM|SM Energy Company Common Stock
@@ -4988,7 +4985,6 @@ STBA|S&T Bancorp, Inc. - Common Stock
 STC|Stewart Information Services Corporation Common Stock
 STDN|Standard Nuclear, Inc. Class A Common Stock
 STE|STERIS plc (Ireland) Ordinary Shares
-STEM|Stem, Inc. Class A Common Stock
 STEP|StepStone Group Inc. - Class A Common Stock
 STEW|SRH Total Return Fund, Inc. Common Stock
 STEX|Streamex Corp. - Common Stock

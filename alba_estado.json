@@ -1,13 +1,58 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "XERS": {
+   "orden_id": "5dc865e3-b8b0-4860-947d-395a453838f4",
+   "qty": 4,
+   "entrada": 19.74,
+   "stop": 19.45,
+   "target": 20.2,
+   "fecha": "2026-12-15",
+   "hora": "09:50",
+   "max_loss": 1.08,
+   "tm": {
+    "mc_avg_R": 0.04,
+    "p_target": 0.3069,
+    "p_stop": 0.6152,
+    "hist_disparos": 36,
+    "hist_avg_R": -0.223,
+    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 33 % (target first 30.7 % vs stop first 61.5 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-15",
-  "entradas": 0,
+  "entradas": 1,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "XERS": "COMPRADA"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1797346236.212751,
+  "sombra": {
+   "vistos": [
+    "XERS",
+    "AGI",
+    "NICE",
+    "PRI",
+    "UDR",
+    "BUD",
+    "CNQ",
+    "GFL",
+    "CCEP",
+    "HRL",
+    "BMO",
+    "DUK",
+    "PAAS",
+    "PBR.A",
+    "RNR"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }

@@ -1,0 +1,31 @@
+{
+  "created_by": "trader-budget",
+  "created_at": "2026-12-15T14:54:35Z",
+  "status": "proposed",
+  "paper": true,
+  "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
+  "source": "trader/plan.json (XERS orb 2026-12-15)",
+  "orders": [
+    {
+      "symbol": "XERS",
+      "side": "buy",
+      "qty": "4",
+      "type": "market",
+      "time_in_force": "day",
+      "order_class": "bracket",
+      "take_profit_limit_price": "20.20",
+      "stop_loss_stop_price": "19.45",
+      "why": "opening-range breakout on XERS: 4 shares, bound by your cash after the buffer (4 x 0.27 = $1.08 at the stop)",
+      "plan": {
+        "entry": 19.72,
+        "stop": 19.45,
+        "target": 20.2,
+        "risk_per_share": 0.27,
+        "max_loss": 1.08,
+        "setup": "orb",
+        "entry_time": "9:50 AM",
+        "flat_by": "15:55"
+      }
+    }
+  ]
+}

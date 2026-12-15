@@ -1617,3 +1617,4 @@
 {"fecha": "2026-12-14", "hora": "15:28", "simbolo": "LLY", "accion": "omitir", "motivo": "señal vieja (252 min)"}
 {"fecha": "2026-12-14", "hora": "15:28", "simbolo": "CPRT", "accion": "omitir", "motivo": "señal vieja (142 min)"}
 {"fecha": "2026-12-14", "hora": "15:28", "simbolo": "DASH", "accion": "omitir", "motivo": "señal vieja (342 min)"}
+{"fecha": "2026-12-15", "hora": "09:50", "simbolo": "XERS", "accion": "comprar", "motivo": "todas las skills en verde", "qty": 4, "fill": 19.74, "stop": 19.45, "target": 20.2, "tm": {"mc_avg_R": 0.04, "p_target": 0.3069, "p_stop": 0.6152, "hist_disparos": 36, "hist_avg_R": -0.223, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 33 % (target first 30.7 % vs stop first 61.5 %)."}}

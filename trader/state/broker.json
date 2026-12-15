@@ -1203,6 +1203,32 @@
       "qty": "1",
       "price": 61.6,
       "plain": "SELL 1 FER at 61.60"
+    },
+    {
+      "at": "2026-12-15T09:50-05:00",
+      "date": "2026-12-15",
+      "index": 1,
+      "fingerprint": "e33827e7496e6ba9",
+      "symbol": "XERS",
+      "side": "buy",
+      "qty": "4",
+      "kind": "entry",
+      "max_loss": 1.08,
+      "stop": 19.45,
+      "plain": "buy 4 XERS (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "5dc865e3-b8b0-4860-947d-395a453838f4",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-15T09:54:37-05:00",
+      "date": "2026-12-15",
+      "status": "filled",
+      "symbol": "XERS",
+      "side": "buy",
+      "qty": "4",
+      "price": 19.74,
+      "plain": "BUY 4 XERS at 19.74"
     }
   ]
 }
