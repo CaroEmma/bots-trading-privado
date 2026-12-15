@@ -48,12 +48,18 @@
    "IQV": "omitida: señal vieja (59 min)",
    "NTAP": "omitida: señal vieja (85 min)",
    "SHEL": "omitida: señal vieja (160 min)",
-   "QNT": "omitida: señal vieja (130 min)"
+   "QNT": "omitida: señal vieja (130 min)",
+   "TKO": "omitida: señal vieja (151 min)",
+   "LHX": "omitida: señal vieja (151 min)",
+   "CRWV": "omitida: señal vieja (81 min)",
+   "BCS": "omitida: señal vieja (166 min)",
+   "FLEX": "omitida: señal vieja (166 min)",
+   "JBL": "omitida: señal vieja (166 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797355579.439313,
+  "ultimo_scan": 1797356291.13139,
   "sombra": {
    "vistos": [
     "XERS",

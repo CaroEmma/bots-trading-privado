@@ -1660,3 +1660,9 @@
 {"fecha": "2026-12-15", "hora": "12:26", "simbolo": "NTAP", "accion": "omitir", "motivo": "señal vieja (85 min)"}
 {"fecha": "2026-12-15", "hora": "12:26", "simbolo": "SHEL", "accion": "omitir", "motivo": "señal vieja (160 min)"}
 {"fecha": "2026-12-15", "hora": "12:26", "simbolo": "QNT", "accion": "omitir", "motivo": "señal vieja (130 min)"}
+{"fecha": "2026-12-15", "hora": "12:32", "simbolo": "TKO", "accion": "omitir", "motivo": "señal vieja (151 min)"}
+{"fecha": "2026-12-15", "hora": "12:32", "simbolo": "LHX", "accion": "omitir", "motivo": "señal vieja (151 min)"}
+{"fecha": "2026-12-15", "hora": "12:32", "simbolo": "CRWV", "accion": "omitir", "motivo": "señal vieja (81 min)"}
+{"fecha": "2026-12-15", "hora": "12:38", "simbolo": "BCS", "accion": "omitir", "motivo": "señal vieja (166 min)"}
+{"fecha": "2026-12-15", "hora": "12:38", "simbolo": "FLEX", "accion": "omitir", "motivo": "señal vieja (166 min)"}
+{"fecha": "2026-12-15", "hora": "12:38", "simbolo": "JBL", "accion": "omitir", "motivo": "señal vieja (166 min)"}
