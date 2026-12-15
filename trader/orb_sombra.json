@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-15T18:23:33Z",
+  "created_at": "2026-12-15T18:35:16Z",
   "mode": "orb",
-  "as_of": "2026-12-15 13:23 ET",
+  "as_of": "2026-12-15 13:35 ET",
   "universe": 5905,
-  "scanned": 1188,
+  "scanned": 1105,
   "failed": 0,
-  "unconfirmed": 444,
+  "unconfirmed": 391,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -132,19 +132,6 @@
       "or_high": 166.54,
       "or_low": 164.15,
       "pct_over": 0.15
-    },
-    {
-      "symbol": "LYB",
-      "setups": [
-        "orb"
-      ],
-      "price": 47.2,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 47.1,
-      "or_low": 46.16,
-      "pct_over": 0.21
     },
     {
       "symbol": "MNST",
@@ -537,19 +524,6 @@
       "pct_over": 0.55
     },
     {
-      "symbol": "OXY",
-      "setups": [
-        "orb"
-      ],
-      "price": 49.0,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 48.86,
-      "or_low": 48.25,
-      "pct_over": 0.29
-    },
-    {
       "symbol": "PLD",
       "setups": [
         "orb"
@@ -743,19 +717,6 @@
       "or_high": 78.17,
       "or_low": 77.2,
       "pct_over": 0.05
-    },
-    {
-      "symbol": "LHX",
-      "setups": [
-        "orb"
-      ],
-      "price": 268.16,
-      "at": "10:05 AM",
-      "bar_start": "10:00",
-      "bar_index": 6,
-      "or_high": 267.93,
-      "or_low": 265.0,
-      "pct_over": 0.09
     },
     {
       "symbol": "RLAY",
