@@ -1265,6 +1265,16 @@
       "qty": "2",
       "price": 41.08,
       "plain": "BUY 2 MDLN at 41.08"
+    },
+    {
+      "at": "2026-12-15T15:40:33-05:00",
+      "date": "2026-12-15",
+      "status": "filled",
+      "symbol": "MDLN",
+      "side": "sell",
+      "qty": "2",
+      "price": 41.35,
+      "plain": "SELL 2 MDLN at 41.35"
     }
   ]
 }
