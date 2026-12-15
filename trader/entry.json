@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "WMB",
+  "symbol": "EXC",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-15",
   "status": "triggered",
-  "time": "10:25 AM",
-  "bar_start": "10:20",
-  "bar_index": 10,
-  "price": 70.38,
-  "level": 70.36,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 43.5,
+  "level": 43.48,
   "interval": "5m",
   "opening_range": {
-    "high": 70.36,
-    "low": 69.0,
+    "high": 43.48,
+    "low": 43.11,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-15T16:23:25Z",
-  "reason": "the 10:20 bar closed above the range high"
+  "checked_at": "2026-12-15T16:34:33Z",
+  "reason": "the 9:45 bar closed above the range high"
 }
