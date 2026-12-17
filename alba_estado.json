@@ -206,7 +206,8 @@
     "FFIV",
     "CRM",
     "NKE",
-    "STX"
+    "STX",
+    "PANW"
    ],
    "perdidos": [
     "TDY",
@@ -313,9 +314,11 @@
     "MO",
     "PNC",
     "LOW",
-    "WDAY"
+    "WDAY",
+    "ORLY",
+    "SITM"
    ],
-   "ultimo_scan": 1797537776.120568,
+   "ultimo_scan": 1797538394.752685,
    "limitado": 0,
    "errores": 0
   }
