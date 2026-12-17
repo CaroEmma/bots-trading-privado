@@ -196,7 +196,8 @@
     "SNDK",
     "MLM",
     "ROST",
-    "HD"
+    "HD",
+    "NFLX"
    ],
    "perdidos": [
     "TDY",
@@ -290,7 +291,7 @@
     "MDB",
     "ELV"
    ],
-   "ultimo_scan": 1797529094.056774,
+   "ultimo_scan": 1797529713.963911,
    "limitado": 0,
    "errores": 0
   }
