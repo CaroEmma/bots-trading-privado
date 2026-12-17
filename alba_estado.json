@@ -306,9 +306,12 @@
     "KKR",
     "RDDT",
     "WELL",
-    "EQT"
+    "EQT",
+    "ETR",
+    "APD",
+    "CHTR"
    ],
-   "ultimo_scan": 1797534704.511368,
+   "ultimo_scan": 1797535316.542237,
    "limitado": 0,
    "errores": 0
   }

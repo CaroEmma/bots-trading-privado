@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-17T19:11:44Z",
+  "created_at": "2026-12-17T19:21:56Z",
   "mode": "orb",
-  "as_of": "2026-12-17 14:11 ET",
+  "as_of": "2026-12-17 14:21 ET",
   "universe": 5906,
-  "scanned": 986,
+  "scanned": 949,
   "failed": 0,
-  "unconfirmed": 707,
+  "unconfirmed": 672,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -225,6 +225,19 @@
       "pct_over": 0.29
     },
     {
+      "symbol": "ETR",
+      "setups": [
+        "orb"
+      ],
+      "price": 102.54,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 102.4,
+      "or_low": 101.08,
+      "pct_over": 0.14
+    },
+    {
       "symbol": "FN",
       "setups": [
         "orb"
@@ -275,6 +288,19 @@
       "or_high": 809.98,
       "or_low": 804.06,
       "pct_over": 0.06
+    },
+    {
+      "symbol": "HOOD",
+      "setups": [
+        "orb"
+      ],
+      "price": 68.6,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 68.28,
+      "or_low": 67.02,
+      "pct_over": 0.46
     },
     {
       "symbol": "HPE",
@@ -600,19 +626,6 @@
       "or_high": 558.12,
       "or_low": 555.01,
       "pct_over": 0.2
-    },
-    {
-      "symbol": "CARR",
-      "setups": [
-        "orb"
-      ],
-      "price": 49.44,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 49.38,
-      "or_low": 48.95,
-      "pct_over": 0.12
     },
     {
       "symbol": "CBRS",
@@ -1044,19 +1057,6 @@
       "pct_over": 0.01
     },
     {
-      "symbol": "KKR",
-      "setups": [
-        "orb"
-      ],
-      "price": 88.14,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 88.07,
-      "or_low": 86.74,
-      "pct_over": 0.08
-    },
-    {
       "symbol": "LITE",
       "setups": [
         "orb"
@@ -1302,6 +1302,19 @@
       "or_high": 327.33,
       "or_low": 324.96,
       "pct_over": 0.01
+    },
+    {
+      "symbol": "APD",
+      "setups": [
+        "orb"
+      ],
+      "price": 284.58,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 284.45,
+      "or_low": 282.14,
+      "pct_over": 0.05
     },
     {
       "symbol": "ETN",
@@ -2186,6 +2199,19 @@
       "or_high": 327.76,
       "or_low": 323.23,
       "pct_over": 0.01
+    },
+    {
+      "symbol": "CHTR",
+      "setups": [
+        "orb"
+      ],
+      "price": 173.62,
+      "at": "12:45 PM",
+      "bar_start": "12:40",
+      "bar_index": 38,
+      "or_high": 173.35,
+      "or_low": 169.53,
+      "pct_over": 0.16
     },
     {
       "symbol": "NFLX",
