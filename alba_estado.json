@@ -193,7 +193,8 @@
     "PM",
     "ABT",
     "ABBV",
-    "SNDK"
+    "SNDK",
+    "MLM"
    ],
    "perdidos": [
     "TDY",
@@ -284,7 +285,7 @@
     "HON",
     "AZN"
    ],
-   "ultimo_scan": 1797527230.067669,
+   "ultimo_scan": 1797527855.117401,
    "limitado": 0,
    "errores": 0
   }
