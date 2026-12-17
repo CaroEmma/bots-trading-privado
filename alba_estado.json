@@ -179,7 +179,10 @@
     "WDC",
     "LEN",
     "CRWV",
-    "BKNG"
+    "BKNG",
+    "TER",
+    "FCX",
+    "SYK"
    ],
    "perdidos": [
     "TDY",
@@ -269,7 +272,7 @@
     "TRMB",
     "HON"
    ],
-   "ultimo_scan": 1797524116.27846,
+   "ultimo_scan": 1797524745.060887,
    "limitado": 0,
    "errores": 0
   }
