@@ -197,7 +197,10 @@
     "MLM",
     "ROST",
     "HD",
-    "NFLX"
+    "NFLX",
+    "ADBE",
+    "ANT",
+    "SHW"
    ],
    "perdidos": [
     "TDY",
@@ -289,9 +292,10 @@
     "AZN",
     "AXON",
     "MDB",
-    "ELV"
+    "ELV",
+    "HWM"
    ],
-   "ultimo_scan": 1797529713.963911,
+   "ultimo_scan": 1797530336.293432,
    "limitado": 0,
    "errores": 0
   }
