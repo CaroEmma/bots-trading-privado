@@ -1301,6 +1301,16 @@
       "qty": "1",
       "price": 47.13,
       "plain": "BUY 1 U at 47.13"
+    },
+    {
+      "at": "2026-12-17T15:40:10-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "U",
+      "side": "sell",
+      "qty": "1",
+      "price": 47.38,
+      "plain": "SELL 1 U at 47.38"
     }
   ]
 }

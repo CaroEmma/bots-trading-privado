@@ -1,5 +1,5 @@
 {
-  "cash": 544.52,
+  "cash": 591.9,
   "positions": [
     {
       "ticker": "SO",
@@ -22,18 +22,6 @@
           "date": "2026-11-27",
           "shares": 2.0,
           "cost": 669.37
-        }
-      ]
-    },
-    {
-      "ticker": "U",
-      "shares": 1.0,
-      "lots": [
-        {
-          "id": "U-1",
-          "date": "2026-12-17",
-          "shares": 1.0,
-          "cost": 47.13
         }
       ]
     }
