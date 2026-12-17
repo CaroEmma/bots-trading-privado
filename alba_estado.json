@@ -185,7 +185,10 @@
     "SYK",
     "IBM",
     "AMAT",
-    "ARGX"
+    "ARGX",
+    "FTNT",
+    "PEP",
+    "ISRG"
    ],
    "perdidos": [
     "TDY",
@@ -276,7 +279,7 @@
     "HON",
     "AZN"
    ],
-   "ultimo_scan": 1797525364.879,
+   "ultimo_scan": 1797525984.648893,
    "limitado": 0,
    "errores": 0
   }
