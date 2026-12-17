@@ -182,7 +182,10 @@
     "BKNG",
     "TER",
     "FCX",
-    "SYK"
+    "SYK",
+    "IBM",
+    "AMAT",
+    "ARGX"
    ],
    "perdidos": [
     "TDY",
@@ -270,9 +273,10 @@
     "ZTS",
     "HLT",
     "TRMB",
-    "HON"
+    "HON",
+    "AZN"
    ],
-   "ultimo_scan": 1797524745.060887,
+   "ultimo_scan": 1797525364.879,
    "limitado": 0,
    "errores": 0
   }
