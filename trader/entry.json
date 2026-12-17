@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SBUX",
+  "symbol": "ICE",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-17",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 102.29,
-  "level": 102.27,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 174.22,
+  "level": 174.17,
   "interval": "5m",
   "opening_range": {
-    "high": 102.27,
-    "low": 100.11,
+    "high": 174.17,
+    "low": 172.62,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-17T15:36:37Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-17T15:47:07Z",
+  "reason": "the 10:05 bar closed above the range high"
 }

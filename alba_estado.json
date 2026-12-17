@@ -32,12 +32,18 @@
    "NEM": "omitida: señal vieja (31 min)",
    "MSFT": "omitida: timemachine: R promedio simulado -0.233 no es > 0",
    "GEV": "omitida: señal vieja (31 min)",
-   "SBUX": "omitida: señal vieja (31 min)"
+   "SBUX": "omitida: señal vieja (31 min)",
+   "MCD": "omitida: timemachine: R promedio simulado -0.008 no es > 0",
+   "SHEL": "omitida: señal vieja (26 min)",
+   "ADI": "omitida: señal vieja (51 min)",
+   "AXP": "omitida: señal vieja (52 min)",
+   "MA": "omitida: señal vieja (47 min)",
+   "ICE": "omitida: señal vieja (37 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797521609.269675,
+  "ultimo_scan": 1797522237.568153,
   "sombra": {
    "vistos": [
     "UNH",
@@ -133,7 +139,13 @@
     "MSFT",
     "BP",
     "BAC",
-    "BMY"
+    "BMY",
+    "MCD",
+    "COR",
+    "INTU",
+    "EOG",
+    "VZ",
+    "TRV"
    ],
    "perdidos": [
     "TDY",
@@ -218,7 +230,10 @@
     "CCI",
     "CPAY",
     "LYB",
-    "ZTS"
+    "ZTS",
+    "HLT",
+    "TRMB",
+    "HON"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
