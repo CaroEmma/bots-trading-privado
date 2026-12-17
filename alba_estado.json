@@ -188,7 +188,11 @@
     "ARGX",
     "FTNT",
     "PEP",
-    "ISRG"
+    "ISRG",
+    "NOW",
+    "PM",
+    "ABT",
+    "ABBV"
    ],
    "perdidos": [
     "TDY",
@@ -279,7 +283,7 @@
     "HON",
     "AZN"
    ],
-   "ultimo_scan": 1797525984.648893,
+   "ultimo_scan": 1797526604.989771,
    "limitado": 0,
    "errores": 0
   }
