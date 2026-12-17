@@ -207,7 +207,8 @@
     "CRM",
     "NKE",
     "STX",
-    "PANW"
+    "PANW",
+    "TMO"
    ],
    "perdidos": [
     "TDY",
@@ -318,9 +319,10 @@
     "ORLY",
     "SITM",
     "ODFL",
-    "FRVO"
+    "FRVO",
+    "HCA"
    ],
-   "ultimo_scan": 1797539015.512874,
+   "ultimo_scan": 1797539327.1927,
    "limitado": 0,
    "errores": 0
   }

@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-17T20:23:35Z",
+  "created_at": "2026-12-17T20:28:47Z",
   "mode": "orb",
-  "as_of": "2026-12-17 15:23 ET",
+  "as_of": "2026-12-17 15:28 ET",
   "universe": 5906,
-  "scanned": 853,
+  "scanned": 840,
   "failed": 0,
-  "unconfirmed": 588,
+  "unconfirmed": 576,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -1434,19 +1434,6 @@
       "pct_over": 0.13
     },
     {
-      "symbol": "FRVO",
-      "setups": [
-        "orb"
-      ],
-      "price": 17.96,
-      "at": "10:10 AM",
-      "bar_start": "10:05",
-      "bar_index": 7,
-      "or_high": 17.87,
-      "or_low": 16.95,
-      "pct_over": 0.5
-    },
-    {
       "symbol": "HON",
       "setups": [
         "orb"
@@ -1668,19 +1655,6 @@
       "pct_over": 0.06
     },
     {
-      "symbol": "HUM",
-      "setups": [
-        "orb"
-      ],
-      "price": 431.28,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 429.7,
-      "or_low": 418.32,
-      "pct_over": 0.37
-    },
-    {
       "symbol": "SNPS",
       "setups": [
         "orb"
@@ -1718,6 +1692,19 @@
       "or_high": 53.71,
       "or_low": 53.06,
       "pct_over": 0.26
+    },
+    {
+      "symbol": "HCA",
+      "setups": [
+        "orb"
+      ],
+      "price": 479.15,
+      "at": "10:30 AM",
+      "bar_start": "10:25",
+      "bar_index": 11,
+      "or_high": 478.95,
+      "or_low": 472.95,
+      "pct_over": 0.04
     },
     {
       "symbol": "MSFT",
@@ -2136,6 +2123,19 @@
       "pct_over": 0.14
     },
     {
+      "symbol": "MLM",
+      "setups": [
+        "orb"
+      ],
+      "price": 541.77,
+      "at": "12:10 PM",
+      "bar_start": "12:05",
+      "bar_index": 31,
+      "or_high": 541.45,
+      "or_low": 535.63,
+      "pct_over": 0.06
+    },
+    {
       "symbol": "ROST",
       "setups": [
         "orb"
@@ -2342,6 +2342,19 @@
       "or_high": 463.59,
       "or_low": 451.73,
       "pct_over": 0.05
+    },
+    {
+      "symbol": "TMO",
+      "setups": [
+        "orb"
+      ],
+      "price": 711.88,
+      "at": "3:25 PM",
+      "bar_start": "15:20",
+      "bar_index": 70,
+      "or_high": 711.23,
+      "or_low": 701.02,
+      "pct_over": 0.09
     }
   ]
 }
