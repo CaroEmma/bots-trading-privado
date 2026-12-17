@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-17T19:21:56Z",
+  "created_at": "2026-12-17T19:32:11Z",
   "mode": "orb",
-  "as_of": "2026-12-17 14:21 ET",
+  "as_of": "2026-12-17 14:32 ET",
   "universe": 5906,
-  "scanned": 949,
+  "scanned": 926,
   "failed": 0,
-  "unconfirmed": 672,
+  "unconfirmed": 651,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -106,19 +106,6 @@
       "or_high": 374.73,
       "or_low": 368.0,
       "pct_over": 0.56
-    },
-    {
-      "symbol": "BMNR",
-      "setups": [
-        "orb"
-      ],
-      "price": 11.7,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 11.63,
-      "or_low": 11.33,
-      "pct_over": 0.6
     },
     {
       "symbol": "COIN",
@@ -301,19 +288,6 @@
       "or_high": 68.28,
       "or_low": 67.02,
       "pct_over": 0.46
-    },
-    {
-      "symbol": "HPE",
-      "setups": [
-        "orb"
-      ],
-      "price": 46.63,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 46.58,
-      "or_low": 45.69,
-      "pct_over": 0.11
     },
     {
       "symbol": "HWM",
@@ -1055,6 +1029,19 @@
       "or_high": 295.9,
       "or_low": 294.4,
       "pct_over": 0.01
+    },
+    {
+      "symbol": "KKR",
+      "setups": [
+        "orb"
+      ],
+      "price": 88.14,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 88.07,
+      "or_low": 86.74,
+      "pct_over": 0.08
     },
     {
       "symbol": "LITE",
@@ -1939,19 +1926,6 @@
       "or_high": 252.75,
       "or_low": 242.8,
       "pct_over": 0.1
-    },
-    {
-      "symbol": "RDDT",
-      "setups": [
-        "orb"
-      ],
-      "price": 100.5,
-      "at": "10:50 AM",
-      "bar_start": "10:45",
-      "bar_index": 15,
-      "or_high": 100.17,
-      "or_low": 98.18,
-      "pct_over": 0.33
     },
     {
       "symbol": "WDC",
