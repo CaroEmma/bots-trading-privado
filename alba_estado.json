@@ -200,7 +200,10 @@
     "NFLX",
     "ADBE",
     "ANT",
-    "SHW"
+    "SHW",
+    "LRCX",
+    "CTAS",
+    "FFIV"
    ],
    "perdidos": [
     "TDY",
@@ -295,7 +298,7 @@
     "ELV",
     "HWM"
    ],
-   "ultimo_scan": 1797530336.293432,
+   "ultimo_scan": 1797530960.991904,
    "limitado": 0,
    "errores": 0
   }
