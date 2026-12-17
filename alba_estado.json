@@ -203,7 +203,10 @@
     "SHW",
     "LRCX",
     "CTAS",
-    "FFIV"
+    "FFIV",
+    "CRM",
+    "NKE",
+    "STX"
    ],
    "perdidos": [
     "TDY",
@@ -297,9 +300,10 @@
     "MDB",
     "ELV",
     "HWM",
-    "RVMD"
+    "RVMD",
+    "BX"
    ],
-   "ultimo_scan": 1797531586.433948,
+   "ultimo_scan": 1797532207.703219,
    "limitado": 0,
    "errores": 0
   }
