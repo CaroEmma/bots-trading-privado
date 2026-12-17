@@ -20,12 +20,18 @@
    "AAPL": "omitida: timemachine: R promedio simulado -0.222 no es > 0",
    "ETN": "omitida: timemachine: R promedio simulado -0.25 no es > 0",
    "NXPI": "omitida: budget: No order: one share of NXPI costs $267.95, more than your cash limit (cash $591.65 in trader/portfolio.json minus the $500 buffer = $91.65 / 267.95). No order.",
-   "ASML": "omitida: señal vieja (25 min)"
+   "ASML": "omitida: señal vieja (25 min)",
+   "PH": "omitida: timemachine: R promedio simulado -0.077 no es > 0",
+   "CSCO": "omitida: señal vieja (30 min)",
+   "PLD": "omitida: señal vieja (30 min)",
+   "STT": "omitida: señal vieja (36 min)",
+   "LMT": "omitida: señal vieja (31 min)",
+   "AMT": "omitida: señal vieja (26 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797520343.417729,
+  "ultimo_scan": 1797520987.666427,
   "sombra": {
    "vistos": [
     "UNH",
@@ -102,7 +108,20 @@
     "SHOP",
     "ON",
     "MRNA",
-    "RIOT"
+    "RIOT",
+    "PH",
+    "SHEL",
+    "MDLZ",
+    "COST",
+    "KLAC",
+    "MU",
+    "QCOM",
+    "RBLX",
+    "MTZ",
+    "TEM",
+    "FLEX",
+    "SNPS",
+    "HUM"
    ],
    "perdidos": [
     "TDY",
@@ -181,7 +200,10 @@
     "KMX",
     "ALAB",
     "CIFR",
-    "ONTO"
+    "ONTO",
+    "APO",
+    "CARR",
+    "CCI"
    ],
    "ultimo_scan": 0,
    "limitado": 0,
