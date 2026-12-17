@@ -1718,3 +1718,4 @@
 {"fecha": "2026-12-17", "hora": "10:43", "simbolo": "AXP", "accion": "omitir", "motivo": "señal vieja (52 min)"}
 {"fecha": "2026-12-17", "hora": "10:43", "simbolo": "MA", "accion": "omitir", "motivo": "señal vieja (47 min)"}
 {"fecha": "2026-12-17", "hora": "10:43", "simbolo": "ICE", "accion": "omitir", "motivo": "señal vieja (37 min)"}
+{"fecha": "2026-12-17", "hora": "10:49", "simbolo": "U", "accion": "comprar", "motivo": "todas las skills en verde", "qty": 1, "fill": 47.13, "stop": 46.19, "target": 48.17, "tm": {"mc_avg_R": 0.039, "p_target": 0.216, "p_stop": 0.5116, "hist_disparos": 30, "hist_avg_R": 0.014, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 21.6 % vs stop first 51.2 %)."}}

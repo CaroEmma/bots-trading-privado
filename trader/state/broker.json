@@ -1275,6 +1275,32 @@
       "qty": "2",
       "price": 41.35,
       "plain": "SELL 2 MDLN at 41.35"
+    },
+    {
+      "at": "2026-12-17T10:49-05:00",
+      "date": "2026-12-17",
+      "index": 1,
+      "fingerprint": "5c7904963eecebf3",
+      "symbol": "U",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.93,
+      "stop": 46.19,
+      "plain": "buy 1 U (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "12abf25d-a8d8-426e-bf20-dade0c79f9fb",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-17T10:52:21-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "U",
+      "side": "buy",
+      "qty": "1",
+      "price": 47.13,
+      "plain": "BUY 1 U at 47.13"
     }
   ]
 }

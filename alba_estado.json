@@ -1,8 +1,27 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "U": {
+   "orden_id": "12abf25d-a8d8-426e-bf20-dade0c79f9fb",
+   "qty": 1,
+   "entrada": 47.13,
+   "stop": 46.19,
+   "target": 48.17,
+   "fecha": "2026-12-17",
+   "hora": "10:49",
+   "max_loss": 0.93,
+   "tm": {
+    "mc_avg_R": 0.039,
+    "p_target": 0.216,
+    "p_stop": 0.5116,
+    "hist_disparos": 30,
+    "hist_avg_R": 0.014,
+    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 21.6 % vs stop first 51.2 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-17",
-  "entradas": 0,
+  "entradas": 1,
   "pnl": 0.0,
   "r": 0.0,
   "evaluados": {
@@ -38,12 +57,13 @@
    "ADI": "omitida: señal vieja (51 min)",
    "AXP": "omitida: señal vieja (52 min)",
    "MA": "omitida: señal vieja (47 min)",
-   "ICE": "omitida: señal vieja (37 min)"
+   "ICE": "omitida: señal vieja (37 min)",
+   "U": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797522237.568153,
+  "ultimo_scan": 1797522551.504341,
   "sombra": {
    "vistos": [
     "UNH",
@@ -145,7 +165,17 @@
     "INTU",
     "EOG",
     "VZ",
-    "TRV"
+    "TRV",
+    "U",
+    "IREN",
+    "CVS",
+    "CMCSA",
+    "CI",
+    "WOLF",
+    "NUE",
+    "AXTI",
+    "AAOI",
+    "DELL"
    ],
    "perdidos": [
     "TDY",
@@ -235,7 +265,7 @@
     "TRMB",
     "HON"
    ],
-   "ultimo_scan": 0,
+   "ultimo_scan": 1797522868.785888,
    "limitado": 0,
    "errores": 0
   }

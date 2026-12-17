@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ICE",
+  "symbol": "U",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-17",
   "status": "triggered",
-  "time": "10:10 AM",
-  "bar_start": "10:05",
-  "bar_index": 7,
-  "price": 174.22,
-  "level": 174.17,
+  "time": "10:45 AM",
+  "bar_start": "10:40",
+  "bar_index": 14,
+  "price": 46.85,
+  "level": 46.84,
   "interval": "5m",
   "opening_range": {
-    "high": 174.17,
-    "low": 172.62,
+    "high": 46.84,
+    "low": 45.54,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-17T15:47:07Z",
-  "reason": "the 10:05 bar closed above the range high"
+  "checked_at": "2026-12-17T15:52:19Z",
+  "reason": "the 10:40 bar closed above the range high"
 }
