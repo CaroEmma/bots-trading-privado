@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-17T17:17:35Z",
+  "created_at": "2026-12-17T17:27:54Z",
   "mode": "orb",
-  "as_of": "2026-12-17 12:17 ET",
+  "as_of": "2026-12-17 12:27 ET",
   "universe": 5906,
-  "scanned": 1386,
+  "scanned": 1320,
   "failed": 0,
-  "unconfirmed": 1048,
+  "unconfirmed": 992,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -589,6 +589,19 @@
       "pct_over": 0.7
     },
     {
+      "symbol": "AXON",
+      "setups": [
+        "orb"
+      ],
+      "price": 397.99,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 395.91,
+      "or_low": 385.06,
+      "pct_over": 0.53
+    },
+    {
       "symbol": "AXP",
       "setups": [
         "orb"
@@ -953,6 +966,19 @@
       "pct_over": 0.41
     },
     {
+      "symbol": "DAL",
+      "setups": [
+        "orb"
+      ],
+      "price": 79.4,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 79.37,
+      "or_low": 78.74,
+      "pct_over": 0.04
+    },
+    {
       "symbol": "DE",
       "setups": [
         "orb"
@@ -1016,19 +1042,6 @@
       "or_high": 295.9,
       "or_low": 294.4,
       "pct_over": 0.01
-    },
-    {
-      "symbol": "KMX",
-      "setups": [
-        "orb"
-      ],
-      "price": 55.56,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 54.92,
-      "or_low": 51.11,
-      "pct_over": 1.17
     },
     {
       "symbol": "LITE",
@@ -1185,6 +1198,19 @@
       "or_high": 132.75,
       "or_low": 130.98,
       "pct_over": 0.14
+    },
+    {
+      "symbol": "SLB",
+      "setups": [
+        "orb"
+      ],
+      "price": 42.85,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 42.83,
+      "or_low": 42.18,
+      "pct_over": 0.05
     },
     {
       "symbol": "TFC",
@@ -1928,19 +1954,6 @@
       "pct_over": 0.32
     },
     {
-      "symbol": "AXTI",
-      "setups": [
-        "orb"
-      ],
-      "price": 38.39,
-      "at": "10:50 AM",
-      "bar_start": "10:45",
-      "bar_index": 15,
-      "or_high": 38.33,
-      "or_low": 37.17,
-      "pct_over": 0.16
-    },
-    {
       "symbol": "DELL",
       "setups": [
         "orb"
@@ -2147,19 +2160,6 @@
       "or_high": 77.84,
       "or_low": 76.69,
       "pct_over": 0.03
-    },
-    {
-      "symbol": "PM",
-      "setups": [
-        "orb"
-      ],
-      "price": 178.82,
-      "at": "11:50 AM",
-      "bar_start": "11:45",
-      "bar_index": 27,
-      "or_high": 178.75,
-      "or_low": 176.16,
-      "pct_over": 0.04
     },
     {
       "symbol": "ABBV",
