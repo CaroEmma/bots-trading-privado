@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15T18:22:27Z",
+  "as_of": "2026-12-17T14:59:16Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -37,7 +37,7 @@
     "SNPS": 445.195,
     "MSCI": 643.32,
     "CP": 94.65,
-    "CDNS": 310.01,
+    "CDNS": 318.885,
     "DIS": 132.645,
     "IBM": 246.175,
     "HD": 353.85,
@@ -107,7 +107,8 @@
     "SBUX": 103.97,
     "XERS": 19.72,
     "URI": 1038.135,
-    "MDLN": 41.08
+    "MDLN": 41.08,
+    "RBRK": 115.305
   },
   "detail": {
     "SPCX": {
@@ -315,10 +316,10 @@
       "fetched": "2026-12-01T15:04:52Z"
     },
     "CDNS": {
-      "prev_close": 306.92,
-      "time": "2026-12-01T15:09:48Z",
+      "prev_close": 307.23,
+      "time": "2026-12-17T14:59:07Z",
       "source": "yahoo",
-      "fetched": "2026-12-01T15:10:02Z"
+      "fetched": "2026-12-17T14:59:16Z"
     },
     "DIS": {
       "prev_close": 133.17,
@@ -739,6 +740,12 @@
       "time": "2026-12-15T18:22:26Z",
       "source": "yahoo",
       "fetched": "2026-12-15T18:22:27Z"
+    },
+    "RBRK": {
+      "prev_close": 113.43,
+      "time": "2026-12-17T14:59:05Z",
+      "source": "yahoo",
+      "fetched": "2026-12-17T14:59:15Z"
     }
   }
 }
