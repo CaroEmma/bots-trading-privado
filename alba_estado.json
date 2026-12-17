@@ -194,7 +194,9 @@
     "ABT",
     "ABBV",
     "SNDK",
-    "MLM"
+    "MLM",
+    "ROST",
+    "HD"
    ],
    "perdidos": [
     "TDY",
@@ -284,9 +286,11 @@
     "TRMB",
     "HON",
     "AZN",
-    "AXON"
+    "AXON",
+    "MDB",
+    "ELV"
    ],
-   "ultimo_scan": 1797528474.165006,
+   "ultimo_scan": 1797529094.056774,
    "limitado": 0,
    "errores": 0
   }
