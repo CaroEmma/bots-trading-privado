@@ -2979,7 +2979,6 @@ KPET|KPET Ultra Paceline Corporation Class A Ordinary Shares
 KPLT|Katapult Holdings, Inc. - Common Stock
 KPRX|Kiora Pharmaceuticals, Inc. - Common Stock
 KR|Kroger Company (The) Common Stock
-KRAQ|KRAKacquisition Corp - Class A Ordinary Shares
 KRC|Kilroy Realty Corporation Common Stock
 KREF|KKR Real Estate Finance Trust Inc. Common Stock
 KRG|Kite Realty Group Trust Common Stock
@@ -3117,6 +3116,7 @@ LINE|Lineage, Inc. - Common Stock
 LINK|Interlink Electronics, Inc. - Common Stock
 LION|Lionsgate Studios Corp Common Shares
 LIQT|LiqTech International, Inc. - Common Stock
+LIS|LIS Technologies Inc. - Common Stock
 LITB|LightInTheBox Holding Co., Ltd. American Depositary Shares, each representing twelve ordinary shares
 LITE|Lumentum Holdings Inc. - Common Stock
 LITS|Lite Strategy, Inc. - Common Stock
@@ -3766,6 +3766,7 @@ NSSC|NAPCO Security Technologies, Inc. - Common Stock
 NSTR|NorthStar Earth & Space Enterprises, Inc. Common Shares
 NSYS|Nortech Systems Incorporated - Common Stock
 NTAP|NetApp, Inc. - Common Stock
+NTAQ|KRAKacquisition Corp - Class A Ordinary Shares
 NTB|Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares
 NTCL|NETCLASS TECHNOLOGY INC - Class A Ordinary Shares
 NTCT|NetScout Systems, Inc. - Common Stock
@@ -5075,7 +5076,7 @@ SYNA|Synaptics Incorporated - Common Stock
 SYNX|Silynxcom Ltd. Ordinary Shares
 SYPR|Sypris Solutions, Inc. - Common Stock
 SYRE|Spyre Therapeutics, Inc. - Common Stock
-SYY|Sysco Corporation Common Stock
+SYY|Sysco Holdings Corporation Common Stock
 SZZL|Sizzle Acquisition Corp. II - Class A ordinary shares
 T|AT&T Inc.
 TAC|TransAlta Corporation Ordinary Shares

@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "UNH": "omitida: timemachine: R promedio simulado -0.094 no es > 0",
+   "APH": "omitida: timemachine: R promedio simulado -0.168 no es > 0",
+   "COIN": "omitida: timemachine: R promedio simulado -0.221 no es > 0"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1797519042.252623,
+  "sombra": {
+   "vistos": [
+    "UNH",
+    "APH",
+    "COIN",
+    "RBRK",
+    "ASML",
+    "CPRT",
+    "CSCO",
+    "O",
+    "PGR",
+    "PLD",
+    "VST",
+    "ADI",
+    "BILI",
+    "STT",
+    "ADP"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }
