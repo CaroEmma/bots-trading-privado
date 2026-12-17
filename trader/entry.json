@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "AMT",
+  "symbol": "SBUX",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-17",
   "status": "triggered",
-  "time": "10:00 AM",
-  "bar_start": "09:55",
-  "bar_index": 5,
-  "price": 195.9,
-  "level": 195.86,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 102.29,
+  "level": 102.27,
   "interval": "5m",
   "opening_range": {
-    "high": 195.86,
-    "low": 193.31,
+    "high": 102.27,
+    "low": 100.11,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-17T15:26:14Z",
-  "reason": "the 9:55 bar closed above the range high"
+  "checked_at": "2026-12-17T15:36:37Z",
+  "reason": "the 10:00 bar closed above the range high"
 }
