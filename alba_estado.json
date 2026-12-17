@@ -175,7 +175,11 @@
     "NUE",
     "AXTI",
     "AAOI",
-    "DELL"
+    "DELL",
+    "WDC",
+    "LEN",
+    "CRWV",
+    "BKNG"
    ],
    "perdidos": [
     "TDY",
@@ -265,7 +269,7 @@
     "TRMB",
     "HON"
    ],
-   "ultimo_scan": 1797523492.481694,
+   "ultimo_scan": 1797524116.27846,
    "limitado": 0,
    "errores": 0
   }
