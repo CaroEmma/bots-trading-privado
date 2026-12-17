@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-17T19:52:41Z",
+  "created_at": "2026-12-17T20:02:56Z",
   "mode": "orb",
-  "as_of": "2026-12-17 14:52 ET",
+  "as_of": "2026-12-17 15:02 ET",
   "universe": 5906,
-  "scanned": 899,
+  "scanned": 884,
   "failed": 0,
-  "unconfirmed": 627,
+  "unconfirmed": 616,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -704,19 +704,6 @@
       "or_high": 45.87,
       "or_low": 45.33,
       "pct_over": 0.16
-    },
-    {
-      "symbol": "LMT",
-      "setups": [
-        "orb"
-      ],
-      "price": 578.73,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 578.64,
-      "or_low": 573.01,
-      "pct_over": 0.02
     },
     {
       "symbol": "MAR",
@@ -1564,19 +1551,6 @@
       "pct_over": 0.11
     },
     {
-      "symbol": "WMT",
-      "setups": [
-        "orb"
-      ],
-      "price": 119.1,
-      "at": "10:10 AM",
-      "bar_start": "10:05",
-      "bar_index": 7,
-      "or_high": 118.99,
-      "or_low": 118.28,
-      "pct_over": 0.09
-    },
-    {
       "symbol": "AZN",
       "setups": [
         "orb"
@@ -2019,6 +1993,19 @@
       "pct_over": 0.09
     },
     {
+      "symbol": "WDAY",
+      "setups": [
+        "orb"
+      ],
+      "price": 160.74,
+      "at": "11:20 AM",
+      "bar_start": "11:15",
+      "bar_index": 21,
+      "or_high": 160.4,
+      "or_low": 157.85,
+      "pct_over": 0.21
+    },
+    {
       "symbol": "MO",
       "setups": [
         "orb"
@@ -2302,6 +2289,19 @@
       "bar_index": 46,
       "or_high": 158.35,
       "or_low": 155.82,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "LOW",
+      "setups": [
+        "orb"
+      ],
+      "price": 215.12,
+      "at": "1:30 PM",
+      "bar_start": "13:25",
+      "bar_index": 47,
+      "or_high": 215.1,
+      "or_low": 212.49,
       "pct_over": 0.01
     },
     {

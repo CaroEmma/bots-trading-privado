@@ -311,9 +311,11 @@
     "APD",
     "CHTR",
     "MO",
-    "PNC"
+    "PNC",
+    "LOW",
+    "WDAY"
    ],
-   "ultimo_scan": 1797537160.735458,
+   "ultimo_scan": 1797537776.120568,
    "limitado": 0,
    "errores": 0
   }
