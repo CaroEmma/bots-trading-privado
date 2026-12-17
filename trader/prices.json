@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T14:59:16Z",
+  "as_of": "2026-12-17T15:15:35Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -63,7 +63,7 @@
     "PEP": 143.025,
     "SPOT": 631.705,
     "CSCO": 118.745,
-    "NXPI": 267.99,
+    "NXPI": 267.95,
     "CRDO": 112.43,
     "CAH": 267.41,
     "ADBE": 224.935,
@@ -472,10 +472,10 @@
       "fetched": "2026-12-09T15:50:08Z"
     },
     "NXPI": {
-      "prev_close": 270.27,
-      "time": "2026-12-02T17:43:28Z",
+      "prev_close": 252.66,
+      "time": "2026-12-17T15:15:33Z",
       "source": "yahoo",
-      "fetched": "2026-12-02T17:44:23Z"
+      "fetched": "2026-12-17T15:15:35Z"
     },
     "CRDO": {
       "prev_close": 117.02,
