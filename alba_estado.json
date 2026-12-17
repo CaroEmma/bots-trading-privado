@@ -316,9 +316,11 @@
     "LOW",
     "WDAY",
     "ORLY",
-    "SITM"
+    "SITM",
+    "ODFL",
+    "FRVO"
    ],
-   "ultimo_scan": 1797538394.752685,
+   "ultimo_scan": 1797539015.512874,
    "limitado": 0,
    "errores": 0
   }
