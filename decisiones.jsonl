@@ -1795,3 +1795,9 @@
 {"fecha": "2026-12-18", "hora": "14:55", "simbolo": "PDD", "accion": "omitir", "motivo": "señal vieja (300 min)"}
 {"fecha": "2026-12-18", "hora": "14:55", "simbolo": "HBAN", "accion": "omitir", "motivo": "señal vieja (295 min)"}
 {"fecha": "2026-12-18", "hora": "14:55", "simbolo": "ADP", "accion": "omitir", "motivo": "señal vieja (290 min)"}
+{"fecha": "2026-12-18", "hora": "15:01", "simbolo": "META", "accion": "omitir", "motivo": "señal vieja (280 min)"}
+{"fecha": "2026-12-18", "hora": "15:01", "simbolo": "ASML", "accion": "omitir", "motivo": "señal vieja (255 min)"}
+{"fecha": "2026-12-18", "hora": "15:01", "simbolo": "GEV", "accion": "omitir", "motivo": "señal vieja (200 min)"}
+{"fecha": "2026-12-18", "hora": "15:06", "simbolo": "FCX", "accion": "omitir", "motivo": "señal vieja (321 min)"}
+{"fecha": "2026-12-18", "hora": "15:06", "simbolo": "HCA", "accion": "omitir", "motivo": "señal vieja (316 min)"}
+{"fecha": "2026-12-18", "hora": "15:06", "simbolo": "AJG", "accion": "omitir", "motivo": "señal vieja (301 min)"}

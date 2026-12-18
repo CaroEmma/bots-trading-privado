@@ -81,12 +81,18 @@
    "EOG": "omitida: señal vieja (294 min)",
    "PDD": "omitida: señal vieja (300 min)",
    "HBAN": "omitida: señal vieja (295 min)",
-   "ADP": "omitida: señal vieja (290 min)"
+   "ADP": "omitida: señal vieja (290 min)",
+   "META": "omitida: señal vieja (280 min)",
+   "ASML": "omitida: señal vieja (255 min)",
+   "GEV": "omitida: señal vieja (200 min)",
+   "FCX": "omitida: señal vieja (321 min)",
+   "HCA": "omitida: señal vieja (316 min)",
+   "AJG": "omitida: señal vieja (301 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797623741.623693,
+  "ultimo_scan": 1797624395.991588,
   "sombra": {
    "vistos": [
     "MELI",

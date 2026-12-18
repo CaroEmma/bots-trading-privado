@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ADP",
+  "symbol": "AJG",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-18",
@@ -8,15 +8,15 @@
   "time": "10:10 AM",
   "bar_start": "10:05",
   "bar_index": 7,
-  "price": 310.72,
-  "level": 310.48,
+  "price": 279.46,
+  "level": 279.2,
   "interval": "5m",
   "opening_range": {
-    "high": 310.48,
-    "low": 308.55,
+    "high": 279.2,
+    "low": 274.5,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T20:00:08Z",
+  "checked_at": "2026-12-18T20:11:02Z",
   "reason": "the 10:05 bar closed above the range high"
 }
