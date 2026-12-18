@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "U",
+  "symbol": "APH",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "status": "triggered",
-  "time": "10:45 AM",
-  "bar_start": "10:40",
-  "bar_index": 14,
-  "price": 46.85,
-  "level": 46.84,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 77.71,
+  "level": 77.7,
   "interval": "5m",
   "opening_range": {
-    "high": 46.84,
-    "low": 45.54,
+    "high": 77.7,
+    "low": 76.45,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-17T15:52:19Z",
-  "reason": "the 10:40 bar closed above the range high"
+  "checked_at": "2026-12-18T14:53:58Z",
+  "reason": "the 9:45 bar closed above the range high"
 }

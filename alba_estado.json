@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "MELI": "omitida: budget: No order: one share of MELI costs $1,449.28, more than your cash limit (cash $591.90 in trader/portfolio.json minus the $500 buffer = $91.90 / 1449.28). No orde",
+   "PG": "omitida: budget: No order: one share of PG costs $172.90, more than your cash limit (cash $591.90 in trader/portfolio.json minus the $500 buffer = $91.90 / 172.90). No order.",
+   "APH": "omitida: timemachine: R promedio simulado -0.154 no es > 0"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1797605445.753,
+  "sombra": {
+   "vistos": [
+    "MELI",
+    "PG",
+    "APH",
+    "EMR",
+    "RTX",
+    "PLD",
+    "ETR",
+    "FAST",
+    "IBM",
+    "MCO",
+    "VTR",
+    "NEE",
+    "PH",
+    "TMUS",
+    "YUM"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }

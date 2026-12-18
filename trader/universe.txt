@@ -550,7 +550,6 @@ AXTA|Axalta Coating Systems Ltd. Common Shares
 AXTI|AXT Inc - Common Stock
 AYA|Aya Gold & Silver Inc. - Common Shares
 AYI|Acuity Inc. Common Stock
-AYTU|Aytu BioPharma, Inc. - Common Stock
 AZ|A2Z Cust2Mate Solutions Corp. - Common Shares
 AZI|Autozi Internet Technology (Global) Ltd. - Class A Ordinary Shares
 AZIO|Azio AI Holdings, Inc. - Common stock
@@ -837,7 +836,7 @@ BRNX|BrenX Ltd. - Ordinary Shares
 BRO|Brown & Brown, Inc. Common Stock
 BROS|Dutch Bros Inc. Class A Common Stock
 BRRK|Bluerock Acquisition Corp. II - Class A Ordinary Shares
-BRSL|Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares
+BRSL|Brightstar Lottery PLC
 BRSP|BrightSpire Capital, Inc. Class A Common Stock
 BRT|BRT Apartments Corp. (MD) Common Stock
 BRTM|B&R Technology Merger Corp. - Class A Ordinary Shares
@@ -1963,6 +1962,7 @@ FFAI|Faraday Future Intelligent Electric Inc. - Class A Common Stock
 FFBC|First Financial Bancorp. - Common Stock
 FFIN|First Financial Bankshares, Inc. - Common Stock
 FFIV|F5, Inc. - Common Stock
+FFM|Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares
 FFR|FF EAI Robotics Ecosystem Inc. - Common Stock
 FFTT|Masonglory Limited - Class A Ordinary Shares
 FG|F&G Annuities & Life, Inc. Common Stock
@@ -2780,7 +2780,6 @@ IQV|IQVIA Holdings, Inc. Common Stock
 IR|Ingersoll Rand Inc. Common Stock
 IRAB|Iris Acquisition Corp II Class A Ordinary Shares
 IRD|Opus Genetics, Inc. - Common Stock
-IRDM|Iridium Communications Inc - Common Stock
 IREN|IREN Limited - Ordinary Shares
 IRHO|Iron Horse Acquisitions II Corp. - Common Stock
 IRIX|IRIDEX Corporation - Common Stock
@@ -2849,7 +2848,7 @@ JD|JD.com, Inc. - American Depositary Shares
 JDZG|JIADE LIMITED - Class A Ordinary Shares
 JEF|Jefferies Financial Group Inc. Common Stock
 JELD|JELD-WEN Holding, Inc. Common Stock
-JEM|707 Cayman Holdings Limited - Ordinary Shares
+JEM|707 Cayman Holdings Limited - Class A Ordinary Shares
 JENA|Jena Acquisition Corporation II Class A Ordinary Shares
 JF|J and Friends Holdings Limited - American Depositary Shares
 JFIN|Jiayin Group Inc. - American Depositary Shares
@@ -5269,7 +5268,6 @@ TREX|Trex Company, Inc. Common Stock
 TRGP|Targa Resources, Inc. Common Stock
 TRGS|TRG Latin America Acquisitions Corp. - Class A Ordinary Shares
 TRI|Thomson Reuters Corp - Common Shares
-TRIB|Trinity Biotech plc - American Depositary Shares
 TRIN|Trinity Capital Inc. Common Stock
 TRIP|TripAdvisor, Inc. - Common Stock
 TRLN|Treeline Biosciences, Inc. - Common Stock
