@@ -190,7 +190,16 @@
     "AVGO",
     "AEP",
     "GEV",
-    "MS"
+    "MS",
+    "TSM",
+    "CVS",
+    "INTC",
+    "KLAC",
+    "COHR",
+    "AMD",
+    "HD",
+    "ANET",
+    "ALAB"
    ],
    "perdidos": [
     "F",
@@ -276,7 +285,7 @@
     "PRAX",
     "RIVN"
    ],
-   "ultimo_scan": 1797612411.453127,
+   "ultimo_scan": 1797613041.273242,
    "limitado": 0,
    "errores": 0
   }
