@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "HOOD",
+  "symbol": "CRWV",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-18",
   "status": "triggered",
-  "time": "10:20 AM",
-  "bar_start": "10:15",
-  "bar_index": 9,
-  "price": 72.6,
-  "level": 72.57,
+  "time": "12:35 PM",
+  "bar_start": "12:30",
+  "bar_index": 36,
+  "price": 54.53,
+  "level": 54.52,
   "interval": "5m",
   "opening_range": {
-    "high": 72.57,
-    "low": 70.88,
+    "high": 54.52,
+    "low": 50.44,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T18:33:23Z",
-  "reason": "the 10:15 bar closed above the range high"
+  "checked_at": "2026-12-18T18:43:49Z",
+  "reason": "the 12:30 bar closed above the range high"
 }

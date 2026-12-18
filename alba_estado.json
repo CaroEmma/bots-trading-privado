@@ -33,12 +33,18 @@
    "CME": "omitida: señal vieja (208 min)",
    "LRCX": "omitida: timemachine: R promedio simulado -0.068 no es > 0",
    "CB": "omitida: señal vieja (203 min)",
-   "HOOD": "omitida: señal vieja (193 min)"
+   "HOOD": "omitida: señal vieja (193 min)",
+   "TMO": "omitida: señal vieja (193 min)",
+   "ORLY": "omitida: señal vieja (153 min)",
+   "TSM": "omitida: señal vieja (108 min)",
+   "DUK": "omitida: señal vieja (168 min)",
+   "NBIS": "omitida: señal vieja (98 min)",
+   "CRWV": "omitida: señal vieja (68 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797618607.996073,
+  "ultimo_scan": 1797619237.556621,
   "sombra": {
    "vistos": [
     "MELI",
