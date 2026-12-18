@@ -180,7 +180,11 @@
     "MCHP",
     "NXPI",
     "SHW",
-    "CPRT"
+    "CPRT",
+    "CARR",
+    "VRTX",
+    "ARM",
+    "NVDA"
    ],
    "perdidos": [
     "F",
@@ -263,9 +267,10 @@
     "PNC",
     "MDLN",
     "MTD",
-    "PRAX"
+    "PRAX",
+    "RIVN"
    ],
-   "ultimo_scan": 1797611158.613288,
+   "ultimo_scan": 1797611782.623153,
    "limitado": 0,
    "errores": 0
   }
