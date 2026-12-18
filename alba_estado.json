@@ -136,7 +136,18 @@
     "VST",
     "BABA",
     "AAPL",
-    "FFIV"
+    "FFIV",
+    "EBAY",
+    "CRCL",
+    "TMO",
+    "GOOGL",
+    "META",
+    "DHR",
+    "BMNR",
+    "GOOG",
+    "NTSK",
+    "COIN",
+    "HON"
    ],
    "perdidos": [
     "F",
@@ -215,9 +226,11 @@
     "WULF",
     "CIFR",
     "IONQ",
-    "RGTI"
+    "RGTI",
+    "PNC",
+    "MDLN"
    ],
-   "ultimo_scan": 1797607385.704713,
+   "ultimo_scan": 1797608023.513985,
    "limitado": 0,
    "errores": 0
   }
