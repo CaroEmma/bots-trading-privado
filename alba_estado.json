@@ -87,12 +87,18 @@
    "GEV": "omitida: señal vieja (200 min)",
    "FCX": "omitida: señal vieja (321 min)",
    "HCA": "omitida: señal vieja (316 min)",
-   "AJG": "omitida: señal vieja (301 min)"
+   "AJG": "omitida: señal vieja (301 min)",
+   "MCO": "omitida: señal vieja (326 min)",
+   "MDT": "omitida: señal vieja (306 min)",
+   "SBUX": "omitida: señal vieja (306 min)",
+   "MO": "omitida: señal vieja (261 min)",
+   "MCHP": "omitida: señal vieja (246 min)",
+   "BKNG": "omitida: señal vieja (331 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797624395.991588,
+  "ultimo_scan": 1797625050.360462,
   "sombra": {
    "vistos": [
     "MELI",
@@ -271,7 +277,8 @@
     "RDDT",
     "MRNA",
     "LRCX",
-    "MU"
+    "MU",
+    "XYZ"
    ],
    "perdidos": [
     "F",

@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-18T20:06:36Z",
+  "created_at": "2026-12-18T20:17:30Z",
   "mode": "orb",
-  "as_of": "2026-12-18 15:06 ET",
+  "as_of": "2026-12-18 15:17 ET",
   "universe": 5904,
-  "scanned": 843,
+  "scanned": 826,
   "failed": 0,
-  "unconfirmed": 568,
+  "unconfirmed": 555,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -381,6 +381,19 @@
       "pct_over": 0.14
     },
     {
+      "symbol": "MCO",
+      "setups": [
+        "orb"
+      ],
+      "price": 469.01,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 468.97,
+      "or_low": 464.92,
+      "pct_over": 0.01
+    },
+    {
       "symbol": "MELI",
       "setups": [
         "orb"
@@ -691,19 +704,6 @@
       "or_high": 426.64,
       "or_low": 424.45,
       "pct_over": 0.38
-    },
-    {
-      "symbol": "WMB",
-      "setups": [
-        "orb"
-      ],
-      "price": 71.87,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 71.54,
-      "or_low": 70.4,
-      "pct_over": 0.46
     },
     {
       "symbol": "ABT",
@@ -1042,6 +1042,19 @@
       "or_high": 1027.68,
       "or_low": 1020.33,
       "pct_over": 0.18
+    },
+    {
+      "symbol": "HBAN",
+      "setups": [
+        "orb"
+      ],
+      "price": 13.21,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 13.2,
+      "or_low": 12.97,
+      "pct_over": 0.08
     },
     {
       "symbol": "LNG",
@@ -1668,19 +1681,6 @@
       "pct_over": 0.13
     },
     {
-      "symbol": "TEM",
-      "setups": [
-        "orb"
-      ],
-      "price": 67.04,
-      "at": "10:30 AM",
-      "bar_start": "10:25",
-      "bar_index": 11,
-      "or_high": 66.97,
-      "or_low": 64.75,
-      "pct_over": 0.1
-    },
-    {
       "symbol": "ELV",
       "setups": [
         "orb"
@@ -1848,19 +1848,6 @@
       "or_high": 282.31,
       "or_low": 279.73,
       "pct_over": 0.04
-    },
-    {
-      "symbol": "EXC",
-      "setups": [
-        "orb"
-      ],
-      "price": 43.22,
-      "at": "10:55 AM",
-      "bar_start": "10:50",
-      "bar_index": 16,
-      "or_high": 43.17,
-      "or_low": 42.74,
-      "pct_over": 0.12
     },
     {
       "symbol": "XEL",
@@ -2394,6 +2381,19 @@
       "or_high": 196.38,
       "or_low": 192.51,
       "pct_over": 0.02
+    },
+    {
+      "symbol": "XYZ",
+      "setups": [
+        "orb"
+      ],
+      "price": 73.97,
+      "at": "3:15 PM",
+      "bar_start": "15:10",
+      "bar_index": 68,
+      "or_high": 73.84,
+      "or_low": 72.47,
+      "pct_over": 0.18
     }
   ]
 }
