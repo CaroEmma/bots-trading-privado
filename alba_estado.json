@@ -184,7 +184,13 @@
     "CARR",
     "VRTX",
     "ARM",
-    "NVDA"
+    "NVDA",
+    "JNJ",
+    "ON",
+    "AVGO",
+    "AEP",
+    "GEV",
+    "MS"
    ],
    "perdidos": [
     "F",
@@ -270,7 +276,7 @@
     "PRAX",
     "RIVN"
    ],
-   "ultimo_scan": 1797611782.623153,
+   "ultimo_scan": 1797612411.453127,
    "limitado": 0,
    "errores": 0
   }
