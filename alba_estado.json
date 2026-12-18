@@ -178,7 +178,9 @@
     "COF",
     "WM",
     "MCHP",
-    "NXPI"
+    "NXPI",
+    "SHW",
+    "CPRT"
    ],
    "perdidos": [
     "F",
@@ -260,9 +262,10 @@
     "RGTI",
     "PNC",
     "MDLN",
-    "MTD"
+    "MTD",
+    "PRAX"
    ],
-   "ultimo_scan": 1797610534.879382,
+   "ultimo_scan": 1797611158.613288,
    "limitado": 0,
    "errores": 0
   }
