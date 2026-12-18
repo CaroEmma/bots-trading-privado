@@ -175,7 +175,10 @@
     "MO",
     "ROST",
     "MAR",
-    "COF"
+    "COF",
+    "WM",
+    "MCHP",
+    "NXPI"
    ],
    "perdidos": [
     "F",
@@ -259,7 +262,7 @@
     "MDLN",
     "MTD"
    ],
-   "ultimo_scan": 1797609904.421841,
+   "ultimo_scan": 1797610534.879382,
    "limitado": 0,
    "errores": 0
   }
