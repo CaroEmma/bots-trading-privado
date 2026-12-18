@@ -1311,6 +1311,32 @@
       "qty": "1",
       "price": 47.38,
       "plain": "SELL 1 U at 47.38"
+    },
+    {
+      "at": "2026-12-18T09:56-05:00",
+      "date": "2026-12-18",
+      "index": 1,
+      "fingerprint": "06e723cd05bf8da5",
+      "symbol": "CHYM",
+      "side": "buy",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 0.62,
+      "stop": 34.23,
+      "plain": "buy 2 CHYM (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "907e0bdb-c5db-4c00-94ca-f76467e9d262",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-18T09:59:19-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "CHYM",
+      "side": "buy",
+      "qty": "2",
+      "price": 34.525,
+      "plain": "BUY 2 CHYM at 34.52"
     }
   ]
 }

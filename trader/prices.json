@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T14:53:57Z",
+  "as_of": "2026-12-18T14:59:18Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -110,7 +110,8 @@
     "MDLN": 41.08,
     "RBRK": 115.305,
     "U": 47.12,
-    "MELI": 1449.275
+    "MELI": 1449.275,
+    "CHYM": 34.495
   },
   "detail": {
     "SPCX": {
@@ -760,6 +761,12 @@
       "time": "2026-12-18T14:53:53Z",
       "source": "yahoo",
       "fetched": "2026-12-18T14:53:56Z"
+    },
+    "CHYM": {
+      "prev_close": 34.21,
+      "time": "2026-12-18T14:59:10Z",
+      "source": "yahoo",
+      "fetched": "2026-12-18T14:59:18Z"
     }
   }
 }

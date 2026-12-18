@@ -1,19 +1,39 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "CHYM": {
+   "orden_id": "907e0bdb-c5db-4c00-94ca-f76467e9d262",
+   "qty": 2,
+   "entrada": 34.525,
+   "stop": 34.23,
+   "target": 35.16,
+   "fecha": "2026-12-18",
+   "hora": "09:56",
+   "max_loss": 0.62,
+   "tm": {
+    "mc_avg_R": 0.013,
+    "p_target": 0.3113,
+    "p_stop": 0.6373,
+    "hist_disparos": 34,
+    "hist_avg_R": 0.051,
+    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 33 % (target first 31.1 % vs stop first 63.7 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-18",
-  "entradas": 0,
+  "entradas": 1,
   "pnl": 0.0,
   "r": 0.0,
   "evaluados": {
    "MELI": "omitida: budget: No order: one share of MELI costs $1,449.28, more than your cash limit (cash $591.90 in trader/portfolio.json minus the $500 buffer = $91.90 / 1449.28). No orde",
    "PG": "omitida: budget: No order: one share of PG costs $172.90, more than your cash limit (cash $591.90 in trader/portfolio.json minus the $500 buffer = $91.90 / 172.90). No order.",
-   "APH": "omitida: timemachine: R promedio simulado -0.154 no es > 0"
+   "APH": "omitida: timemachine: R promedio simulado -0.154 no es > 0",
+   "CHYM": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797605445.753,
+  "ultimo_scan": 1797605775.035657,
   "sombra": {
    "vistos": [
     "MELI",
@@ -30,10 +50,58 @@
     "NEE",
     "PH",
     "TMUS",
-    "YUM"
+    "YUM",
+    "CHYM",
+    "DLR",
+    "SHEL",
+    "CSX",
+    "VMC",
+    "CAH",
+    "DIS",
+    "NSC",
+    "TRGP",
+    "MSFT",
+    "AMT",
+    "ITW",
+    "MPC",
+    "UNP",
+    "ISRG",
+    "PEP",
+    "CME",
+    "CL",
+    "VRSK",
+    "PGR",
+    "EOG",
+    "BIIB",
+    "DVN",
+    "KMB",
+    "PWR",
+    "NOC",
+    "AON",
+    "HCA",
+    "LYV",
+    "OMC"
    ],
-   "perdidos": [],
-   "ultimo_scan": 0,
+   "perdidos": [
+    "F",
+    "FCX",
+    "KKR",
+    "BKNG",
+    "BRK.B",
+    "EQT",
+    "NEM",
+    "SOFI",
+    "HWM",
+    "TGT",
+    "D",
+    "MCK",
+    "NOK",
+    "CMCSA",
+    "T",
+    "BNY",
+    "PYPL"
+   ],
+   "ultimo_scan": 1797606095.850053,
    "limitado": 0,
    "errores": 0
   }
