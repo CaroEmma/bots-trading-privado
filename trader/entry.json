@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "RDDT",
+  "symbol": "ADP",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-18",
   "status": "triggered",
-  "time": "1:05 PM",
-  "bar_start": "13:00",
-  "bar_index": 42,
-  "price": 108.88,
-  "level": 108.8,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 310.72,
+  "level": 310.48,
   "interval": "5m",
   "opening_range": {
-    "high": 108.8,
-    "low": 100.95,
+    "high": 310.48,
+    "low": 308.55,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T19:49:15Z",
-  "reason": "the 13:00 bar closed above the range high"
+  "checked_at": "2026-12-18T20:00:08Z",
+  "reason": "the 10:05 bar closed above the range high"
 }

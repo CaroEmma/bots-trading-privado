@@ -75,12 +75,18 @@
    "AEP": "omitida: señal vieja (178 min)",
    "CI": "omitida: señal vieja (279 min)",
    "CBRS": "omitida: señal vieja (154 min)",
-   "RDDT": "omitida: señal vieja (104 min)"
+   "RDDT": "omitida: señal vieja (104 min)",
+   "VMC": "omitida: señal vieja (299 min)",
+   "ISRG": "omitida: señal vieja (304 min)",
+   "EOG": "omitida: señal vieja (294 min)",
+   "PDD": "omitida: señal vieja (300 min)",
+   "HBAN": "omitida: señal vieja (295 min)",
+   "ADP": "omitida: señal vieja (290 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797623091.651885,
+  "ultimo_scan": 1797623741.623693,
   "sombra": {
    "vistos": [
     "MELI",
@@ -350,7 +356,9 @@
     "NUE",
     "MTSI",
     "TEL",
-    "CI"
+    "CI",
+    "TEM",
+    "UAL"
    ],
    "ultimo_scan": 1797616164.266782,
    "limitado": 0,
