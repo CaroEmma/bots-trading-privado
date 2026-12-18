@@ -1337,6 +1337,16 @@
       "qty": "2",
       "price": 34.525,
       "plain": "BUY 2 CHYM at 34.52"
+    },
+    {
+      "at": "2026-12-18T12:53:40-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "CHYM",
+      "side": "sell",
+      "qty": "2",
+      "price": 34.21,
+      "plain": "SELL 2 CHYM at 34.21"
     }
   ]
 }

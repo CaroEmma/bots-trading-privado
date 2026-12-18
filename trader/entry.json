@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CHYM",
+  "symbol": "PNC",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-18",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 34.54,
-  "level": 34.54,
+  "time": "10:15 AM",
+  "bar_start": "10:10",
+  "bar_index": 8,
+  "price": 198.56,
+  "level": 198.54,
   "interval": "5m",
   "opening_range": {
-    "high": 34.54,
-    "low": 33.92,
+    "high": 198.54,
+    "low": 195.9,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T14:59:17Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-18T18:02:02Z",
+  "reason": "the 10:10 bar closed above the range high"
 }
