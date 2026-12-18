@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "MCD",
+  "symbol": "LNG",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-18",
   "status": "triggered",
-  "time": "10:50 AM",
-  "bar_start": "10:45",
-  "bar_index": 15,
-  "price": 282.42,
-  "level": 282.31,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 311.51,
+  "level": 311.34,
   "interval": "5m",
   "opening_range": {
-    "high": 282.31,
-    "low": 279.73,
+    "high": 311.34,
+    "low": 307.49,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T18:54:11Z",
-  "reason": "the 10:45 bar closed above the range high"
+  "checked_at": "2026-12-18T19:06:08Z",
+  "reason": "the 10:00 bar closed above the range high"
 }
