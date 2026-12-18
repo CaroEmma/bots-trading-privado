@@ -199,7 +199,13 @@
     "AMD",
     "HD",
     "ANET",
-    "ALAB"
+    "ALAB",
+    "AXON",
+    "NBIS",
+    "SMCI",
+    "MPWR",
+    "SKHY",
+    "AMAT"
    ],
    "perdidos": [
     "F",
@@ -285,7 +291,7 @@
     "PRAX",
     "RIVN"
    ],
-   "ultimo_scan": 1797613041.273242,
+   "ultimo_scan": 1797613665.597828,
    "limitado": 0,
    "errores": 0
   }
