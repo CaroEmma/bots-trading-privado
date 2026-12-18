@@ -205,7 +205,8 @@
     "SMCI",
     "MPWR",
     "SKHY",
-    "AMAT"
+    "AMAT",
+    "CBRS"
    ],
    "perdidos": [
     "F",
@@ -289,9 +290,10 @@
     "MDLN",
     "MTD",
     "PRAX",
-    "RIVN"
+    "RIVN",
+    "NU"
    ],
-   "ultimo_scan": 1797613665.597828,
+   "ultimo_scan": 1797614293.085428,
    "limitado": 0,
    "errores": 0
   }
