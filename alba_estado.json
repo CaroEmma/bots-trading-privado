@@ -15,12 +15,18 @@
    "RTX": "omitida: señal vieja (186 min)",
    "PEP": "omitida: señal vieja (187 min)",
    "KR": "omitida: señal vieja (172 min)",
-   "PNC": "omitida: señal vieja (167 min)"
+   "PNC": "omitida: señal vieja (167 min)",
+   "EBAY": "omitida: señal vieja (162 min)",
+   "DLR": "omitida: señal vieja (157 min)",
+   "NEE": "omitida: señal vieja (197 min)",
+   "WELL": "omitida: señal vieja (192 min)",
+   "MNST": "omitida: señal vieja (187 min)",
+   "BAC": "omitida: señal vieja (182 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797616730.590193,
+  "ultimo_scan": 1797617356.686507,
   "sombra": {
    "vistos": [
     "MELI",
@@ -195,7 +201,9 @@
     "AMAT",
     "CBRS",
     "CRWV",
-    "VRT"
+    "VRT",
+    "RDDT",
+    "MRNA"
    ],
    "perdidos": [
     "F",
