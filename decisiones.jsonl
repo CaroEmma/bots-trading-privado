@@ -1807,3 +1807,9 @@
 {"fecha": "2026-12-18", "hora": "15:17", "simbolo": "MO", "accion": "omitir", "motivo": "señal vieja (261 min)"}
 {"fecha": "2026-12-18", "hora": "15:17", "simbolo": "MCHP", "accion": "omitir", "motivo": "señal vieja (246 min)"}
 {"fecha": "2026-12-18", "hora": "15:17", "simbolo": "BKNG", "accion": "omitir", "motivo": "señal vieja (331 min)"}
+{"fecha": "2026-12-18", "hora": "15:23", "simbolo": "ULTA", "accion": "omitir", "motivo": "señal vieja (287 min)"}
+{"fecha": "2026-12-18", "hora": "15:23", "simbolo": "BRK.B", "accion": "omitir", "motivo": "señal vieja (337 min)"}
+{"fecha": "2026-12-18", "hora": "15:23", "simbolo": "LMT", "accion": "omitir", "motivo": "señal vieja (332 min)"}
+{"fecha": "2026-12-18", "hora": "15:28", "simbolo": "TDG", "accion": "omitir", "motivo": "señal vieja (297 min)"}
+{"fecha": "2026-12-18", "hora": "15:28", "simbolo": "SRE", "accion": "omitir", "motivo": "señal vieja (297 min)"}
+{"fecha": "2026-12-18", "hora": "15:28", "simbolo": "DHR", "accion": "omitir", "motivo": "señal vieja (307 min)"}

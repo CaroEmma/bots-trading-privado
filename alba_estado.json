@@ -93,12 +93,18 @@
    "SBUX": "omitida: señal vieja (306 min)",
    "MO": "omitida: señal vieja (261 min)",
    "MCHP": "omitida: señal vieja (246 min)",
-   "BKNG": "omitida: señal vieja (331 min)"
+   "BKNG": "omitida: señal vieja (331 min)",
+   "ULTA": "omitida: señal vieja (287 min)",
+   "BRK.B": "omitida: señal vieja (337 min)",
+   "LMT": "omitida: señal vieja (332 min)",
+   "TDG": "omitida: señal vieja (297 min)",
+   "SRE": "omitida: señal vieja (297 min)",
+   "DHR": "omitida: señal vieja (307 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797625050.360462,
+  "ultimo_scan": 1797625707.537164,
   "sombra": {
    "vistos": [
     "MELI",
@@ -371,7 +377,11 @@
     "TEL",
     "CI",
     "TEM",
-    "UAL"
+    "UAL",
+    "ULTA",
+    "ROIV",
+    "TDG",
+    "SRE"
    ],
    "ultimo_scan": 1797616164.266782,
    "limitado": 0,
