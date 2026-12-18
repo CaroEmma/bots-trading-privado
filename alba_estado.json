@@ -206,7 +206,8 @@
     "MPWR",
     "SKHY",
     "AMAT",
-    "CBRS"
+    "CBRS",
+    "CRWV"
    ],
    "perdidos": [
     "F",
@@ -293,7 +294,7 @@
     "RIVN",
     "NU"
    ],
-   "ultimo_scan": 1797614912.606139,
+   "ultimo_scan": 1797615538.235459,
    "limitado": 0,
    "errores": 0
   }
