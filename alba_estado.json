@@ -69,12 +69,18 @@
    "INTC": "omitida: señal vieja (163 min)",
    "UNP": "omitida: señal vieja (283 min)",
    "COP": "omitida: señal vieja (273 min)",
-   "XOM": "omitida: señal vieja (268 min)"
+   "XOM": "omitida: señal vieja (268 min)",
+   "CEG": "omitida: señal vieja (263 min)",
+   "QCOM": "omitida: señal vieja (223 min)",
+   "AEP": "omitida: señal vieja (178 min)",
+   "CI": "omitida: señal vieja (279 min)",
+   "CBRS": "omitida: señal vieja (154 min)",
+   "RDDT": "omitida: señal vieja (104 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797622442.563827,
+  "ultimo_scan": 1797623091.651885,
   "sombra": {
    "vistos": [
     "MELI",
@@ -342,7 +348,9 @@
     "CDE",
     "HL",
     "NUE",
-    "MTSI"
+    "MTSI",
+    "TEL",
+    "CI"
    ],
    "ultimo_scan": 1797616164.266782,
    "limitado": 0,

@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "XOM",
+  "symbol": "RDDT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-18",
   "status": "triggered",
-  "time": "10:10 AM",
-  "bar_start": "10:05",
-  "bar_index": 7,
-  "price": 152.31,
-  "level": 152.21,
+  "time": "1:05 PM",
+  "bar_start": "13:00",
+  "bar_index": 42,
+  "price": 108.88,
+  "level": 108.8,
   "interval": "5m",
   "opening_range": {
-    "high": 152.21,
-    "low": 151.16,
+    "high": 108.8,
+    "low": 100.95,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T19:38:26Z",
-  "reason": "the 10:05 bar closed above the range high"
+  "checked_at": "2026-12-18T19:49:15Z",
+  "reason": "the 13:00 bar closed above the range high"
 }
