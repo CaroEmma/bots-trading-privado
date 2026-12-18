@@ -27,12 +27,18 @@
    "HLT": "omitida: señal vieja (162 min)",
    "WMT": "omitida: señal vieja (167 min)",
    "ABBV": "omitida: señal vieja (142 min)",
-   "GILD": "omitida: señal vieja (142 min)"
+   "GILD": "omitida: señal vieja (142 min)",
+   "HD": "omitida: señal vieja (93 min)",
+   "IBM": "omitida: señal vieja (218 min)",
+   "CME": "omitida: señal vieja (208 min)",
+   "LRCX": "omitida: timemachine: R promedio simulado -0.068 no es > 0",
+   "CB": "omitida: señal vieja (203 min)",
+   "HOOD": "omitida: señal vieja (193 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797617985.253428,
+  "ultimo_scan": 1797618607.996073,
   "sombra": {
    "vistos": [
     "MELI",
@@ -209,7 +215,9 @@
     "CRWV",
     "VRT",
     "RDDT",
-    "MRNA"
+    "MRNA",
+    "LRCX",
+    "MU"
    ],
    "perdidos": [
     "F",
