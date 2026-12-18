@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "GOOGL",
+  "symbol": "XOM",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-18",
   "status": "triggered",
-  "time": "10:25 AM",
-  "bar_start": "10:20",
-  "bar_index": 10,
-  "price": 279.68,
-  "level": 279.51,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 152.31,
+  "level": 152.21,
   "interval": "5m",
   "opening_range": {
-    "high": 279.51,
-    "low": 276.03,
+    "high": 152.21,
+    "low": 151.16,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T19:27:35Z",
-  "reason": "the 10:20 bar closed above the range high"
+  "checked_at": "2026-12-18T19:38:26Z",
+  "reason": "the 10:05 bar closed above the range high"
 }

@@ -63,12 +63,18 @@
    "AMT": "omitida: señal vieja (267 min)",
    "ADBE": "omitida: señal vieja (257 min)",
    "CVX": "omitida: señal vieja (247 min)",
-   "GOOGL": "omitida: señal vieja (242 min)"
+   "GOOGL": "omitida: señal vieja (242 min)",
+   "CRCL": "omitida: señal vieja (243 min)",
+   "AVGO": "omitida: señal vieja (168 min)",
+   "INTC": "omitida: señal vieja (163 min)",
+   "UNP": "omitida: señal vieja (283 min)",
+   "COP": "omitida: señal vieja (273 min)",
+   "XOM": "omitida: señal vieja (268 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797621794.606406,
+  "ultimo_scan": 1797622442.563827,
   "sombra": {
    "vistos": [
     "MELI",
@@ -335,7 +341,8 @@
     "NU",
     "CDE",
     "HL",
-    "NUE"
+    "NUE",
+    "MTSI"
    ],
    "ultimo_scan": 1797616164.266782,
    "limitado": 0,
