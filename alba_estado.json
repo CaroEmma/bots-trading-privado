@@ -152,7 +152,17 @@
     "WMT",
     "ELV",
     "RBLX",
-    "TXN"
+    "TXN",
+    "GE",
+    "JCI",
+    "MCD",
+    "ASML",
+    "EQIX",
+    "JPM",
+    "MSTR",
+    "ADI",
+    "ETN",
+    "BA"
    ],
    "perdidos": [
     "F",
@@ -236,7 +246,7 @@
     "MDLN",
     "MTD"
    ],
-   "ultimo_scan": 1797608641.997212,
+   "ultimo_scan": 1797609272.282104,
    "limitado": 0,
    "errores": 0
   }
