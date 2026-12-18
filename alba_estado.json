@@ -147,7 +147,12 @@
     "GOOG",
     "NTSK",
     "COIN",
-    "HON"
+    "HON",
+    "HLT",
+    "WMT",
+    "ELV",
+    "RBLX",
+    "TXN"
    ],
    "perdidos": [
     "F",
@@ -228,9 +233,10 @@
     "IONQ",
     "RGTI",
     "PNC",
-    "MDLN"
+    "MDLN",
+    "MTD"
    ],
-   "ultimo_scan": 1797608023.513985,
+   "ultimo_scan": 1797608641.997212,
    "limitado": 0,
    "errores": 0
   }
