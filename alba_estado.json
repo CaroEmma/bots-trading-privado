@@ -162,7 +162,20 @@
     "MSTR",
     "ADI",
     "ETN",
-    "BA"
+    "BA",
+    "DUK",
+    "EXC",
+    "XEL",
+    "ABBV",
+    "GILD",
+    "ORLY",
+    "REGN",
+    "QCOM",
+    "SO",
+    "MO",
+    "ROST",
+    "MAR",
+    "COF"
    ],
    "perdidos": [
     "F",
@@ -246,7 +259,7 @@
     "MDLN",
     "MTD"
    ],
-   "ultimo_scan": 1797609272.282104,
+   "ultimo_scan": 1797609904.421841,
    "limitado": 0,
    "errores": 0
   }
