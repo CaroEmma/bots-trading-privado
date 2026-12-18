@@ -21,12 +21,18 @@
    "NEE": "omitida: señal vieja (197 min)",
    "WELL": "omitida: señal vieja (192 min)",
    "MNST": "omitida: señal vieja (187 min)",
-   "BAC": "omitida: señal vieja (182 min)"
+   "BAC": "omitida: señal vieja (182 min)",
+   "SCHW": "omitida: señal vieja (182 min)",
+   "ACN": "omitida: señal vieja (177 min)",
+   "HLT": "omitida: señal vieja (162 min)",
+   "WMT": "omitida: señal vieja (167 min)",
+   "ABBV": "omitida: señal vieja (142 min)",
+   "GILD": "omitida: señal vieja (142 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797617356.686507,
+  "ultimo_scan": 1797617985.253428,
   "sombra": {
    "vistos": [
     "MELI",
