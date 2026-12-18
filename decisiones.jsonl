@@ -1771,3 +1771,9 @@
 {"fecha": "2026-12-18", "hora": "14:12", "simbolo": "REGN", "accion": "omitir", "motivo": "señal vieja (191 min)"}
 {"fecha": "2026-12-18", "hora": "14:12", "simbolo": "WM", "accion": "omitir", "motivo": "señal vieja (186 min)"}
 {"fecha": "2026-12-18", "hora": "14:12", "simbolo": "VRTX", "accion": "omitir", "motivo": "señal vieja (161 min)"}
+{"fecha": "2026-12-18", "hora": "14:17", "simbolo": "NSC", "accion": "omitir", "motivo": "señal vieja (267 min)"}
+{"fecha": "2026-12-18", "hora": "14:17", "simbolo": "MSFT", "accion": "omitir", "motivo": "señal vieja (272 min)"}
+{"fecha": "2026-12-18", "hora": "14:17", "simbolo": "AMT", "accion": "omitir", "motivo": "señal vieja (267 min)"}
+{"fecha": "2026-12-18", "hora": "14:23", "simbolo": "ADBE", "accion": "omitir", "motivo": "señal vieja (257 min)"}
+{"fecha": "2026-12-18", "hora": "14:23", "simbolo": "CVX", "accion": "omitir", "motivo": "señal vieja (247 min)"}
+{"fecha": "2026-12-18", "hora": "14:23", "simbolo": "GOOGL", "accion": "omitir", "motivo": "señal vieja (242 min)"}

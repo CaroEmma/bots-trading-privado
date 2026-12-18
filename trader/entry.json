@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "VRTX",
+  "symbol": "GOOGL",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-18",
   "status": "triggered",
-  "time": "11:35 AM",
-  "bar_start": "11:30",
-  "bar_index": 24,
-  "price": 528.59,
-  "level": 528.35,
+  "time": "10:25 AM",
+  "bar_start": "10:20",
+  "bar_index": 10,
+  "price": 279.68,
+  "level": 279.51,
   "interval": "5m",
   "opening_range": {
-    "high": 528.35,
-    "low": 520.37,
+    "high": 279.51,
+    "low": 276.03,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T19:16:52Z",
-  "reason": "the 11:30 bar closed above the range high"
+  "checked_at": "2026-12-18T19:27:35Z",
+  "reason": "the 10:20 bar closed above the range high"
 }

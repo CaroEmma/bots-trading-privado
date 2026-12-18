@@ -57,12 +57,18 @@
    "ELV": "omitida: señal vieja (216 min)",
    "REGN": "omitida: señal vieja (191 min)",
    "WM": "omitida: señal vieja (186 min)",
-   "VRTX": "omitida: señal vieja (161 min)"
+   "VRTX": "omitida: señal vieja (161 min)",
+   "NSC": "omitida: señal vieja (267 min)",
+   "MSFT": "omitida: señal vieja (272 min)",
+   "AMT": "omitida: señal vieja (267 min)",
+   "ADBE": "omitida: señal vieja (257 min)",
+   "CVX": "omitida: señal vieja (247 min)",
+   "GOOGL": "omitida: señal vieja (242 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797621152.15777,
+  "ultimo_scan": 1797621794.606406,
   "sombra": {
    "vistos": [
     "MELI",
