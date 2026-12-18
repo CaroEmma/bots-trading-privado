@@ -39,12 +39,18 @@
    "TSM": "omitida: señal vieja (108 min)",
    "DUK": "omitida: señal vieja (168 min)",
    "NBIS": "omitida: señal vieja (98 min)",
-   "CRWV": "omitida: señal vieja (68 min)"
+   "CRWV": "omitida: señal vieja (68 min)",
+   "PH": "omitida: señal vieja (239 min)",
+   "CL": "omitida: señal vieja (229 min)",
+   "BMY": "omitida: señal vieja (224 min)",
+   "MDLZ": "omitida: señal vieja (224 min)",
+   "LIN": "omitida: señal vieja (214 min)",
+   "MCD": "omitida: señal vieja (184 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797619237.556621,
+  "ultimo_scan": 1797619863.076698,
   "sombra": {
    "vistos": [
     "MELI",

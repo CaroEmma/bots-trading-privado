@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CRWV",
+  "symbol": "MCD",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-18",
   "status": "triggered",
-  "time": "12:35 PM",
-  "bar_start": "12:30",
-  "bar_index": 36,
-  "price": 54.53,
-  "level": 54.52,
+  "time": "10:50 AM",
+  "bar_start": "10:45",
+  "bar_index": 15,
+  "price": 282.42,
+  "level": 282.31,
   "interval": "5m",
   "opening_range": {
-    "high": 54.52,
-    "low": 50.44,
+    "high": 282.31,
+    "low": 279.73,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T18:43:49Z",
-  "reason": "the 12:30 bar closed above the range high"
+  "checked_at": "2026-12-18T18:54:11Z",
+  "reason": "the 10:45 bar closed above the range high"
 }
