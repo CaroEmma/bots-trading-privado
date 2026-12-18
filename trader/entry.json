@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "LNG",
+  "symbol": "VRTX",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-18",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 311.51,
-  "level": 311.34,
+  "time": "11:35 AM",
+  "bar_start": "11:30",
+  "bar_index": 24,
+  "price": 528.59,
+  "level": 528.35,
   "interval": "5m",
   "opening_range": {
-    "high": 311.34,
-    "low": 307.49,
+    "high": 528.35,
+    "low": 520.37,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-18T19:06:08Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-18T19:16:52Z",
+  "reason": "the 11:30 bar closed above the range high"
 }

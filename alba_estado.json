@@ -51,12 +51,18 @@
    "VRT": "omitida: señal vieja (80 min)",
    "DIS": "omitida: señal vieja (256 min)",
    "NU": "omitida: señal vieja (256 min)",
-   "LNG": "omitida: señal vieja (241 min)"
+   "LNG": "omitida: señal vieja (241 min)",
+   "NFLX": "omitida: señal vieja (241 min)",
+   "CCL": "omitida: señal vieja (231 min)",
+   "ELV": "omitida: señal vieja (216 min)",
+   "REGN": "omitida: señal vieja (191 min)",
+   "WM": "omitida: señal vieja (186 min)",
+   "VRTX": "omitida: señal vieja (161 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797620510.43361,
+  "ultimo_scan": 1797621152.15777,
   "sombra": {
    "vistos": [
     "MELI",
