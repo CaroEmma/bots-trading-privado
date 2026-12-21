@@ -45,12 +45,18 @@
    "RBRK": "omitida: señal vieja (76 min)",
    "SHOP": "omitida: señal vieja (76 min)",
    "LIN": "omitida: señal vieja (66 min)",
-   "GD": "omitida: señal vieja (61 min)"
+   "GD": "omitida: señal vieja (61 min)",
+   "CCL": "omitida: señal vieja (57 min)",
+   "AZN": "omitida: señal vieja (132 min)",
+   "PFE": "omitida: señal vieja (102 min)",
+   "FTNT": "omitida: timemachine: R promedio simulado -0.165 no es > 0",
+   "P": "omitida: señal vieja (88 min)",
+   "CRH": "omitida: señal vieja (83 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797871983.201915,
+  "ultimo_scan": 1797872677.051987,
   "sombra": {
    "vistos": [
     "ATI",
@@ -200,7 +206,8 @@
     "DUK",
     "BTI",
     "GRAL",
-    "MDB"
+    "MDB",
+    "FTNT"
    ],
    "perdidos": [
     "AXON",
