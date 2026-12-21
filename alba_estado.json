@@ -276,7 +276,9 @@
     "FSLR",
     "PLD",
     "INTC",
-    "CSX"
+    "CSX",
+    "TRGP",
+    "UL"
    ],
    "perdidos": [
     "AXON",
@@ -331,7 +333,7 @@
     "HUM",
     "FDX"
    ],
-   "ultimo_scan": 1797881612.396902,
+   "ultimo_scan": 1797882259.95365,
    "limitado": 0,
    "errores": 0
   }
