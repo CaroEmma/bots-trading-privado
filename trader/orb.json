@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-21T16:18:12Z",
+  "created_at": "2026-12-21T16:29:37Z",
   "mode": "orb",
-  "as_of": "2026-12-21 11:18 ET",
+  "as_of": "2026-12-21 11:29 ET",
   "universe": 5901,
-  "scanned": 1678,
+  "scanned": 1620,
   "failed": 0,
-  "unconfirmed": 903,
+  "unconfirmed": 888,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -262,19 +262,6 @@
       "or_high": 609.58,
       "or_low": 603.82,
       "pct_over": 0.15
-    },
-    {
-      "symbol": "OXY",
-      "setups": [
-        "orb"
-      ],
-      "price": 50.67,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 50.55,
-      "or_low": 50.15,
-      "pct_over": 0.25
     },
     {
       "symbol": "PH",
@@ -639,6 +626,19 @@
       "or_high": 77.21,
       "or_low": 72.79,
       "pct_over": 0.21
+    },
+    {
+      "symbol": "TEVA",
+      "setups": [
+        "orb"
+      ],
+      "price": 39.97,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 39.95,
+      "or_low": 39.61,
+      "pct_over": 0.05
     },
     {
       "symbol": "TPR",
@@ -1057,6 +1057,19 @@
       "pct_over": 0.19
     },
     {
+      "symbol": "CLF",
+      "setups": [
+        "orb"
+      ],
+      "price": 12.23,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 12.2,
+      "or_low": 11.91,
+      "pct_over": 0.2
+    },
+    {
       "symbol": "DE",
       "setups": [
         "orb"
@@ -1263,19 +1276,6 @@
       "or_high": 87.3,
       "or_low": 85.75,
       "pct_over": 0.06
-    },
-    {
-      "symbol": "JPM",
-      "setups": [
-        "orb"
-      ],
-      "price": 305.7,
-      "at": "10:45 AM",
-      "bar_start": "10:40",
-      "bar_index": 14,
-      "or_high": 305.45,
-      "or_low": 303.62,
-      "pct_over": 0.08
     },
     {
       "symbol": "MA",
@@ -1614,6 +1614,32 @@
       "or_high": 235.74,
       "or_low": 234.27,
       "pct_over": 0.17
+    },
+    {
+      "symbol": "TDG",
+      "setups": [
+        "orb"
+      ],
+      "price": 1284.26,
+      "at": "11:20 AM",
+      "bar_start": "11:15",
+      "bar_index": 21,
+      "or_high": 1284.0,
+      "or_low": 1273.56,
+      "pct_over": 0.02
+    },
+    {
+      "symbol": "DUK",
+      "setups": [
+        "orb"
+      ],
+      "price": 125.5,
+      "at": "11:25 AM",
+      "bar_start": "11:20",
+      "bar_index": 22,
+      "or_high": 125.48,
+      "or_low": 124.14,
+      "pct_over": 0.02
     }
   ]
 }

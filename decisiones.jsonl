@@ -1835,3 +1835,9 @@
 {"fecha": "2026-12-21", "hora": "11:18", "simbolo": "PH", "accion": "omitir", "motivo": "señal vieja (91 min)"}
 {"fecha": "2026-12-21", "hora": "11:18", "simbolo": "NCLH", "accion": "omitir", "motivo": "señal vieja (46 min)"}
 {"fecha": "2026-12-21", "hora": "11:18", "simbolo": "BAC", "accion": "omitir", "motivo": "señal vieja (41 min)"}
+{"fecha": "2026-12-21", "hora": "11:24", "simbolo": "TDG", "accion": "omitir", "motivo": "budget: No order: one share of TDG costs $1,284.26, more than your cash limit (cash $592.28 in trader/portfolio.json minus the $500 buffer = $92.28 / 1284.26). No order", "tm": {"mc_avg_R": 0.034, "p_target": 0.3155, "p_stop": 0.6287, "hist_disparos": 37, "hist_avg_R": 0.22, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 33 % (target first 31.6 % vs stop first 62.9 %)."}}
+{"fecha": "2026-12-21", "hora": "11:24", "simbolo": "BHP", "accion": "omitir", "motivo": "señal vieja (42 min)"}
+{"fecha": "2026-12-21", "hora": "11:24", "simbolo": "V", "accion": "omitir", "motivo": "señal vieja (42 min)"}
+{"fecha": "2026-12-21", "hora": "11:29", "simbolo": "DUK", "accion": "omitir", "motivo": "budget: No order: one share of DUK costs $125.51, more than your cash limit (cash $592.28 in trader/portfolio.json minus the $500 buffer = $92.28 / 125.51). No order.", "tm": {"mc_avg_R": 0.069, "p_target": 0.0607, "p_stop": 0.2773, "hist_disparos": 36, "hist_avg_R": -0.228, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 18 % (target first 6.1 % vs stop first 27.7 %)."}}
+{"fecha": "2026-12-21", "hora": "11:29", "simbolo": "SN", "accion": "omitir", "motivo": "señal vieja (43 min)"}
+{"fecha": "2026-12-21", "hora": "11:29", "simbolo": "ELV", "accion": "omitir", "motivo": "señal vieja (38 min)"}

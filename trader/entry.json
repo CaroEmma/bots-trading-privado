@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "BAC",
+  "symbol": "ELV",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-21",
   "status": "triggered",
-  "time": "10:40 AM",
-  "bar_start": "10:35",
-  "bar_index": 13,
-  "price": 46.81,
-  "level": 46.8,
+  "time": "10:55 AM",
+  "bar_start": "10:50",
+  "bar_index": 16,
+  "price": 373.74,
+  "level": 373.62,
   "interval": "5m",
   "opening_range": {
-    "high": 46.8,
-    "low": 46.56,
+    "high": 373.62,
+    "low": 371.23,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-21T16:21:58Z",
-  "reason": "the 10:35 bar closed above the range high"
+  "checked_at": "2026-12-21T16:33:19Z",
+  "reason": "the 10:50 bar closed above the range high"
 }

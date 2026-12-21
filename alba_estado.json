@@ -27,12 +27,18 @@
    "BRK.B": "omitida: señal vieja (21 min)",
    "PH": "omitida: señal vieja (91 min)",
    "NCLH": "omitida: señal vieja (46 min)",
-   "BAC": "omitida: señal vieja (41 min)"
+   "BAC": "omitida: señal vieja (41 min)",
+   "TDG": "omitida: budget: No order: one share of TDG costs $1,284.26, more than your cash limit (cash $592.28 in trader/portfolio.json minus the $500 buffer = $92.28 / 1284.26). No order",
+   "BHP": "omitida: señal vieja (42 min)",
+   "V": "omitida: señal vieja (42 min)",
+   "DUK": "omitida: budget: No order: one share of DUK costs $125.51, more than your cash limit (cash $592.28 in trader/portfolio.json minus the $500 buffer = $92.28 / 125.51). No order.",
+   "SN": "omitida: señal vieja (43 min)",
+   "ELV": "omitida: señal vieja (38 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797869892.141217,
+  "ultimo_scan": 1797870577.741473,
   "sombra": {
    "vistos": [
     "ATI",
@@ -177,7 +183,9 @@
     "CCL",
     "RCL",
     "WM",
-    "QNT"
+    "QNT",
+    "TDG",
+    "DUK"
    ],
    "perdidos": [
     "AXON",
