@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-21T19:54:56Z",
+  "created_at": "2026-12-21T20:06:38Z",
   "mode": "orb",
-  "as_of": "2026-12-21 14:54 ET",
+  "as_of": "2026-12-21 15:06 ET",
   "universe": 5901,
-  "scanned": 834,
+  "scanned": 805,
   "failed": 0,
-  "unconfirmed": 398,
+  "unconfirmed": 376,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -54,19 +54,6 @@
       "or_high": 447.79,
       "or_low": 438.69,
       "pct_over": 0.13
-    },
-    {
-      "symbol": "B",
-      "setups": [
-        "orb"
-      ],
-      "price": 34.78,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 34.63,
-      "or_low": 34.19,
-      "pct_over": 0.4
     },
     {
       "symbol": "CAT",
@@ -210,6 +197,19 @@
       "or_high": 173.96,
       "or_low": 170.65,
       "pct_over": 0.08
+    },
+    {
+      "symbol": "LHX",
+      "setups": [
+        "orb"
+      ],
+      "price": 269.14,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 268.54,
+      "or_low": 265.77,
+      "pct_over": 0.23
     },
     {
       "symbol": "LMT",
@@ -1711,20 +1711,20 @@
       "setups": [
         "orb"
       ],
-      "price": 169.18,
+      "price": 169.14,
       "at": "2:45 PM",
       "bar_start": "14:40",
       "bar_index": 62,
       "or_high": 169.09,
       "or_low": 166.46,
-      "pct_over": 0.05
+      "pct_over": 0.03
     },
     {
       "symbol": "AZO",
       "setups": [
         "orb"
       ],
-      "price": 2933.72,
+      "price": 2933.71,
       "at": "2:50 PM",
       "bar_start": "14:45",
       "bar_index": 63,
@@ -1744,6 +1744,32 @@
       "or_high": 313.71,
       "or_low": 311.5,
       "pct_over": 0.01
+    },
+    {
+      "symbol": "ANET",
+      "setups": [
+        "orb"
+      ],
+      "price": 231.35,
+      "at": "3:00 PM",
+      "bar_start": "14:55",
+      "bar_index": 65,
+      "or_high": 231.27,
+      "or_low": 227.13,
+      "pct_over": 0.03
+    },
+    {
+      "symbol": "CB",
+      "setups": [
+        "orb"
+      ],
+      "price": 354.82,
+      "at": "3:05 PM",
+      "bar_start": "15:00",
+      "bar_index": 66,
+      "or_high": 354.75,
+      "or_low": 353.36,
+      "pct_over": 0.02
     }
   ]
 }

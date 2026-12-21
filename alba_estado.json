@@ -281,7 +281,9 @@
     "UL",
     "HSY",
     "CME",
-    "AZO"
+    "AZO",
+    "ANET",
+    "CB"
    ],
    "perdidos": [
     "AXON",
@@ -336,7 +338,7 @@
     "HUM",
     "FDX"
    ],
-   "ultimo_scan": 1797882895.981212,
+   "ultimo_scan": 1797883598.108279,
    "limitado": 0,
    "errores": 0
   }
