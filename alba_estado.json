@@ -141,7 +141,22 @@
     "ABNB",
     "EXPE",
     "PINS",
-    "MAR"
+    "MAR",
+    "RBRK",
+    "DE",
+    "NCLH",
+    "GILD",
+    "BA",
+    "CLF",
+    "IR",
+    "BAC",
+    "SHOP",
+    "RDDT",
+    "VST",
+    "WMB",
+    "DASH",
+    "XYZ",
+    "U"
    ],
    "perdidos": [
     "AXON",
@@ -182,7 +197,7 @@
     "CSBR",
     "EME"
    ],
-   "ultimo_scan": 1797867244.380818,
+   "ultimo_scan": 1797867887.481428,
    "limitado": 0,
    "errores": 0
   }
