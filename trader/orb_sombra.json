@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-21T20:06:38Z",
+  "created_at": "2026-12-21T20:17:22Z",
   "mode": "orb",
-  "as_of": "2026-12-21 15:06 ET",
+  "as_of": "2026-12-21 15:17 ET",
   "universe": 5901,
-  "scanned": 805,
+  "scanned": 775,
   "failed": 0,
-  "unconfirmed": 376,
+  "unconfirmed": 362,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -54,6 +54,19 @@
       "or_high": 447.79,
       "or_low": 438.69,
       "pct_over": 0.13
+    },
+    {
+      "symbol": "B",
+      "setups": [
+        "orb"
+      ],
+      "price": 34.78,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 34.63,
+      "or_low": 34.19,
+      "pct_over": 0.4
     },
     {
       "symbol": "CAT",
@@ -667,19 +680,6 @@
       "pct_over": 0.08
     },
     {
-      "symbol": "SLB",
-      "setups": [
-        "orb"
-      ],
-      "price": 45.56,
-      "at": "10:10 AM",
-      "bar_start": "10:05",
-      "bar_index": 7,
-      "or_high": 45.53,
-      "or_low": 44.84,
-      "pct_over": 0.04
-    },
-    {
       "symbol": "BMNR",
       "setups": [
         "orb"
@@ -834,19 +834,6 @@
       "or_high": 167.9,
       "or_low": 164.0,
       "pct_over": 0.31
-    },
-    {
-      "symbol": "ABBV",
-      "setups": [
-        "orb"
-      ],
-      "price": 285.95,
-      "at": "10:25 AM",
-      "bar_start": "10:20",
-      "bar_index": 10,
-      "or_high": 285.7,
-      "or_low": 284.0,
-      "pct_over": 0.09
     },
     {
       "symbol": "BLK",
@@ -1213,19 +1200,6 @@
       "pct_over": 0.05
     },
     {
-      "symbol": "MRK",
-      "setups": [
-        "orb"
-      ],
-      "price": 136.19,
-      "at": "10:50 AM",
-      "bar_start": "10:45",
-      "bar_index": 15,
-      "or_high": 136.11,
-      "or_low": 134.77,
-      "pct_over": 0.06
-    },
-    {
       "symbol": "NEE",
       "setups": [
         "orb"
@@ -1538,6 +1512,19 @@
       "pct_over": 0.02
     },
     {
+      "symbol": "FDX",
+      "setups": [
+        "orb"
+      ],
+      "price": 302.31,
+      "at": "12:40 PM",
+      "bar_start": "12:35",
+      "bar_index": 37,
+      "or_high": 301.66,
+      "or_low": 300.38,
+      "pct_over": 0.22
+    },
+    {
       "symbol": "HLT",
       "setups": [
         "orb"
@@ -1750,13 +1737,13 @@
       "setups": [
         "orb"
       ],
-      "price": 231.35,
+      "price": 231.28,
       "at": "3:00 PM",
       "bar_start": "14:55",
       "bar_index": 65,
       "or_high": 231.27,
       "or_low": 227.13,
-      "pct_over": 0.03
+      "pct_over": 0.0
     },
     {
       "symbol": "CB",
