@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "SMCI": {
-   "orden_id": "7633ccbc-4dd6-4bfa-82f8-69182a3e3c0f",
-   "qty": 3,
-   "entrada": 26.64,
-   "stop": 26.32,
-   "target": 27.43,
-   "fecha": "2026-12-21",
-   "hora": "13:13",
-   "max_loss": 1.11,
-   "tm": {
-    "mc_avg_R": 0.068,
-    "p_target": 0.1307,
-    "p_stop": 0.4048,
-    "hist_disparos": 28,
-    "hist_avg_R": -0.086,
-    "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 13.1 % vs stop first 40.5 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-21",
   "entradas": 2,
-  "pnl": 1.009999999999991,
-  "r": 4.590909090908776,
+  "pnl": 0.6199999999999939,
+  "r": 4.18465909090878,
   "evaluados": {
    "ATI": "omitida: budget: No order: one share of ATI costs $215.49, more than your cash limit (cash $591.27 in trader/portfolio.json minus the $500 buffer = $91.27 / 215.49). No order.",
    "DUOL": "omitida: budget: No order: one share of DUOL costs $177.93, more than your cash limit (cash $591.27 in trader/portfolio.json minus the $500 buffer = $91.27 / 177.93). No order.",

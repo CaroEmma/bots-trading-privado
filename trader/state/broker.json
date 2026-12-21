@@ -1409,6 +1409,16 @@
       "qty": "3",
       "price": 26.64,
       "plain": "BUY 3 SMCI at 26.64"
+    },
+    {
+      "at": "2026-12-21T15:40:23-05:00",
+      "date": "2026-12-21",
+      "status": "filled",
+      "symbol": "SMCI",
+      "side": "sell",
+      "qty": "3",
+      "price": 26.51,
+      "plain": "SELL 3 SMCI at 26.51"
     }
   ]
 }
