@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "ATI": "omitida: budget: No order: one share of ATI costs $215.49, more than your cash limit (cash $591.27 in trader/portfolio.json minus the $500 buffer = $91.27 / 215.49). No order.",
+   "DUOL": "omitida: budget: No order: one share of DUOL costs $177.93, more than your cash limit (cash $591.27 in trader/portfolio.json minus the $500 buffer = $91.27 / 177.93). No order.",
+   "HAL": "omitida: timemachine: R promedio simulado -0.034 no es > 0"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1797864654.111147,
+  "sombra": {
+   "vistos": [
+    "ATI",
+    "DUOL",
+    "HAL",
+    "PBR",
+    "PH",
+    "CAT",
+    "MLM",
+    "SHW",
+    "IMAX",
+    "RIO",
+    "AZN",
+    "FER",
+    "SNY",
+    "VMRK",
+    "MCO"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }
