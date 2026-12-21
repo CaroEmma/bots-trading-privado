@@ -39,12 +39,18 @@
    "PSX": "omitida: señal vieja (94 min)",
    "CRCL": "omitida: señal vieja (95 min)",
    "SLB": "omitida: señal vieja (95 min)",
-   "BLK": "omitida: señal vieja (80 min)"
+   "BLK": "omitida: señal vieja (80 min)",
+   "ISRG": "omitida: señal vieja (106 min)",
+   "KKR": "omitida: señal vieja (101 min)",
+   "RBRK": "omitida: señal vieja (76 min)",
+   "SHOP": "omitida: señal vieja (76 min)",
+   "LIN": "omitida: señal vieja (66 min)",
+   "GD": "omitida: señal vieja (61 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797871278.934421,
+  "ultimo_scan": 1797871983.201915,
   "sombra": {
    "vistos": [
     "ATI",
@@ -193,7 +199,8 @@
     "TDG",
     "DUK",
     "BTI",
-    "GRAL"
+    "GRAL",
+    "MDB"
    ],
    "perdidos": [
     "AXON",
