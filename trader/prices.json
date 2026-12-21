@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-21T16:33:17Z",
+  "as_of": "2026-12-21T18:17:06Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -115,7 +115,8 @@
     "ATI": 215.35,
     "DUOL": 177.54,
     "OTIS": 69.17,
-    "DUK": 125.505
+    "DUK": 125.505,
+    "SMCI": 26.645
   },
   "detail": {
     "SPCX": {
@@ -795,6 +796,12 @@
       "time": "2026-12-21T16:33:15Z",
       "source": "yahoo",
       "fetched": "2026-12-21T16:33:17Z"
+    },
+    "SMCI": {
+      "prev_close": 26.06,
+      "time": "2026-12-21T18:17:03Z",
+      "source": "yahoo",
+      "fetched": "2026-12-21T18:17:06Z"
     }
   }
 }

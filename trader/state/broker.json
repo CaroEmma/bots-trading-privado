@@ -1383,6 +1383,32 @@
       "qty": "1",
       "price": 70.19,
       "plain": "SELL 1 OTIS at 70.19"
+    },
+    {
+      "at": "2026-12-21T13:13-05:00",
+      "date": "2026-12-21",
+      "index": 1,
+      "fingerprint": "7388f1004150aaac",
+      "symbol": "SMCI",
+      "side": "buy",
+      "qty": "3",
+      "kind": "entry",
+      "max_loss": 1.11,
+      "stop": 26.32,
+      "plain": "buy 3 SMCI (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "7633ccbc-4dd6-4bfa-82f8-69182a3e3c0f",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-21T13:17:06-05:00",
+      "date": "2026-12-21",
+      "status": "filled",
+      "symbol": "SMCI",
+      "side": "buy",
+      "qty": "3",
+      "price": 26.64,
+      "plain": "BUY 3 SMCI at 26.64"
     }
   ]
 }

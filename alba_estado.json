@@ -1,8 +1,27 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "SMCI": {
+   "orden_id": "7633ccbc-4dd6-4bfa-82f8-69182a3e3c0f",
+   "qty": 3,
+   "entrada": 26.64,
+   "stop": 26.32,
+   "target": 27.43,
+   "fecha": "2026-12-21",
+   "hora": "13:13",
+   "max_loss": 1.11,
+   "tm": {
+    "mc_avg_R": 0.068,
+    "p_target": 0.1307,
+    "p_stop": 0.4048,
+    "hist_disparos": 28,
+    "hist_avg_R": -0.086,
+    "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 13.1 % vs stop first 40.5 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-21",
-  "entradas": 1,
+  "entradas": 2,
   "pnl": 1.009999999999991,
   "r": 4.590909090908776,
   "evaluados": {
@@ -81,12 +100,16 @@
    "TPR": "omitida: señal vieja (174 min)",
    "TMO": "omitida: señal vieja (155 min)",
    "TEAM": "omitida: señal vieja (60 min)",
-   "VRT": "omitida: señal vieja (170 min)"
+   "VRT": "omitida: señal vieja (170 min)",
+   "AGNC": "omitida: señal vieja (121 min)",
+   "ABNB": "omitida: señal vieja (161 min)",
+   "EXPE": "omitida: señal vieja (161 min)",
+   "SMCI": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797876113.924847,
+  "ultimo_scan": 1797876797.396967,
   "sombra": {
    "vistos": [
     "ATI",
@@ -247,7 +270,9 @@
     "HLT",
     "LULU",
     "LSCC",
-    "CSCO"
+    "CSCO",
+    "NKE",
+    "SMCI"
    ],
    "perdidos": [
     "AXON",
@@ -292,7 +317,8 @@
     "A",
     "GD",
     "FOXA",
-    "HPQ"
+    "HPQ",
+    "AGNC"
    ],
    "ultimo_scan": 1797868604.030311,
    "limitado": 0,
