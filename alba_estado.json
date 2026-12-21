@@ -33,12 +33,18 @@
    "V": "omitida: señal vieja (42 min)",
    "DUK": "omitida: budget: No order: one share of DUK costs $125.51, more than your cash limit (cash $592.28 in trader/portfolio.json minus the $500 buffer = $92.28 / 125.51). No order.",
    "SN": "omitida: señal vieja (43 min)",
-   "ELV": "omitida: señal vieja (38 min)"
+   "ELV": "omitida: señal vieja (38 min)",
+   "CAT": "omitida: señal vieja (109 min)",
+   "SCHW": "omitida: señal vieja (104 min)",
+   "PSX": "omitida: señal vieja (94 min)",
+   "CRCL": "omitida: señal vieja (95 min)",
+   "SLB": "omitida: señal vieja (95 min)",
+   "BLK": "omitida: señal vieja (80 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797870577.741473,
+  "ultimo_scan": 1797871278.934421,
   "sombra": {
    "vistos": [
     "ATI",
@@ -185,7 +191,9 @@
     "WM",
     "QNT",
     "TDG",
-    "DUK"
+    "DUK",
+    "BTI",
+    "GRAL"
    ],
    "perdidos": [
     "AXON",
@@ -227,7 +235,8 @@
     "EME",
     "WST",
     "SN",
-    "A"
+    "A",
+    "GD"
    ],
    "ultimo_scan": 1797868604.030311,
    "limitado": 0,
