@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "AAPL",
+  "symbol": "BAC",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-21",
   "status": "triggered",
-  "time": "11:00 AM",
-  "bar_start": "10:55",
-  "bar_index": 17,
-  "price": 341.49,
-  "level": 341.44,
+  "time": "10:40 AM",
+  "bar_start": "10:35",
+  "bar_index": 13,
+  "price": 46.81,
+  "level": 46.8,
   "interval": "5m",
   "opening_range": {
-    "high": 341.44,
-    "low": 336.11,
+    "high": 46.8,
+    "low": 46.56,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-21T16:11:22Z",
-  "reason": "the 10:55 bar closed above the range high"
+  "checked_at": "2026-12-21T16:21:58Z",
+  "reason": "the 10:35 bar closed above the range high"
 }
