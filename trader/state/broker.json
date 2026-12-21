@@ -1373,6 +1373,16 @@
       "qty": "1",
       "price": 69.18,
       "plain": "BUY 1 OTIS at 69.18"
+    },
+    {
+      "at": "2026-12-21T11:01:45-05:00",
+      "date": "2026-12-21",
+      "status": "filled",
+      "symbol": "OTIS",
+      "side": "sell",
+      "qty": "1",
+      "price": 70.19,
+      "plain": "SELL 1 OTIS at 70.19"
     }
   ]
 }

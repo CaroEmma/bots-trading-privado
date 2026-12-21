@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "OTIS": {
-   "orden_id": "44bb2023-9659-4048-90f7-001db7cee2c6",
-   "qty": 1,
-   "entrada": 69.18,
-   "stop": 68.96,
-   "target": 70.19,
-   "fecha": "2026-12-21",
-   "hora": "10:06",
-   "max_loss": 0.41,
-   "tm": {
-    "mc_avg_R": 0.163,
-    "p_target": 0.3083,
-    "p_stop": 0.5196,
-    "hist_disparos": 32,
-    "hist_avg_R": 0.091,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 37 % (target first 30.8 % vs stop first 52.0 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-21",
   "entradas": 1,
-  "pnl": 0.0,
-  "r": 0.0,
+  "pnl": 1.009999999999991,
+  "r": 4.590909090908776,
   "evaluados": {
    "ATI": "omitida: budget: No order: one share of ATI costs $215.49, more than your cash limit (cash $591.27 in trader/portfolio.json minus the $500 buffer = $91.27 / 215.49). No order.",
    "DUOL": "omitida: budget: No order: one share of DUOL costs $177.93, more than your cash limit (cash $591.27 in trader/portfolio.json minus the $500 buffer = $91.27 / 177.93). No order.",
@@ -34,12 +15,18 @@
    "AMT": "omitida: timemachine: R promedio simulado -0.147 no es > 0",
    "GM": "omitida: timemachine: R promedio simulado -0.027 no es > 0",
    "ARGX": "omitida: timemachine: R promedio simulado -0.014 no es > 0",
-   "OTIS": "COMPRADA"
+   "OTIS": "COMPRADA",
+   "FCX": "omitida: señal vieja (45 min)",
+   "META": "omitida: señal vieja (45 min)",
+   "ALL": "omitida: señal vieja (15 min)",
+   "PNC": "omitida: señal vieja (16 min)",
+   "XEL": "omitida: señal vieja (16 min)",
+   "AAPL": "omitida: señal vieja (11 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797865588.478229,
+  "ultimo_scan": 1797869245.755739,
   "sombra": {
    "vistos": [
     "ATI",
@@ -177,7 +164,12 @@
     "PNC",
     "SPGI",
     "VZ",
-    "APP"
+    "APP",
+    "AAPL",
+    "MCD",
+    "HOOD",
+    "CCL",
+    "RCL"
    ],
    "perdidos": [
     "AXON",
@@ -217,7 +209,8 @@
     "CHWY",
     "CSBR",
     "EME",
-    "WST"
+    "WST",
+    "SN"
    ],
    "ultimo_scan": 1797868604.030311,
    "limitado": 0,

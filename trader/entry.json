@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "OTIS",
+  "symbol": "AAPL",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-21",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 69.37,
-  "level": 69.36,
+  "time": "11:00 AM",
+  "bar_start": "10:55",
+  "bar_index": 17,
+  "price": 341.49,
+  "level": 341.44,
   "interval": "5m",
   "opening_range": {
-    "high": 69.36,
-    "low": 68.56,
+    "high": 341.44,
+    "low": 336.11,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-21T15:10:09Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-21T16:11:22Z",
+  "reason": "the 10:55 bar closed above the range high"
 }
