@@ -274,7 +274,8 @@
     "NKE",
     "SMCI",
     "FSLR",
-    "PLD"
+    "PLD",
+    "INTC"
    ],
    "perdidos": [
     "AXON",
@@ -323,7 +324,7 @@
     "AGNC",
     "SO"
    ],
-   "ultimo_scan": 1797878212.434647,
+   "ultimo_scan": 1797878904.894319,
    "limitado": 0,
    "errores": 0
   }
