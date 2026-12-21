@@ -156,7 +156,28 @@
     "WMB",
     "DASH",
     "XYZ",
-    "U"
+    "U",
+    "V",
+    "BHP",
+    "JNJ",
+    "LIN",
+    "CRH",
+    "ALL",
+    "MA",
+    "P",
+    "SNOW",
+    "JPM",
+    "EQT",
+    "NEE",
+    "ICE",
+    "DIS",
+    "XEL",
+    "BRK.B",
+    "ELV",
+    "PNC",
+    "SPGI",
+    "VZ",
+    "APP"
    ],
    "perdidos": [
     "AXON",
@@ -195,9 +216,10 @@
     "SNAP",
     "CHWY",
     "CSBR",
-    "EME"
+    "EME",
+    "WST"
    ],
-   "ultimo_scan": 1797867887.481428,
+   "ultimo_scan": 1797868604.030311,
    "limitado": 0,
    "errores": 0
   }
