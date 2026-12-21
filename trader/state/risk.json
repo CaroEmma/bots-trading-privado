@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-18",
-  "now_new_york": "2026-12-18 09:59",
+  "date": "2026-12-21",
+  "now_new_york": "2026-12-21 10:10",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "CHYM",
+      "symbol": "OTIS",
       "side": "buy",
       "kind": "entry",
-      "amount": "2 shares",
-      "value_usd": 69.08,
-      "entry_ref": 34.54,
+      "amount": "1 shares",
+      "value_usd": 69.37,
+      "entry_ref": 69.37,
       "entry_ref_from": "plan",
-      "stop": 34.23,
-      "target": 35.16,
-      "risk_per_share": 0.31,
-      "max_loss": 0.62,
+      "stop": 68.96,
+      "target": 70.19,
+      "risk_per_share": 0.41,
+      "max_loss": 0.41,
       "reward_risk": 2.0,
-      "fingerprint": "06e723cd05bf8da5",
+      "fingerprint": "05a72f4b2101593e",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 34.54 (the plan's entry), stop 34.23, target 35.16: risk 0.31 a share",
-        "max loss $0.62 (limit $50), reward:risk 2.00 (min 1)",
+        "entry 69.37 (the plan's entry), stop 68.96, target 70.19: risk 0.41 a share",
+        "max loss $0.41 (limit $50), reward:risk 2.00 (min 1)",
         "today before this: 0 of 3 trades, $0 of $150 daily loss"
       ]
     }
@@ -31,14 +31,14 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 522.82,
+  "cash_after": 521.9,
   "today": {
     "orders_placed": 0,
     "entries_placed": 0,
     "loss_at_risk": 0.0,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-18T14:59:18Z",
-  "checked_at": "2026-12-18T14:59:18Z",
+  "prices_as_of": "2026-12-21T15:10:10Z",
+  "checked_at": "2026-12-21T15:10:11Z",
   "orders_file": "trader/orders.json"
 }

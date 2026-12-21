@@ -1347,6 +1347,32 @@
       "qty": "2",
       "price": 34.21,
       "plain": "SELL 2 CHYM at 34.21"
+    },
+    {
+      "at": "2026-12-21T10:06-05:00",
+      "date": "2026-12-21",
+      "index": 1,
+      "fingerprint": "05a72f4b2101593e",
+      "symbol": "OTIS",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.41,
+      "stop": 68.96,
+      "plain": "buy 1 OTIS (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "44bb2023-9659-4048-90f7-001db7cee2c6",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-21T10:10:14-05:00",
+      "date": "2026-12-21",
+      "status": "filled",
+      "symbol": "OTIS",
+      "side": "buy",
+      "qty": "1",
+      "price": 69.18,
+      "plain": "BUY 1 OTIS at 69.18"
     }
   ]
 }
