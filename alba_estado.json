@@ -69,12 +69,18 @@
    "RIVN": "omitida: señal vieja (147 min)",
    "O": "omitida: timemachine: R promedio simulado -0.03 no es > 0",
    "RDDT": "omitida: señal vieja (123 min)",
-   "CVS": "omitida: señal vieja (13 min)"
+   "CVS": "omitida: señal vieja (13 min)",
+   "UNH": "omitida: timemachine: R promedio simulado -0.025 no es > 0",
+   "CAH": "omitida: señal vieja (174 min)",
+   "HLT": "omitida: timemachine: R promedio simulado -0.025 no es > 0",
+   "CSCO": "omitida: timemachine: R promedio simulado -0.066 no es > 0",
+   "FOXA": "omitida: señal vieja (129 min)",
+   "TLN": "omitida: señal vieja (159 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797874768.049529,
+  "ultimo_scan": 1797875419.953708,
   "sombra": {
    "vistos": [
     "ATI",
@@ -230,7 +236,12 @@
     "CVS",
     "ECHO",
     "O",
-    "LNG"
+    "LNG",
+    "UNH",
+    "HLT",
+    "LULU",
+    "LSCC",
+    "CSCO"
    ],
    "perdidos": [
     "AXON",
@@ -273,7 +284,9 @@
     "WST",
     "SN",
     "A",
-    "GD"
+    "GD",
+    "FOXA",
+    "HPQ"
    ],
    "ultimo_scan": 1797868604.030311,
    "limitado": 0,
