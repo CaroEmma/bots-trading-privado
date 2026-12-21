@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-21T17:04:37Z",
+  "created_at": "2026-12-21T17:16:08Z",
   "mode": "orb",
-  "as_of": "2026-12-21 12:04 ET",
+  "as_of": "2026-12-21 12:16 ET",
   "universe": 5901,
-  "scanned": 1400,
+  "scanned": 1330,
   "failed": 0,
-  "unconfirmed": 750,
+  "unconfirmed": 704,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -550,6 +550,19 @@
       "pct_over": 0.33
     },
     {
+      "symbol": "TEL",
+      "setups": [
+        "orb"
+      ],
+      "price": 219.61,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 219.48,
+      "or_low": 212.91,
+      "pct_over": 0.06
+    },
+    {
       "symbol": "TEM",
       "setups": [
         "orb"
@@ -626,6 +639,19 @@
       "or_high": 247.68,
       "or_low": 244.78,
       "pct_over": 0.04
+    },
+    {
+      "symbol": "RBLX",
+      "setups": [
+        "orb"
+      ],
+      "price": 77.37,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 77.21,
+      "or_low": 72.79,
+      "pct_over": 0.21
     },
     {
       "symbol": "TPR",
@@ -756,6 +782,19 @@
       "or_high": 12.78,
       "or_low": 12.47,
       "pct_over": 0.2
+    },
+    {
+      "symbol": "BX",
+      "setups": [
+        "orb"
+      ],
+      "price": 115.08,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 8,
+      "or_high": 114.66,
+      "or_low": 114.0,
+      "pct_over": 0.37
     },
     {
       "symbol": "CDE",
@@ -1226,19 +1265,6 @@
       "pct_over": 0.15
     },
     {
-      "symbol": "XYZ",
-      "setups": [
-        "orb"
-      ],
-      "price": 75.1,
-      "at": "10:40 AM",
-      "bar_start": "10:35",
-      "bar_index": 13,
-      "or_high": 74.91,
-      "or_low": 74.12,
-      "pct_over": 0.25
-    },
-    {
       "symbol": "BHP",
       "setups": [
         "orb"
@@ -1627,6 +1653,19 @@
       "or_high": 193.94,
       "or_low": 191.03,
       "pct_over": 0.04
+    },
+    {
+      "symbol": "TEAM",
+      "setups": [
+        "orb"
+      ],
+      "price": 130.37,
+      "at": "12:05 PM",
+      "bar_start": "12:00",
+      "bar_index": 30,
+      "or_high": 130.23,
+      "or_low": 127.55,
+      "pct_over": 0.1
     }
   ]
 }

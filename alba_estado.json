@@ -51,12 +51,18 @@
    "PFE": "omitida: señal vieja (102 min)",
    "FTNT": "omitida: timemachine: R promedio simulado -0.165 no es > 0",
    "P": "omitida: señal vieja (88 min)",
-   "CRH": "omitida: señal vieja (83 min)"
+   "CRH": "omitida: señal vieja (83 min)",
+   "TEL": "omitida: señal vieja (134 min)",
+   "MRK": "omitida: señal vieja (84 min)",
+   "MCD": "omitida: señal vieja (74 min)",
+   "MDB": "omitida: señal vieja (30 min)",
+   "MCO": "omitida: señal vieja (150 min)",
+   "NEM": "omitida: señal vieja (115 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797872677.051987,
+  "ultimo_scan": 1797873368.075945,
   "sombra": {
    "vistos": [
     "ATI",
@@ -207,7 +213,8 @@
     "BTI",
     "GRAL",
     "MDB",
-    "FTNT"
+    "FTNT",
+    "TEAM"
    ],
    "perdidos": [
     "AXON",

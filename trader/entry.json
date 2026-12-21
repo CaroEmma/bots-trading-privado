@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CRH",
+  "symbol": "NEM",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-21",
   "status": "triggered",
-  "time": "10:45 AM",
-  "bar_start": "10:40",
-  "bar_index": 14,
-  "price": 87.35,
-  "level": 87.3,
+  "time": "10:25 AM",
+  "bar_start": "10:20",
+  "bar_index": 10,
+  "price": 106.42,
+  "level": 106.35,
   "interval": "5m",
   "opening_range": {
-    "high": 87.3,
-    "low": 85.75,
+    "high": 106.35,
+    "low": 104.9,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-21T17:08:19Z",
-  "reason": "the 10:40 bar closed above the range high"
+  "checked_at": "2026-12-21T17:20:05Z",
+  "reason": "the 10:20 bar closed above the range high"
 }
