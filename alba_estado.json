@@ -63,12 +63,18 @@
    "SNOW": "omitida: señal vieja (95 min)",
    "VZ": "omitida: señal vieja (96 min)",
    "HONA": "omitida: señal vieja (161 min)",
-   "ABT": "omitida: señal vieja (146 min)"
+   "ABT": "omitida: señal vieja (146 min)",
+   "BTI": "omitida: señal vieja (62 min)",
+   "CRS": "omitida: señal vieja (147 min)",
+   "RIVN": "omitida: señal vieja (147 min)",
+   "O": "omitida: timemachine: R promedio simulado -0.03 no es > 0",
+   "RDDT": "omitida: señal vieja (123 min)",
+   "CVS": "omitida: señal vieja (13 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797874071.788523,
+  "ultimo_scan": 1797874768.049529,
   "sombra": {
    "vistos": [
     "ATI",
@@ -220,7 +226,11 @@
     "GRAL",
     "MDB",
     "FTNT",
-    "TEAM"
+    "TEAM",
+    "CVS",
+    "ECHO",
+    "O",
+    "LNG"
    ],
    "perdidos": [
     "AXON",

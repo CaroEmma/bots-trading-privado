@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ABT",
+  "symbol": "CVS",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-21",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 105.49,
-  "level": 105.4,
+  "time": "12:30 PM",
+  "bar_start": "12:25",
+  "bar_index": 35,
+  "price": 79.07,
+  "level": 79.0,
   "interval": "5m",
   "opening_range": {
-    "high": 105.4,
-    "low": 103.99,
+    "high": 79.0,
+    "low": 77.83,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-21T17:31:44Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-21T17:43:11Z",
+  "reason": "the 12:25 bar closed above the range high"
 }
