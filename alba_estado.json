@@ -275,7 +275,8 @@
     "SMCI",
     "FSLR",
     "PLD",
-    "INTC"
+    "INTC",
+    "CSX"
    ],
    "perdidos": [
     "AXON",
@@ -322,9 +323,11 @@
     "FOXA",
     "HPQ",
     "AGNC",
-    "SO"
+    "SO",
+    "IQV",
+    "NRG"
    ],
-   "ultimo_scan": 1797878904.894319,
+   "ultimo_scan": 1797879560.546168,
    "limitado": 0,
    "errores": 0
   }
