@@ -327,9 +327,11 @@
     "IQV",
     "NRG",
     "CFG",
-    "GKOS"
+    "GKOS",
+    "HUM",
+    "FDX"
    ],
-   "ultimo_scan": 1797880914.537945,
+   "ultimo_scan": 1797881612.396902,
    "limitado": 0,
    "errores": 0
   }
