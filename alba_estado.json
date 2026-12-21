@@ -57,12 +57,18 @@
    "MCD": "omitida: señal vieja (74 min)",
    "MDB": "omitida: señal vieja (30 min)",
    "MCO": "omitida: señal vieja (150 min)",
-   "NEM": "omitida: señal vieja (115 min)"
+   "NEM": "omitida: señal vieja (115 min)",
+   "DE": "omitida: señal vieja (110 min)",
+   "MA": "omitida: señal vieja (100 min)",
+   "SNOW": "omitida: señal vieja (95 min)",
+   "VZ": "omitida: señal vieja (96 min)",
+   "HONA": "omitida: señal vieja (161 min)",
+   "ABT": "omitida: señal vieja (146 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797873368.075945,
+  "ultimo_scan": 1797874071.788523,
   "sombra": {
    "vistos": [
     "ATI",

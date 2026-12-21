@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "NEM",
+  "symbol": "ABT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-21",
   "status": "triggered",
-  "time": "10:25 AM",
-  "bar_start": "10:20",
-  "bar_index": 10,
-  "price": 106.42,
-  "level": 106.35,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 105.49,
+  "level": 105.4,
   "interval": "5m",
   "opening_range": {
-    "high": 106.35,
-    "low": 104.9,
+    "high": 105.4,
+    "low": 103.99,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-21T17:20:05Z",
-  "reason": "the 10:20 bar closed above the range high"
+  "checked_at": "2026-12-21T17:31:44Z",
+  "reason": "the 10:00 bar closed above the range high"
 }
