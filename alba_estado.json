@@ -110,7 +110,23 @@
     "RIVN",
     "TWLO",
     "FRO",
-    "COIN"
+    "COIN",
+    "AU",
+    "AG",
+    "TLN",
+    "VRT",
+    "CDE",
+    "NET",
+    "CI",
+    "BMNR",
+    "BX",
+    "MSTR",
+    "FCX",
+    "META",
+    "PFE",
+    "MSFT",
+    "TECK",
+    "TMUS"
    ],
    "perdidos": [
     "AXON",
@@ -148,9 +164,10 @@
     "ALB",
     "SNAP",
     "CHWY",
-    "CSBR"
+    "CSBR",
+    "EME"
    ],
-   "ultimo_scan": 1797865893.17333,
+   "ultimo_scan": 1797866542.943601,
    "limitado": 0,
    "errores": 0
   }
