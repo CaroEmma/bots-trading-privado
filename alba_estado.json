@@ -272,7 +272,9 @@
     "LSCC",
     "CSCO",
     "NKE",
-    "SMCI"
+    "SMCI",
+    "FSLR",
+    "PLD"
    ],
    "perdidos": [
     "AXON",
@@ -320,7 +322,7 @@
     "HPQ",
     "AGNC"
    ],
-   "ultimo_scan": 1797868604.030311,
+   "ultimo_scan": 1797877504.620153,
    "limitado": 0,
    "errores": 0
   }
