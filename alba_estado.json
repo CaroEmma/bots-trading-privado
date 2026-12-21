@@ -75,12 +75,18 @@
    "HLT": "omitida: timemachine: R promedio simulado -0.025 no es > 0",
    "CSCO": "omitida: timemachine: R promedio simulado -0.066 no es > 0",
    "FOXA": "omitida: señal vieja (129 min)",
-   "TLN": "omitida: señal vieja (159 min)"
+   "TLN": "omitida: señal vieja (159 min)",
+   "ABBV": "omitida: señal vieja (154 min)",
+   "WST": "omitida: señal vieja (134 min)",
+   "TPR": "omitida: señal vieja (174 min)",
+   "TMO": "omitida: señal vieja (155 min)",
+   "TEAM": "omitida: señal vieja (60 min)",
+   "VRT": "omitida: señal vieja (170 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797875419.953708,
+  "ultimo_scan": 1797876113.924847,
   "sombra": {
    "vistos": [
     "ATI",
