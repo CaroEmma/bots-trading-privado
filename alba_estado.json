@@ -126,7 +126,22 @@
     "PFE",
     "MSFT",
     "TECK",
-    "TMUS"
+    "TMUS",
+    "BLK",
+    "NEM",
+    "ABBV",
+    "UPS",
+    "CMG",
+    "DHR",
+    "WDAY",
+    "NLY",
+    "MRK",
+    "ROL",
+    "TMO",
+    "ABNB",
+    "EXPE",
+    "PINS",
+    "MAR"
    ],
    "perdidos": [
     "AXON",
@@ -167,7 +182,7 @@
     "CSBR",
     "EME"
    ],
-   "ultimo_scan": 1797866542.943601,
+   "ultimo_scan": 1797867244.380818,
    "limitado": 0,
    "errores": 0
   }
