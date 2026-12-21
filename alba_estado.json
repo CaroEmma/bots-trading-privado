@@ -278,7 +278,10 @@
     "INTC",
     "CSX",
     "TRGP",
-    "UL"
+    "UL",
+    "HSY",
+    "CME",
+    "AZO"
    ],
    "perdidos": [
     "AXON",
@@ -333,7 +336,7 @@
     "HUM",
     "FDX"
    ],
-   "ultimo_scan": 1797882259.95365,
+   "ultimo_scan": 1797882895.981212,
    "limitado": 0,
    "errores": 0
   }
