@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-22T20:05:28Z",
+  "created_at": "2026-12-22T20:15:55Z",
   "mode": "orb",
-  "as_of": "2026-12-22 15:05 ET",
+  "as_of": "2026-12-22 15:15 ET",
   "universe": 5900,
-  "scanned": 689,
+  "scanned": 678,
   "failed": 0,
-  "unconfirmed": 302,
+  "unconfirmed": 296,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -16,6 +16,19 @@
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
+    {
+      "symbol": "AEM",
+      "setups": [
+        "orb"
+      ],
+      "price": 169.29,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 168.58,
+      "or_low": 165.4,
+      "pct_over": 0.42
+    },
     {
       "symbol": "AGLT",
       "setups": [
@@ -41,19 +54,6 @@
       "or_high": 280.4,
       "or_low": 277.0,
       "pct_over": 0.02
-    },
-    {
-      "symbol": "COP",
-      "setups": [
-        "orb"
-      ],
-      "price": 135.75,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 135.47,
-      "or_low": 134.03,
-      "pct_over": 0.21
     },
     {
       "symbol": "DVN",
@@ -1083,6 +1083,19 @@
       "pct_over": 0.16
     },
     {
+      "symbol": "PH",
+      "setups": [
+        "orb"
+      ],
+      "price": 943.62,
+      "at": "10:30 AM",
+      "bar_start": "10:25",
+      "bar_index": 11,
+      "or_high": 943.45,
+      "or_low": 934.26,
+      "pct_over": 0.02
+    },
+    {
       "symbol": "SE",
       "setups": [
         "orb"
@@ -1133,32 +1146,6 @@
       "or_high": 306.68,
       "or_low": 305.12,
       "pct_over": 0.05
-    },
-    {
-      "symbol": "TLN",
-      "setups": [
-        "orb"
-      ],
-      "price": 419.4,
-      "at": "10:40 AM",
-      "bar_start": "10:35",
-      "bar_index": 13,
-      "or_high": 419.36,
-      "or_low": 412.54,
-      "pct_over": 0.01
-    },
-    {
-      "symbol": "DRI",
-      "setups": [
-        "orb"
-      ],
-      "price": 245.19,
-      "at": "10:45 AM",
-      "bar_start": "10:40",
-      "bar_index": 14,
-      "or_high": 245.0,
-      "or_low": 242.34,
-      "pct_over": 0.08
     },
     {
       "symbol": "ENTG",
@@ -1551,6 +1538,19 @@
       "pct_over": 0.03
     },
     {
+      "symbol": "TSM",
+      "setups": [
+        "orb"
+      ],
+      "price": 345.41,
+      "at": "1:45 PM",
+      "bar_start": "13:40",
+      "bar_index": 50,
+      "or_high": 345.0,
+      "or_low": 341.73,
+      "pct_over": 0.12
+    },
+    {
       "symbol": "UAL",
       "setups": [
         "orb"
@@ -1627,6 +1627,19 @@
       "or_high": 17.15,
       "or_low": 16.78,
       "pct_over": 0.2
+    },
+    {
+      "symbol": "EXPE",
+      "setups": [
+        "orb"
+      ],
+      "price": 239.3,
+      "at": "2:25 PM",
+      "bar_start": "14:20",
+      "bar_index": 58,
+      "or_high": 239.0,
+      "or_low": 236.25,
+      "pct_over": 0.13
     },
     {
       "symbol": "AMAT",

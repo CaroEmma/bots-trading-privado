@@ -352,9 +352,11 @@
     "IBKR",
     "FDX",
     "FOXA",
-    "FROG"
+    "FROG",
+    "APA",
+    "EXPE"
    ],
-   "ultimo_scan": 1797969928.181893,
+   "ultimo_scan": 1797970555.27898,
    "limitado": 0,
    "errores": 0
   }
