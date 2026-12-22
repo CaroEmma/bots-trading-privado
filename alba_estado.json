@@ -49,12 +49,18 @@
    "NU": "omitida: señal vieja (195 min)",
    "PH": "omitida: señal vieja (165 min)",
    "BX": "omitida: señal vieja (190 min)",
-   "ACN": "omitida: señal vieja (180 min)"
+   "ACN": "omitida: señal vieja (180 min)",
+   "NEE": "omitida: señal vieja (186 min)",
+   "MCO": "omitida: señal vieja (181 min)",
+   "SOFI": "omitida: señal vieja (181 min)",
+   "SMCI": "omitida: señal vieja (92 min)",
+   "COR": "omitida: timemachine: R promedio simulado -0.058 no es > 0",
+   "SN": "omitida: señal vieja (212 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797963133.038142,
+  "ultimo_scan": 1797963834.464135,
   "sombra": {
    "vistos": [
     "EPD",
@@ -201,7 +207,8 @@
     "OKTA",
     "P",
     "MSI",
-    "HPE"
+    "HPE",
+    "COR"
    ],
    "perdidos": [
     "CDE",

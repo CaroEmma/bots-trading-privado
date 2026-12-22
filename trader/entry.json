@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ACN",
+  "symbol": "SN",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-22",
   "status": "triggered",
-  "time": "10:15 AM",
-  "bar_start": "10:10",
-  "bar_index": 8,
-  "price": 223.74,
-  "level": 223.66,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 253.76,
+  "level": 253.64,
   "interval": "5m",
   "opening_range": {
-    "high": 223.66,
-    "low": 220.01,
+    "high": 253.64,
+    "low": 250.61,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-22T18:15:57Z",
-  "reason": "the 10:10 bar closed above the range high"
+  "checked_at": "2026-12-22T18:27:30Z",
+  "reason": "the 9:50 bar closed above the range high"
 }
