@@ -190,7 +190,9 @@
     "S",
     "NVS",
     "F",
-    "DAL"
+    "DAL",
+    "DE",
+    "TPR"
    ],
    "perdidos": [
     "CDE",
@@ -241,7 +243,7 @@
     "RMBS",
     "ENB"
    ],
-   "ultimo_scan": 1797957000.001586,
+   "ultimo_scan": 1797957700.267363,
    "limitado": 0,
    "errores": 0
   }
