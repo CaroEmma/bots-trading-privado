@@ -67,12 +67,21 @@
    "SNY": "omitida: señal vieja (214 min)",
    "ASML": "omitida: timemachine: R promedio simulado -0.307 no es > 0",
    "PLD": "omitida: timemachine: R promedio simulado -0.158 no es > 0",
-   "CAT": "omitida: timemachine: R promedio simulado -0.119 no es > 0"
+   "CAT": "omitida: timemachine: R promedio simulado -0.119 no es > 0",
+   "NTAP": "omitida: timemachine: R promedio simulado -0.224 no es > 0",
+   "GD": "omitida: señal vieja (220 min)",
+   "IBM": "omitida: señal vieja (220 min)",
+   "CB": "omitida: timemachine: R promedio simulado -0.183 no es > 0",
+   "MSFT": "omitida: señal vieja (225 min)",
+   "NOC": "omitida: señal vieja (225 min)",
+   "AAL": "omitida: timemachine: R promedio simulado -0.139 no es > 0",
+   "SPOT": "omitida: señal vieja (225 min)",
+   "NVS": "omitida: señal vieja (170 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797965212.022511,
+  "ultimo_scan": 1797966153.613922,
   "sombra": {
    "vistos": [
     "EPD",
@@ -231,7 +240,9 @@
     "UAL",
     "LEN",
     "TSM",
-    "ADI"
+    "ADI",
+    "CB",
+    "AAL"
    ],
    "perdidos": [
     "CDE",
