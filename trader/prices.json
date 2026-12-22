@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T14:59:47Z",
+  "as_of": "2026-12-22T15:20:15Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -119,7 +119,8 @@
     "SMCI": 26.645,
     "ED": 115.9,
     "TRGP": 312.54,
-    "ZBH": 103.91
+    "ZBH": 103.91,
+    "WWD": 370.745
   },
   "detail": {
     "SPCX": {
@@ -823,6 +824,12 @@
       "time": "2026-12-22T14:59:10Z",
       "source": "yahoo",
       "fetched": "2026-12-22T14:59:47Z"
+    },
+    "WWD": {
+      "prev_close": 369.58,
+      "time": "2026-12-22T15:19:51Z",
+      "source": "yahoo",
+      "fetched": "2026-12-22T15:20:15Z"
     }
   }
 }
