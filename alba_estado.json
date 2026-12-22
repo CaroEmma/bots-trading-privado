@@ -188,7 +188,9 @@
     "MTSI",
     "STX",
     "S",
-    "NVS"
+    "NVS",
+    "F",
+    "DAL"
    ],
    "perdidos": [
     "CDE",
@@ -236,9 +238,10 @@
     "FICO",
     "SNAP",
     "CVX",
-    "RMBS"
+    "RMBS",
+    "ENB"
    ],
-   "ultimo_scan": 1797956307.949672,
+   "ultimo_scan": 1797957000.001586,
    "limitado": 0,
    "errores": 0
   }
