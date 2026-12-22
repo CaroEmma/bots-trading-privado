@@ -178,7 +178,13 @@
     "BLK",
     "PBR",
     "TLN",
-    "JPM"
+    "JPM",
+    "ARMK",
+    "MCHP",
+    "NRG",
+    "SCHW",
+    "SKHY",
+    "ENTG"
    ],
    "perdidos": [
     "CDE",
@@ -224,9 +230,10 @@
     "APP",
     "TSLA",
     "FICO",
-    "SNAP"
+    "SNAP",
+    "CVX"
    ],
-   "ultimo_scan": 1797954258.667768,
+   "ultimo_scan": 1797954951.070247,
    "limitado": 0,
    "errores": 0
   }
