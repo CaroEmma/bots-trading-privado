@@ -88,12 +88,18 @@
    "PWR": "omitida: señal vieja (271 min)",
    "SE": "omitida: señal vieja (236 min)",
    "DRI": "omitida: señal vieja (221 min)",
-   "DE": "omitida: señal vieja (166 min)"
+   "DE": "omitida: señal vieja (166 min)",
+   "APO": "omitida: señal vieja (246 min)",
+   "MCHP": "omitida: señal vieja (221 min)",
+   "OKTA": "omitida: señal vieja (156 min)",
+   "FANG": "omitida: señal vieja (287 min)",
+   "BE": "omitida: señal vieja (277 min)",
+   "NRG": "omitida: señal vieja (227 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797967414.851942,
+  "ultimo_scan": 1797968039.745642,
   "sombra": {
    "vistos": [
     "EPD",

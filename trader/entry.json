@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "DE",
+  "symbol": "NRG",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-22",
   "status": "triggered",
-  "time": "11:40 AM",
-  "bar_start": "11:35",
-  "bar_index": 25,
-  "price": 629.71,
-  "level": 629.2,
+  "time": "10:50 AM",
+  "bar_start": "10:45",
+  "bar_index": 15,
+  "price": 107.52,
+  "level": 107.41,
   "interval": "5m",
   "opening_range": {
-    "high": 629.2,
-    "low": 625.26,
+    "high": 107.41,
+    "low": 106.52,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-22T19:26:45Z",
-  "reason": "the 11:35 bar closed above the range high"
+  "checked_at": "2026-12-22T19:37:12Z",
+  "reason": "the 10:45 bar closed above the range high"
 }
