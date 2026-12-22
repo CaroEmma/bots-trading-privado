@@ -184,7 +184,10 @@
     "NRG",
     "SCHW",
     "SKHY",
-    "ENTG"
+    "ENTG",
+    "MTSI",
+    "STX",
+    "S"
    ],
    "perdidos": [
     "CDE",
@@ -231,9 +234,10 @@
     "TSLA",
     "FICO",
     "SNAP",
-    "CVX"
+    "CVX",
+    "RMBS"
    ],
-   "ultimo_scan": 1797954951.070247,
+   "ultimo_scan": 1797955636.415094,
    "limitado": 0,
    "errores": 0
   }
