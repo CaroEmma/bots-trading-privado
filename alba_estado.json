@@ -194,7 +194,9 @@
     "DE",
     "TPR",
     "DELL",
-    "RBRK"
+    "RBRK",
+    "SMCI",
+    "OKTA"
    ],
    "perdidos": [
     "CDE",
@@ -243,9 +245,10 @@
     "SNAP",
     "CVX",
     "RMBS",
-    "ENB"
+    "ENB",
+    "SNY"
    ],
-   "ultimo_scan": 1797958372.534618,
+   "ultimo_scan": 1797959058.419659,
    "limitado": 0,
    "errores": 0
   }
