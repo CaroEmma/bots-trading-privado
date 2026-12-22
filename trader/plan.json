@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "CAT",
+  "side": "buy",
+  "date": "2026-12-22",
+  "setup": "orb",
+  "entry": 573.27,
+  "entry_time": "1:45 PM",
+  "entry_bar": 50,
+  "interval": "5m",
+  "opening_range": {
+    "high": 573.03,
+    "low": 563.42,
+    "minutes": 15
+  },
+  "stop": 568.22,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 583.37,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 5.05,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($573.03 + $563.42) / 2 = $568.225, rounded down",
+  "created_at": "2026-12-22T18:50:34Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

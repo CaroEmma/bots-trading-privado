@@ -61,12 +61,18 @@
    "PANW": "omitida: señal vieja (193 min)",
    "HCA": "omitida: budget: No order: one share of HCA costs $501.86, more than your cash limit (cash $591.21 in trader/portfolio.json minus the $500 buffer = $91.21 / 501.86). No order.",
    "CMI": "omitida: señal vieja (193 min)",
-   "JPM": "omitida: señal vieja (178 min)"
+   "JPM": "omitida: señal vieja (178 min)",
+   "BA": "omitida: timemachine: R promedio simulado -0.126 no es > 0",
+   "CMG": "omitida: señal vieja (224 min)",
+   "SNY": "omitida: señal vieja (214 min)",
+   "ASML": "omitida: timemachine: R promedio simulado -0.307 no es > 0",
+   "PLD": "omitida: timemachine: R promedio simulado -0.158 no es > 0",
+   "CAT": "omitida: timemachine: R promedio simulado -0.119 no es > 0"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797964519.726201,
+  "ultimo_scan": 1797965212.022511,
   "sombra": {
    "vistos": [
     "EPD",
@@ -217,7 +223,15 @@
     "COR",
     "GLW",
     "SMTC",
-    "HCA"
+    "HCA",
+    "BA",
+    "ASML",
+    "PLD",
+    "NTAP",
+    "UAL",
+    "LEN",
+    "TSM",
+    "ADI"
    ],
    "perdidos": [
     "CDE",

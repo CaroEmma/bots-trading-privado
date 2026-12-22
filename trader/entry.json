@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "JPM",
+  "symbol": "CAT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-22",
   "status": "triggered",
-  "time": "10:40 AM",
-  "bar_start": "10:35",
-  "bar_index": 13,
-  "price": 306.85,
-  "level": 306.68,
+  "time": "1:45 PM",
+  "bar_start": "13:40",
+  "bar_index": 50,
+  "price": 573.27,
+  "level": 573.03,
   "interval": "5m",
   "opening_range": {
-    "high": 306.68,
-    "low": 305.12,
+    "high": 573.03,
+    "low": 563.42,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-22T18:38:59Z",
-  "reason": "the 10:35 bar closed above the range high"
+  "checked_at": "2026-12-22T18:50:34Z",
+  "reason": "the 13:40 bar closed above the range high"
 }
