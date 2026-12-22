@@ -76,12 +76,18 @@
    "NOC": "omitida: señal vieja (225 min)",
    "AAL": "omitida: timemachine: R promedio simulado -0.139 no es > 0",
    "SPOT": "omitida: señal vieja (225 min)",
-   "NVS": "omitida: señal vieja (170 min)"
+   "NVS": "omitida: señal vieja (170 min)",
+   "QCOM": "omitida: timemachine: R promedio simulado -0.067 no es > 0",
+   "MA": "omitida: señal vieja (256 min)",
+   "OKLO": "omitida: señal vieja (236 min)",
+   "CAH": "omitida: budget: No order: one share of CAH costs $274.78, more than your cash limit (cash $591.21 in trader/portfolio.json minus the $500 buffer = $91.21 / 274.78). No order.",
+   "FICO": "omitida: señal vieja (236 min)",
+   "AZN": "omitida: señal vieja (236 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797966153.613922,
+  "ultimo_scan": 1797966783.914727,
   "sombra": {
    "vistos": [
     "EPD",
@@ -242,7 +248,11 @@
     "TSM",
     "ADI",
     "CB",
-    "AAL"
+    "AAL",
+    "QCOM",
+    "EBAY",
+    "CAH",
+    "RIOT"
    ],
    "perdidos": [
     "CDE",

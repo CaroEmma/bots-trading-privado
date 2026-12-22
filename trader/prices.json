@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T18:38:58Z",
+  "as_of": "2026-12-22T19:16:16Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -65,7 +65,7 @@
     "CSCO": 118.745,
     "NXPI": 267.95,
     "CRDO": 112.43,
-    "CAH": 267.41,
+    "CAH": 274.74,
     "ADBE": 224.935,
     "AZO": 3168.85,
     "TSLA": 425.372,
@@ -498,10 +498,10 @@
       "fetched": "2026-12-02T19:37:41Z"
     },
     "CAH": {
-      "prev_close": 265.27,
-      "time": "2026-12-02T19:37:25Z",
+      "prev_close": 270.18,
+      "time": "2026-12-22T19:15:38Z",
       "source": "yahoo",
-      "fetched": "2026-12-02T19:37:43Z"
+      "fetched": "2026-12-22T19:16:16Z"
     },
     "ADBE": {
       "prev_close": 223.14,
