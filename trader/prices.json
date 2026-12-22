@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T18:04:26Z",
+  "as_of": "2026-12-22T18:38:58Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -121,7 +121,8 @@
     "TRGP": 312.54,
     "ZBH": 103.91,
     "WWD": 370.745,
-    "ZTS": 83.47
+    "ZTS": 83.47,
+    "HCA": 501.86
   },
   "detail": {
     "SPCX": {
@@ -837,6 +838,12 @@
       "time": "2026-12-22T15:31:31Z",
       "source": "yahoo",
       "fetched": "2026-12-22T15:31:38Z"
+    },
+    "HCA": {
+      "prev_close": 492.43,
+      "time": "2026-12-22T18:38:40Z",
+      "source": "yahoo",
+      "fetched": "2026-12-22T18:38:58Z"
     }
   }
 }

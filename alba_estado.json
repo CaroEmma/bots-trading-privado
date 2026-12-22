@@ -55,12 +55,18 @@
    "SOFI": "omitida: señal vieja (181 min)",
    "SMCI": "omitida: señal vieja (92 min)",
    "COR": "omitida: timemachine: R promedio simulado -0.058 no es > 0",
-   "SN": "omitida: señal vieja (212 min)"
+   "SN": "omitida: señal vieja (212 min)",
+   "CASY": "omitida: señal vieja (213 min)",
+   "V": "omitida: señal vieja (198 min)",
+   "PANW": "omitida: señal vieja (193 min)",
+   "HCA": "omitida: budget: No order: one share of HCA costs $501.86, more than your cash limit (cash $591.21 in trader/portfolio.json minus the $500 buffer = $91.21 / 501.86). No order.",
+   "CMI": "omitida: señal vieja (193 min)",
+   "JPM": "omitida: señal vieja (178 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797963834.464135,
+  "ultimo_scan": 1797964519.726201,
   "sombra": {
    "vistos": [
     "EPD",
@@ -208,7 +214,10 @@
     "P",
     "MSI",
     "HPE",
-    "COR"
+    "COR",
+    "GLW",
+    "SMTC",
+    "HCA"
    ],
    "perdidos": [
     "CDE",

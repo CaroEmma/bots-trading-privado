@@ -1943,3 +1943,9 @@
 {"fecha": "2026-12-22", "hora": "13:23", "simbolo": "SMCI", "accion": "omitir", "motivo": "señal vieja (92 min)"}
 {"fecha": "2026-12-22", "hora": "13:23", "simbolo": "COR", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.058 no es > 0", "tm": {"mc_avg_R": -0.058, "p_target": 0.1946, "p_stop": 0.5594, "hist_disparos": 33, "hist_avg_R": 0.336, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 19.5 % vs stop first 55.9 %)."}}
 {"fecha": "2026-12-22", "hora": "13:23", "simbolo": "SN", "accion": "omitir", "motivo": "señal vieja (212 min)"}
+{"fecha": "2026-12-22", "hora": "13:29", "simbolo": "CASY", "accion": "omitir", "motivo": "señal vieja (213 min)"}
+{"fecha": "2026-12-22", "hora": "13:29", "simbolo": "V", "accion": "omitir", "motivo": "señal vieja (198 min)"}
+{"fecha": "2026-12-22", "hora": "13:29", "simbolo": "PANW", "accion": "omitir", "motivo": "señal vieja (193 min)"}
+{"fecha": "2026-12-22", "hora": "13:35", "simbolo": "HCA", "accion": "omitir", "motivo": "budget: No order: one share of HCA costs $501.86, more than your cash limit (cash $591.21 in trader/portfolio.json minus the $500 buffer = $91.21 / 501.86). No order.", "tm": {"mc_avg_R": 0.097, "p_target": 0.0195, "p_stop": 0.208, "hist_disparos": 35, "hist_avg_R": 0.153, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 9 % (target first 1.9 % vs stop first 20.8 %)."}}
+{"fecha": "2026-12-22", "hora": "13:35", "simbolo": "CMI", "accion": "omitir", "motivo": "señal vieja (193 min)"}
+{"fecha": "2026-12-22", "hora": "13:35", "simbolo": "JPM", "accion": "omitir", "motivo": "señal vieja (178 min)"}
