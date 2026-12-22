@@ -17,6 +17,7 @@ AAPL|Apple Inc. - Common Stock
 AARD|Aardvark Therapeutics, Inc. - Common Stock
 AASE|Agassi Sports Entertainment Corp. - Common stock
 AAT|American Assets Trust, Inc. Common Stock
+AATD|Serapha Bio, Inc. - Common Stock
 AAUC|Allied Gold Corporation Common Shares
 AB|AllianceBernstein Holding L.P. Units
 ABAT|American Battery Technology Company - Common Stock
@@ -795,7 +796,6 @@ BOE|Blackrock Enhanced Global Dividend Trust Common Shares of Beneficial Interes
 BOF|BranchOut Food Inc. - Common Stock
 BOH|Bank of Hawaii Corporation Common Stock
 BOKF|BOK Financial Corporation - Common Stock
-BOLD|Serapha Bio, Inc. - Common Stock
 BOLT|Bolt Biotherapeutics, Inc. - Common Stock
 BON|Bon Natural Life Limited - Class A Ordinary Shares
 BOOM|DMC Global Inc. - Common Stock
@@ -1317,7 +1317,6 @@ CRGO|Freightos Limited - Ordinary shares
 CRGY|Crescent Energy Company Class A Common Stock
 CRH|CRH PLC Ordinary Shares
 CRI|Carter's, Inc. Common Stock
-CRIS|Curis, Inc. - Common Stock
 CRK|Comstock Resources, Inc. Common Stock
 CRL|Charles River Laboratories International, Inc. Common Stock
 CRM|Salesforce, Inc. Common Stock
@@ -1747,6 +1746,7 @@ EMR|Emerson Electric Company Common Stock
 ENB|Enbridge Inc Common Stock
 ENGN|enGene Therapeutics Inc. - Common Stock
 ENGS|Energys Group Limited - Ordinary Shares
+ENGY|Expion Energy, Inc. - Common Stock
 ENHA|Enhanced Group Inc. Class A Common Stock
 ENIC|Enel Chile S.A. American Depositary Shares (Each representing 50 shares of Common Stock)
 ENLT|Enlight Renewable Energy Ltd. - Ordinary Shares
@@ -5795,7 +5795,6 @@ XPEV|XPeng Inc. American depositary shares, each representing two Class A ordina
 XPL|Solitario Resources Corp. Common Stock
 XPO|XPO, Inc. Common Stock
 XPOF|Xponential Fitness, Inc. Class A Common Stock
-XPON|Expion Energy, Inc. - Common Stock
 XPRO|Expro Ltd Ordinary Shares
 XRAY|DENTSPLY SIRONA Inc. - Common Stock
 XRN|Chiron Real Estate Inc. Common Stock

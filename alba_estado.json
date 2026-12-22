@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "EPD": "omitida: timemachine: R promedio simulado -0.05 no es > 0",
+   "HSY": "omitida: budget: No order: one share of HSY costs $171.76, more than your cash limit (cash $591.89 in trader/portfolio.json minus the $500 buffer = $91.89 / 171.76). No order.",
+   "SHEL": "omitida: timemachine: R promedio simulado -0.19 no es > 0"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1797951048.895892,
+  "sombra": {
+   "vistos": [
+    "EPD",
+    "HSY",
+    "SHEL",
+    "CEG",
+    "EQT",
+    "JD",
+    "CL",
+    "HAS",
+    "VALE",
+    "XOM",
+    "ARW",
+    "NUE",
+    "TRGP",
+    "EQNR",
+    "DEO"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }
