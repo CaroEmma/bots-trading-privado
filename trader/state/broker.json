@@ -1445,6 +1445,16 @@
       "qty": "1",
       "price": 83.54,
       "plain": "BUY 1 ZTS at 83.54"
+    },
+    {
+      "at": "2026-12-22T12:37:22-05:00",
+      "date": "2026-12-22",
+      "status": "filled",
+      "symbol": "ZTS",
+      "side": "sell",
+      "qty": "1",
+      "price": 82.86,
+      "plain": "SELL 1 ZTS at 82.86"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-22T17:27:10Z",
+  "created_at": "2026-12-22T17:32:53Z",
   "mode": "orb",
-  "as_of": "2026-12-22 12:27 ET",
+  "as_of": "2026-12-22 12:32 ET",
   "universe": 5900,
-  "scanned": 1160,
+  "scanned": 1131,
   "failed": 0,
-  "unconfirmed": 567,
+  "unconfirmed": 545,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -106,19 +106,6 @@
       "or_high": 135.47,
       "or_low": 134.03,
       "pct_over": 0.21
-    },
-    {
-      "symbol": "DVN",
-      "setups": [
-        "orb"
-      ],
-      "price": 43.0,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 42.95,
-      "or_low": 42.6,
-      "pct_over": 0.12
     },
     {
       "symbol": "EOG",
@@ -262,19 +249,6 @@
       "or_high": 324.0,
       "or_low": 320.66,
       "pct_over": 0.13
-    },
-    {
-      "symbol": "OKE",
-      "setups": [
-        "orb"
-      ],
-      "price": 93.18,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 93.07,
-      "or_low": 92.11,
-      "pct_over": 0.11
     },
     {
       "symbol": "OXY",
@@ -431,6 +405,19 @@
       "or_high": 203.3,
       "or_low": 197.44,
       "pct_over": 0.1
+    },
+    {
+      "symbol": "CASY",
+      "setups": [
+        "orb"
+      ],
+      "price": 771.43,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 771.04,
+      "or_low": 762.0,
+      "pct_over": 0.05
     },
     {
       "symbol": "CMG",
@@ -1187,6 +1174,19 @@
       "pct_over": 0.13
     },
     {
+      "symbol": "APO",
+      "setups": [
+        "orb"
+      ],
+      "price": 116.01,
+      "at": "10:25 AM",
+      "bar_start": "10:20",
+      "bar_index": 10,
+      "or_high": 115.9,
+      "or_low": 114.84,
+      "pct_over": 0.09
+    },
+    {
       "symbol": "AXON",
       "setups": [
         "orb"
@@ -1252,19 +1252,6 @@
       "pct_over": 0.01
     },
     {
-      "symbol": "GDDY",
-      "setups": [
-        "orb"
-      ],
-      "price": 104.35,
-      "at": "10:30 AM",
-      "bar_start": "10:25",
-      "bar_index": 11,
-      "or_high": 104.19,
-      "or_low": 102.93,
-      "pct_over": 0.16
-    },
-    {
       "symbol": "LRCX",
       "setups": [
         "orb"
@@ -1314,6 +1301,19 @@
       "bar_index": 12,
       "or_high": 1119.99,
       "or_low": 1113.4,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "CVX",
+      "setups": [
+        "orb"
+      ],
+      "price": 208.58,
+      "at": "10:35 AM",
+      "bar_start": "10:30",
+      "bar_index": 12,
+      "or_high": 208.56,
+      "or_low": 206.03,
       "pct_over": 0.01
     },
     {

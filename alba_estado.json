@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "ZTS": {
-   "orden_id": "cae65e6f-b74e-46a4-9890-324c0629f408",
-   "qty": 1,
-   "entrada": 83.54,
-   "stop": 82.86,
-   "target": 84.36,
-   "fecha": "2026-12-22",
-   "hora": "10:27",
-   "max_loss": 0.61,
-   "tm": {
-    "mc_avg_R": 0.117,
-    "p_target": 0.323,
-    "p_stop": 0.5808,
-    "hist_disparos": 34,
-    "hist_avg_R": 0.523,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 32.3 % vs stop first 58.1 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-22",
   "entradas": 1,
-  "pnl": 0.0,
-  "r": 0.0,
+  "pnl": -0.6800000000000068,
+  "r": -1.0,
   "evaluados": {
    "EPD": "omitida: timemachine: R promedio simulado -0.05 no es > 0",
    "HSY": "omitida: budget: No order: one share of HSY costs $171.76, more than your cash limit (cash $591.89 in trader/portfolio.json minus the $500 buffer = $91.89 / 171.76). No order.",
@@ -47,12 +28,15 @@
    "AMZN": "omitida: timemachine: R promedio simulado -0.091 no es > 0",
    "MU": "omitida: timemachine: R promedio simulado -0.076 no es > 0",
    "VST": "omitida: timemachine: R promedio simulado -0.046 no es > 0",
-   "ZTS": "COMPRADA"
+   "ZTS": "COMPRADA",
+   "MTSI": "omitida: señal vieja (96 min)",
+   "BLK": "omitida: señal vieja (126 min)",
+   "CVX": "omitida: señal vieja (126 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797953265.70346,
+  "ultimo_scan": 1797961042.53089,
   "sombra": {
    "vistos": [
     "EPD",
@@ -249,7 +233,7 @@
     "SNY",
     "NSC"
    ],
-   "ultimo_scan": 1797960430.531327,
+   "ultimo_scan": 1797960773.098866,
    "limitado": 0,
    "errores": 0
   }
