@@ -187,7 +187,8 @@
     "ENTG",
     "MTSI",
     "STX",
-    "S"
+    "S",
+    "NVS"
    ],
    "perdidos": [
     "CDE",
@@ -237,7 +238,7 @@
     "CVX",
     "RMBS"
    ],
-   "ultimo_scan": 1797955636.415094,
+   "ultimo_scan": 1797956307.949672,
    "limitado": 0,
    "errores": 0
   }
