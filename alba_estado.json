@@ -1,8 +1,27 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "ZTS": {
+   "orden_id": "cae65e6f-b74e-46a4-9890-324c0629f408",
+   "qty": 1,
+   "entrada": 83.54,
+   "stop": 82.86,
+   "target": 84.36,
+   "fecha": "2026-12-22",
+   "hora": "10:27",
+   "max_loss": 0.61,
+   "tm": {
+    "mc_avg_R": 0.117,
+    "p_target": 0.323,
+    "p_stop": 0.5808,
+    "hist_disparos": 34,
+    "hist_avg_R": 0.523,
+    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 32.3 % vs stop first 58.1 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-22",
-  "entradas": 0,
+  "entradas": 1,
   "pnl": 0.0,
   "r": 0.0,
   "evaluados": {
@@ -26,12 +45,14 @@
    "MOD": "omitida: señal vieja (20 min)",
    "DASH": "omitida: señal vieja (11 min)",
    "AMZN": "omitida: timemachine: R promedio simulado -0.091 no es > 0",
-   "MU": "omitida: timemachine: R promedio simulado -0.076 no es > 0"
+   "MU": "omitida: timemachine: R promedio simulado -0.076 no es > 0",
+   "VST": "omitida: timemachine: R promedio simulado -0.046 no es > 0",
+   "ZTS": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797952953.103956,
+  "ultimo_scan": 1797953265.70346,
   "sombra": {
    "vistos": [
     "EPD",
@@ -131,7 +152,29 @@
     "SPOT",
     "NVO",
     "ARM",
-    "T"
+    "T",
+    "VST",
+    "ZTS",
+    "FTNT",
+    "CMI",
+    "APO",
+    "ZS",
+    "RVMD",
+    "AXON",
+    "GOOGL",
+    "IOT",
+    "CRWD",
+    "RBLX",
+    "ORCL",
+    "NTSK",
+    "ROIV",
+    "CAT",
+    "LPLA",
+    "QLYS",
+    "SE",
+    "GDDY",
+    "META",
+    "LRCX"
    ],
    "perdidos": [
     "CDE",
@@ -170,9 +213,14 @@
     "KGC",
     "WOLF",
     "FNV",
-    "AGLT"
+    "AGLT",
+    "MDB",
+    "KKR",
+    "MLM",
+    "APP",
+    "TSLA"
    ],
-   "ultimo_scan": 0,
+   "ultimo_scan": 1797953577.403436,
    "limitado": 0,
    "errores": 0
   }
