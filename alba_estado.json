@@ -290,7 +290,8 @@
     "RIOT",
     "AVGO",
     "AMAT",
-    "ON"
+    "ON",
+    "MPC"
    ],
    "perdidos": [
     "CDE",
@@ -346,9 +347,12 @@
     "PH",
     "DRI",
     "SITM",
-    "ECHO"
+    "ECHO",
+    "IBKR",
+    "FDX",
+    "FOXA"
    ],
-   "ultimo_scan": 1797960773.098866,
+   "ultimo_scan": 1797969303.152177,
    "limitado": 0,
    "errores": 0
   }
