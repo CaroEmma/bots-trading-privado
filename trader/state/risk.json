@@ -1,44 +1,44 @@
 {
   "date": "2026-12-22",
-  "now_new_york": "2026-12-22 10:31",
+  "now_new_york": "2026-12-22 14:47",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "ZTS",
+      "symbol": "ON",
       "side": "buy",
       "kind": "entry",
       "amount": "1 shares",
-      "value_usd": 83.47,
-      "entry_ref": 83.47,
+      "value_usd": 68.25,
+      "entry_ref": 68.25,
       "entry_ref_from": "plan",
-      "stop": 82.86,
-      "target": 84.36,
-      "risk_per_share": 0.61,
-      "max_loss": 0.61,
-      "reward_risk": 1.46,
-      "fingerprint": "4076e0c605dd5934",
+      "stop": 67.76,
+      "target": 69.23,
+      "risk_per_share": 0.49,
+      "max_loss": 0.49,
+      "reward_risk": 2.0,
+      "fingerprint": "908b036b778371c7",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 83.47 (the plan's entry), stop 82.86, target 84.36: risk 0.61 a share",
-        "max loss $0.61 (limit $50), reward:risk 1.46 (min 1)",
-        "today before this: 0 of 3 trades, $0 of $150 daily loss"
+        "entry 68.25 (the plan's entry), stop 67.76, target 69.23: risk 0.49 a share",
+        "max loss $0.49 (limit $50), reward:risk 2.00 (min 1)",
+        "today before this: 1 of 3 trades, $0.61 of $150 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 508.42,
+  "cash_after": 522.96,
   "today": {
-    "orders_placed": 0,
-    "entries_placed": 0,
-    "loss_at_risk": 0.0,
+    "orders_placed": 1,
+    "entries_placed": 1,
+    "loss_at_risk": 0.61,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-22T15:31:38Z",
-  "checked_at": "2026-12-22T15:31:38Z",
+  "prices_as_of": "2026-12-22T19:47:42Z",
+  "checked_at": "2026-12-22T19:47:42Z",
   "orders_file": "trader/orders.json"
 }

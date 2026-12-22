@@ -1,5 +1,5 @@
 {
-  "cash": 591.21,
+  "cash": 523.02,
   "positions": [
     {
       "ticker": "SO",
@@ -22,6 +22,18 @@
           "date": "2026-11-27",
           "shares": 2.0,
           "cost": 669.37
+        }
+      ]
+    },
+    {
+      "ticker": "ON",
+      "shares": 1.0,
+      "lots": [
+        {
+          "id": "ON-1",
+          "date": "2026-12-22",
+          "shares": 1.0,
+          "cost": 68.19
         }
       ]
     }

@@ -1455,6 +1455,32 @@
       "qty": "1",
       "price": 82.86,
       "plain": "SELL 1 ZTS at 82.86"
+    },
+    {
+      "at": "2026-12-22T14:44-05:00",
+      "date": "2026-12-22",
+      "index": 1,
+      "fingerprint": "908b036b778371c7",
+      "symbol": "ON",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.49,
+      "stop": 67.76,
+      "plain": "buy 1 ON (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "50be7867-4fc7-4417-87a0-9d56c40568a9",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-22T14:47:43-05:00",
+      "date": "2026-12-22",
+      "status": "filled",
+      "symbol": "ON",
+      "side": "buy",
+      "qty": "1",
+      "price": 68.19,
+      "plain": "BUY 1 ON at 68.19"
     }
   ]
 }
