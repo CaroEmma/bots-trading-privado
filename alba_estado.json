@@ -174,7 +174,11 @@
     "SE",
     "GDDY",
     "META",
-    "LRCX"
+    "LRCX",
+    "BLK",
+    "PBR",
+    "TLN",
+    "JPM"
    ],
    "perdidos": [
     "CDE",
@@ -218,9 +222,11 @@
     "KKR",
     "MLM",
     "APP",
-    "TSLA"
+    "TSLA",
+    "FICO",
+    "SNAP"
    ],
-   "ultimo_scan": 1797953577.403436,
+   "ultimo_scan": 1797954258.667768,
    "limitado": 0,
    "errores": 0
   }
