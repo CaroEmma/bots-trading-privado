@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SHEL",
+  "symbol": "JD",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-22",
@@ -8,15 +8,15 @@
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 97.47,
-  "level": 97.46,
+  "price": 26.48,
+  "level": 26.47,
   "interval": "5m",
   "opening_range": {
-    "high": 97.46,
-    "low": 96.86,
+    "high": 26.47,
+    "low": 26.29,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-22T14:54:36Z",
+  "checked_at": "2026-12-22T15:04:50Z",
   "reason": "the 9:45 bar closed above the range high"
 }
