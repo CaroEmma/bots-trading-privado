@@ -31,12 +31,18 @@
    "ZTS": "COMPRADA",
    "MTSI": "omitida: señal vieja (96 min)",
    "BLK": "omitida: señal vieja (126 min)",
-   "CVX": "omitida: señal vieja (126 min)"
+   "CVX": "omitida: señal vieja (126 min)",
+   "TLN": "omitida: señal vieja (127 min)",
+   "DELL": "omitida: señal vieja (57 min)",
+   "BB": "omitida: señal vieja (147 min)",
+   "GH": "omitida: señal vieja (152 min)",
+   "WELL": "omitida: señal vieja (152 min)",
+   "FTNT": "omitida: señal vieja (147 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797961042.53089,
+  "ultimo_scan": 1797961746.23039,
   "sombra": {
    "vistos": [
     "EPD",
@@ -180,7 +186,8 @@
     "DELL",
     "RBRK",
     "SMCI",
-    "OKTA"
+    "OKTA",
+    "P"
    ],
    "perdidos": [
     "CDE",
@@ -231,7 +238,8 @@
     "RMBS",
     "ENB",
     "SNY",
-    "NSC"
+    "NSC",
+    "GH"
    ],
    "ultimo_scan": 1797960773.098866,
    "limitado": 0,

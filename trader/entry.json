@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CVX",
+  "symbol": "FTNT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-22",
   "status": "triggered",
-  "time": "10:35 AM",
-  "bar_start": "10:30",
-  "bar_index": 12,
-  "price": 208.58,
-  "level": 208.56,
+  "time": "10:25 AM",
+  "bar_start": "10:20",
+  "bar_index": 10,
+  "price": 196.24,
+  "level": 196.2,
   "interval": "5m",
   "opening_range": {
-    "high": 208.56,
-    "low": 206.03,
+    "high": 196.2,
+    "low": 193.1,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-22T17:41:14Z",
-  "reason": "the 10:30 bar closed above the range high"
+  "checked_at": "2026-12-22T17:52:45Z",
+  "reason": "the 10:20 bar closed above the range high"
 }
