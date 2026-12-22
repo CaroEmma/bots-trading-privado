@@ -192,7 +192,9 @@
     "F",
     "DAL",
     "DE",
-    "TPR"
+    "TPR",
+    "DELL",
+    "RBRK"
    ],
    "perdidos": [
     "CDE",
@@ -243,7 +245,7 @@
     "RMBS",
     "ENB"
    ],
-   "ultimo_scan": 1797957700.267363,
+   "ultimo_scan": 1797958372.534618,
    "limitado": 0,
    "errores": 0
   }
