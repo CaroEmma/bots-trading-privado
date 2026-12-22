@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T15:31:38Z",
+  "as_of": "2026-12-22T18:04:26Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -102,7 +102,7 @@
     "TWLO": 168.08,
     "HLT": 371.06,
     "ETN": 323.57,
-    "MSI": 556.77,
+    "MSI": 566.51,
     "FER": 61.04,
     "SBUX": 103.97,
     "XERS": 19.72,
@@ -719,10 +719,10 @@
       "fetched": "2026-12-11T16:35:22Z"
     },
     "MSI": {
-      "prev_close": 549.05,
-      "time": "2026-12-14T14:59:05Z",
+      "prev_close": 560.19,
+      "time": "2026-12-22T18:03:52Z",
       "source": "yahoo",
-      "fetched": "2026-12-14T14:59:10Z"
+      "fetched": "2026-12-22T18:04:26Z"
     },
     "FER": {
       "prev_close": 60.77,

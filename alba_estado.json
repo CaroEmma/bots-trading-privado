@@ -37,12 +37,18 @@
    "BB": "omitida: señal vieja (147 min)",
    "GH": "omitida: señal vieja (152 min)",
    "WELL": "omitida: señal vieja (152 min)",
-   "FTNT": "omitida: señal vieja (147 min)"
+   "FTNT": "omitida: señal vieja (147 min)",
+   "GOOG": "omitida: señal vieja (173 min)",
+   "XOM": "omitida: señal vieja (168 min)",
+   "MELI": "omitida: señal vieja (163 min)",
+   "MSI": "omitida: budget: No order: one share of MSI costs $566.52, more than your cash limit (cash $591.21 in trader/portfolio.json minus the $500 buffer = $91.21 / 566.52). No order.",
+   "CPAY": "omitida: señal vieja (164 min)",
+   "UPS": "omitida: señal vieja (164 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797961746.23039,
+  "ultimo_scan": 1797962439.827093,
   "sombra": {
    "vistos": [
     "EPD",
@@ -187,7 +193,8 @@
     "RBRK",
     "SMCI",
     "OKTA",
-    "P"
+    "P",
+    "MSI"
    ],
    "perdidos": [
     "CDE",

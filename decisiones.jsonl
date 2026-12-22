@@ -1925,3 +1925,9 @@
 {"fecha": "2026-12-22", "hora": "12:49", "simbolo": "GH", "accion": "omitir", "motivo": "señal vieja (152 min)"}
 {"fecha": "2026-12-22", "hora": "12:49", "simbolo": "WELL", "accion": "omitir", "motivo": "señal vieja (152 min)"}
 {"fecha": "2026-12-22", "hora": "12:49", "simbolo": "FTNT", "accion": "omitir", "motivo": "señal vieja (147 min)"}
+{"fecha": "2026-12-22", "hora": "12:54", "simbolo": "GOOG", "accion": "omitir", "motivo": "señal vieja (173 min)"}
+{"fecha": "2026-12-22", "hora": "12:54", "simbolo": "XOM", "accion": "omitir", "motivo": "señal vieja (168 min)"}
+{"fecha": "2026-12-22", "hora": "12:54", "simbolo": "MELI", "accion": "omitir", "motivo": "señal vieja (163 min)"}
+{"fecha": "2026-12-22", "hora": "13:00", "simbolo": "MSI", "accion": "omitir", "motivo": "budget: No order: one share of MSI costs $566.52, more than your cash limit (cash $591.21 in trader/portfolio.json minus the $500 buffer = $91.21 / 566.52). No order.", "tm": {"mc_avg_R": 0.027, "p_target": 0.2197, "p_stop": 0.518, "hist_disparos": 37, "hist_avg_R": -0.041, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 30 % (target first 22.0 % vs stop first 51.8 %)."}}
+{"fecha": "2026-12-22", "hora": "13:00", "simbolo": "CPAY", "accion": "omitir", "motivo": "señal vieja (164 min)"}
+{"fecha": "2026-12-22", "hora": "13:00", "simbolo": "UPS", "accion": "omitir", "motivo": "señal vieja (164 min)"}
