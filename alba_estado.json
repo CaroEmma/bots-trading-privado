@@ -292,7 +292,11 @@
     "AMAT",
     "ON",
     "MPC",
-    "NXPI"
+    "NXPI",
+    "CMCSA",
+    "NDAQ",
+    "NKE",
+    "HD"
    ],
    "perdidos": [
     "CDE",
@@ -356,7 +360,7 @@
     "APA",
     "EXPE"
    ],
-   "ultimo_scan": 1797970555.27898,
+   "ultimo_scan": 1797971180.12352,
    "limitado": 0,
    "errores": 0
   }
