@@ -291,7 +291,8 @@
     "AVGO",
     "AMAT",
     "ON",
-    "MPC"
+    "MPC",
+    "NXPI"
    ],
    "perdidos": [
     "CDE",
@@ -350,9 +351,10 @@
     "ECHO",
     "IBKR",
     "FDX",
-    "FOXA"
+    "FOXA",
+    "FROG"
    ],
-   "ultimo_scan": 1797969303.152177,
+   "ultimo_scan": 1797969928.181893,
    "limitado": 0,
    "errores": 0
   }

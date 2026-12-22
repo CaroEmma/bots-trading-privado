@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-22T19:55:03Z",
+  "created_at": "2026-12-22T20:05:28Z",
   "mode": "orb",
-  "as_of": "2026-12-22 14:55 ET",
+  "as_of": "2026-12-22 15:05 ET",
   "universe": 5900,
-  "scanned": 703,
+  "scanned": 689,
   "failed": 0,
-  "unconfirmed": 307,
+  "unconfirmed": 302,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -16,19 +16,6 @@
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
-    {
-      "symbol": "AEM",
-      "setups": [
-        "orb"
-      ],
-      "price": 169.29,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 168.58,
-      "or_low": 165.4,
-      "pct_over": 0.42
-    },
     {
       "symbol": "AGLT",
       "setups": [
@@ -54,19 +41,6 @@
       "or_high": 280.4,
       "or_low": 277.0,
       "pct_over": 0.02
-    },
-    {
-      "symbol": "CL",
-      "setups": [
-        "orb"
-      ],
-      "price": 95.94,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 95.91,
-      "or_low": 95.16,
-      "pct_over": 0.03
     },
     {
       "symbol": "COP",
@@ -511,6 +485,19 @@
       "pct_over": 0.04
     },
     {
+      "symbol": "CLF",
+      "setups": [
+        "orb"
+      ],
+      "price": 12.47,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 12.45,
+      "or_low": 12.2,
+      "pct_over": 0.12
+    },
+    {
       "symbol": "GOOG",
       "setups": [
         "orb"
@@ -613,6 +600,19 @@
       "or_high": 223.66,
       "or_low": 220.01,
       "pct_over": 0.04
+    },
+    {
+      "symbol": "D",
+      "setups": [
+        "orb"
+      ],
+      "price": 66.14,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 8,
+      "or_high": 66.12,
+      "or_low": 65.77,
+      "pct_over": 0.02
     },
     {
       "symbol": "DASH",
@@ -966,19 +966,6 @@
       "pct_over": 0.05
     },
     {
-      "symbol": "RBLX",
-      "setups": [
-        "orb"
-      ],
-      "price": 77.98,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 77.79,
-      "or_low": 76.31,
-      "pct_over": 0.24
-    },
-    {
       "symbol": "SPOT",
       "setups": [
         "orb"
@@ -1252,6 +1239,19 @@
       "pct_over": 0.26
     },
     {
+      "symbol": "FROG",
+      "setups": [
+        "orb"
+      ],
+      "price": 119.61,
+      "at": "11:05 AM",
+      "bar_start": "11:00",
+      "bar_index": 18,
+      "or_high": 119.0,
+      "or_low": 116.18,
+      "pct_over": 0.51
+    },
+    {
       "symbol": "STX",
       "setups": [
         "orb"
@@ -1276,6 +1276,19 @@
       "or_high": 150.0,
       "or_low": 149.14,
       "pct_over": 0.06
+    },
+    {
+      "symbol": "DE",
+      "setups": [
+        "orb"
+      ],
+      "price": 629.71,
+      "at": "11:40 AM",
+      "bar_start": "11:35",
+      "bar_index": 25,
+      "or_high": 629.2,
+      "or_low": 625.26,
+      "pct_over": 0.08
     },
     {
       "symbol": "TPR",
@@ -1538,19 +1551,6 @@
       "pct_over": 0.03
     },
     {
-      "symbol": "TSM",
-      "setups": [
-        "orb"
-      ],
-      "price": 345.41,
-      "at": "1:45 PM",
-      "bar_start": "13:40",
-      "bar_index": 50,
-      "or_high": 345.0,
-      "or_low": 341.73,
-      "pct_over": 0.12
-    },
-    {
       "symbol": "UAL",
       "setups": [
         "orb"
@@ -1679,6 +1679,19 @@
       "or_high": 366.32,
       "or_low": 362.07,
       "pct_over": 0.1
+    },
+    {
+      "symbol": "NXPI",
+      "setups": [
+        "orb"
+      ],
+      "price": 263.85,
+      "at": "3:05 PM",
+      "bar_start": "15:00",
+      "bar_index": 66,
+      "or_high": 263.33,
+      "or_low": 259.73,
+      "pct_over": 0.2
     }
   ]
 }
