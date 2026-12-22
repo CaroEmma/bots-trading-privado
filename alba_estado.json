@@ -82,12 +82,18 @@
    "OKLO": "omitida: señal vieja (236 min)",
    "CAH": "omitida: budget: No order: one share of CAH costs $274.78, more than your cash limit (cash $591.21 in trader/portfolio.json minus the $500 buffer = $91.21 / 274.78). No order.",
    "FICO": "omitida: señal vieja (236 min)",
-   "AZN": "omitida: señal vieja (236 min)"
+   "AZN": "omitida: señal vieja (236 min)",
+   "ECHO": "omitida: señal vieja (236 min)",
+   "JCI": "omitida: señal vieja (271 min)",
+   "PWR": "omitida: señal vieja (271 min)",
+   "SE": "omitida: señal vieja (236 min)",
+   "DRI": "omitida: señal vieja (221 min)",
+   "DE": "omitida: señal vieja (166 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1797966783.914727,
+  "ultimo_scan": 1797967414.851942,
   "sombra": {
    "vistos": [
     "EPD",
@@ -307,7 +313,8 @@
     "GH",
     "PH",
     "DRI",
-    "SITM"
+    "SITM",
+    "ECHO"
    ],
    "ultimo_scan": 1797960773.098866,
    "limitado": 0,

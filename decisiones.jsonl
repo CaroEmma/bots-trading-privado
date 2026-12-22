@@ -1970,3 +1970,9 @@
 {"fecha": "2026-12-22", "hora": "14:13", "simbolo": "CAH", "accion": "omitir", "motivo": "budget: No order: one share of CAH costs $274.78, more than your cash limit (cash $591.21 in trader/portfolio.json minus the $500 buffer = $91.21 / 274.78). No order.", "tm": {"mc_avg_R": 0.069, "p_target": 0.0143, "p_stop": 0.1691, "hist_disparos": 35, "hist_avg_R": 0.176, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 8 % (target first 1.4 % vs stop first 16.9 %)."}}
 {"fecha": "2026-12-22", "hora": "14:13", "simbolo": "FICO", "accion": "omitir", "motivo": "señal vieja (236 min)"}
 {"fecha": "2026-12-22", "hora": "14:13", "simbolo": "AZN", "accion": "omitir", "motivo": "señal vieja (236 min)"}
+{"fecha": "2026-12-22", "hora": "14:18", "simbolo": "ECHO", "accion": "omitir", "motivo": "señal vieja (236 min)"}
+{"fecha": "2026-12-22", "hora": "14:18", "simbolo": "JCI", "accion": "omitir", "motivo": "señal vieja (271 min)"}
+{"fecha": "2026-12-22", "hora": "14:18", "simbolo": "PWR", "accion": "omitir", "motivo": "señal vieja (271 min)"}
+{"fecha": "2026-12-22", "hora": "14:23", "simbolo": "SE", "accion": "omitir", "motivo": "señal vieja (236 min)"}
+{"fecha": "2026-12-22", "hora": "14:23", "simbolo": "DRI", "accion": "omitir", "motivo": "señal vieja (221 min)"}
+{"fecha": "2026-12-22", "hora": "14:23", "simbolo": "DE", "accion": "omitir", "motivo": "señal vieja (166 min)"}
