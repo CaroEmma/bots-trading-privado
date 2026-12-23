@@ -191,7 +191,13 @@
     "MP",
     "S",
     "NU",
-    "TSLA"
+    "TSLA",
+    "STRL",
+    "ABT",
+    "ELV",
+    "RVMD",
+    "ARGX",
+    "SYK"
    ],
    "perdidos": [
     "AME",
@@ -264,9 +270,10 @@
     "ROK",
     "SPOT",
     "FTAI",
-    "CASY"
+    "CASY",
+    "DUK"
    ],
-   "ultimo_scan": 1798044224.60403,
+   "ultimo_scan": 1798044925.152521,
    "limitado": 0,
    "errores": 0
   }
