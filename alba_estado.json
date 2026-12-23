@@ -227,7 +227,8 @@
     "GD",
     "PWR",
     "MDB",
-    "CRCL"
+    "CRCL",
+    "WDC"
    ],
    "perdidos": [
     "AME",
@@ -312,9 +313,10 @@
     "USB",
     "IR",
     "ANF",
-    "NSC"
+    "NSC",
+    "ITW"
    ],
-   "ultimo_scan": 1798053629.527854,
+   "ultimo_scan": 1798054247.766706,
    "limitado": 0,
    "errores": 0
   }
