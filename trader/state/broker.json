@@ -1553,6 +1553,16 @@
       "qty": "2",
       "price": 44.69,
       "plain": "BUY 2 MP at 44.69"
+    },
+    {
+      "at": "2026-12-23T15:40:21-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "MP",
+      "side": "sell",
+      "qty": "2",
+      "price": 44.24,
+      "plain": "SELL 2 MP at 44.24"
     }
   ]
 }

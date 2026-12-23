@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "MP": {
-   "orden_id": "98507a6f-0326-4c04-a1d4-8a38d94621e7",
-   "qty": 2,
-   "entrada": 44.69,
-   "stop": 43.33,
-   "target": 46.54,
-   "fecha": "2026-12-23",
-   "hora": "11:38",
-   "max_loss": 2.7,
-   "tm": {
-    "mc_avg_R": 0.023,
-    "p_target": 0.0311,
-    "p_stop": 0.2541,
-    "hist_disparos": 29,
-    "hist_avg_R": 0.09,
-    "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 11 % (target first 3.1 % vs stop first 25.4 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-23",
   "entradas": 2,
-  "pnl": -0.24000000000000554,
-  "r": -1.0,
+  "pnl": -1.139999999999997,
+  "r": -1.3308823529411735,
   "evaluados": {
    "NEE": "omitida: timemachine: R promedio simulado -0.018 no es > 0",
    "FISV": "omitida: timemachine: R promedio simulado -0.171 no es > 0",
