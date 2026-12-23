@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SPOT",
+  "symbol": "UL",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-23",
   "status": "triggered",
-  "time": "10:45 AM",
-  "bar_start": "10:40",
-  "bar_index": 14,
-  "price": 617.7,
-  "level": 617.38,
+  "time": "10:20 AM",
+  "bar_start": "10:15",
+  "bar_index": 9,
+  "price": 65.52,
+  "level": 65.49,
   "interval": "5m",
   "opening_range": {
-    "high": 617.38,
-    "low": 612.73,
+    "high": 65.49,
+    "low": 65.31,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-23T16:25:42Z",
-  "reason": "the 10:40 bar closed above the range high"
+  "checked_at": "2026-12-23T16:36:35Z",
+  "reason": "the 10:15 bar closed above the range high"
 }

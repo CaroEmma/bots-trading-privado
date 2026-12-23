@@ -48,12 +48,18 @@
    "PLD": "omitida: señal vieja (79 min)",
    "VLO": "omitida: budget: No order: one share of VLO costs $368.12, more than your cash limit (cash $590.65 in trader/portfolio.json minus the $500 buffer = $90.65 / 368.12). No order.",
    "ASML": "omitida: señal vieja (70 min)",
-   "SPOT": "omitida: señal vieja (40 min)"
+   "SPOT": "omitida: señal vieja (40 min)",
+   "PSX": "omitida: señal vieja (20 min)",
+   "AKAM": "omitida: budget: No order: one share of AKAM costs $118.94, more than your cash limit (cash $590.65 in trader/portfolio.json minus the $500 buffer = $90.65 / 118.94). No order.",
+   "NET": "omitida: timemachine: R promedio simulado -0.109 no es > 0",
+   "CASY": "omitida: señal vieja (96 min)",
+   "CVX": "omitida: timemachine: R promedio simulado -0.088 no es > 0",
+   "UL": "omitida: señal vieja (76 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798042908.615765,
+  "ultimo_scan": 1798043567.237931,
   "sombra": {
    "vistos": [
     "NEE",
@@ -153,7 +159,12 @@
     "NET",
     "HWM",
     "BSX",
-    "BB"
+    "BB",
+    "RBRK",
+    "CMG",
+    "CVX",
+    "REGN",
+    "LULU"
    ],
    "perdidos": [
     "AME",
@@ -225,7 +236,8 @@
     "COR",
     "ROK",
     "SPOT",
-    "FTAI"
+    "FTAI",
+    "CASY"
    ],
    "ultimo_scan": 1798038747.309825,
    "limitado": 0,
