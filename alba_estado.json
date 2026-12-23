@@ -231,7 +231,9 @@
     "WDC",
     "STX",
     "AAPL",
-    "MSTR"
+    "MSTR",
+    "PH",
+    "ORCL"
    ],
    "perdidos": [
     "AME",
@@ -319,9 +321,10 @@
     "NSC",
     "ITW",
     "RF",
-    "IRM"
+    "IRM",
+    "CRS"
    ],
-   "ultimo_scan": 1798055500.975935,
+   "ultimo_scan": 1798056119.886445,
    "limitado": 0,
    "errores": 0
   }
