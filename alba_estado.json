@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "NEE": "omitida: timemachine: R promedio simulado -0.018 no es > 0",
+   "FISV": "omitida: timemachine: R promedio simulado -0.171 no es > 0",
+   "FIX": "omitida: timemachine: R promedio simulado -0.121 no es > 0"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1798037448.026366,
+  "sombra": {
+   "vistos": [
+    "NEE",
+    "FISV",
+    "FIX",
+    "FCX",
+    "FICO",
+    "SBUX",
+    "XEL",
+    "EMR",
+    "KEYS",
+    "SE",
+    "URI",
+    "ADI",
+    "GLW",
+    "VKTX",
+    "CCI"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }

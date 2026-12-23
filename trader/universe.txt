@@ -1350,7 +1350,6 @@ CSPI|CSP Inc. - Common Stock
 CSQ|Calamos Strategic Total Return Fund - Closed End Fund
 CSQR|Csquare, Inc. Common Stock
 CSR|D/B/A Centerspace Common Stock
-CSTE|Caesarstone Ltd. - Ordinary Shares
 CSTL|Castle Biosciences, Inc. - Common stock
 CSTM|Constellium SE Ordinary Shares (France)
 CSV|Carriage Services, Inc. Common Stock
@@ -4149,7 +4148,7 @@ PHIN|PHINIA Inc. Common Stock
 PHIO|Phio Pharmaceuticals Corp. - Common Stock
 PHK|Pimco High Income Fund
 PHM|PulteGroup, Inc. Common Stock
-PHOE|Phoenix Asia Holdings Limited - Ordinary Shares
+PHOE|Phoenix Asia Holdings Limited - Class A Ordinary Shares
 PHOS|First Phosphate Corp. - American Depositary Shares
 PHR|Phreesia, Inc. Common Stock
 PHUN|Phunware, Inc. - Common Stock
@@ -4783,7 +4782,7 @@ SIGA|SIGA Technologies Inc. - Common Stock
 SIGI|Selective Insurance Group, Inc. - Common Stock
 SII|Sprott Inc. Common Shares
 SILC|Silicom Ltd - Ordinary Shares
-SILO|Silo Pharma, Inc. - Common Stock
+SILO|Silo Innovations, Inc. - Common Stock
 SIM|Grupo Simec, S.A.B. de C.V. American Depositary Shares
 SIMA|SIM Acquisition Corp. I - Class A Ordinary Shares
 SIMO|Silicon Motion Technology Corporation - American Depositary Shares, each representing four ordinary shares
