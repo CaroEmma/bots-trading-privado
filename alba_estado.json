@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "CMCSA": {
-   "orden_id": "8859688c-57fa-4d6c-baf5-f660c5c50f47",
-   "qty": 3,
-   "entrada": 27.16,
-   "stop": 27.08,
-   "target": 27.35,
-   "fecha": "2026-12-23",
-   "hora": "10:01",
-   "max_loss": 0.27,
-   "tm": {
-    "mc_avg_R": 0.133,
-    "p_target": 0.3776,
-    "p_stop": 0.6222,
-    "hist_disparos": 35,
-    "hist_avg_R": 0.124,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 38 % (target first 37.8 % vs stop first 62.2 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-23",
   "entradas": 1,
-  "pnl": 0.0,
-  "r": 0.0,
+  "pnl": -0.24000000000000554,
+  "r": -1.0,
   "evaluados": {
    "NEE": "omitida: timemachine: R promedio simulado -0.018 no es > 0",
    "FISV": "omitida: timemachine: R promedio simulado -0.171 no es > 0",
@@ -31,12 +12,18 @@
    "ALNY": "omitida: budget: No order: one share of ALNY costs $173.91, more than your cash limit (cash $590.89 in trader/portfolio.json minus the $500 buffer = $90.89 / 173.91). No order.",
    "BKR": "omitida: timemachine: R promedio simulado -0.085 no es > 0",
    "CVS": "omitida: timemachine: R promedio simulado -0.134 no es > 0",
-   "CMCSA": "COMPRADA"
+   "CMCSA": "COMPRADA",
+   "BHP": "omitida: señal vieja (21 min)",
+   "UNP": "omitida: señal vieja (21 min)",
+   "PM": "omitida: señal vieja (16 min)",
+   "AMD": "omitida: señal vieja (12 min)",
+   "MCK": "omitida: timemachine: R promedio simulado -0.029 no es > 0",
+   "ICE": "omitida: señal vieja (32 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798038074.326445,
+  "ultimo_scan": 1798039411.270965,
   "sombra": {
    "vistos": [
     "NEE",
@@ -98,7 +85,14 @@
     "CAH",
     "FTNT",
     "TRGP",
-    "CEG"
+    "CEG",
+    "AMD",
+    "ASML",
+    "GE",
+    "EQIX",
+    "MCK",
+    "UL",
+    "WELL"
    ],
    "perdidos": [
     "AME",
@@ -165,7 +159,10 @@
     "WULF",
     "AGLT",
     "UUUU",
-    "USAR"
+    "USAR",
+    "DLR",
+    "COR",
+    "ROK"
    ],
    "ultimo_scan": 1798038747.309825,
    "limitado": 0,

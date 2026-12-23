@@ -1517,6 +1517,16 @@
       "qty": "3",
       "price": 27.16,
       "plain": "BUY 3 CMCSA at 27.16"
+    },
+    {
+      "at": "2026-12-23T10:17:37-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "CMCSA",
+      "side": "sell",
+      "qty": "3",
+      "price": 27.08,
+      "plain": "SELL 3 CMCSA at 27.08"
     }
   ]
 }
