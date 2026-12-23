@@ -228,7 +228,10 @@
     "PWR",
     "MDB",
     "CRCL",
-    "WDC"
+    "WDC",
+    "STX",
+    "AAPL",
+    "MSTR"
    ],
    "perdidos": [
     "AME",
@@ -316,7 +319,7 @@
     "NSC",
     "ITW"
    ],
-   "ultimo_scan": 1798054247.766706,
+   "ultimo_scan": 1798054876.515648,
    "limitado": 0,
    "errores": 0
   }
