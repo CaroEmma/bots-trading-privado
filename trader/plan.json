@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "MP",
+  "side": "buy",
+  "date": "2026-12-23",
+  "setup": "orb",
+  "entry": 44.4,
+  "entry_time": "11:35 AM",
+  "entry_bar": 24,
+  "interval": "5m",
+  "opening_range": {
+    "high": 44.38,
+    "low": 42.29,
+    "minutes": 15
+  },
+  "stop": 43.33,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 46.54,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 1.07,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($44.38 + $42.29) / 2 = $43.335, rounded down",
+  "created_at": "2026-12-23T16:42:34Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}

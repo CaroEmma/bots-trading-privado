@@ -1527,6 +1527,32 @@
       "qty": "3",
       "price": 27.08,
       "plain": "SELL 3 CMCSA at 27.08"
+    },
+    {
+      "at": "2026-12-23T11:38-05:00",
+      "date": "2026-12-23",
+      "index": 1,
+      "fingerprint": "4bba73d477192f78",
+      "symbol": "MP",
+      "side": "buy",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 2.7,
+      "stop": 43.33,
+      "plain": "buy 2 MP (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "98507a6f-0326-4c04-a1d4-8a38d94621e7",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-23T11:42:37-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "MP",
+      "side": "buy",
+      "qty": "2",
+      "price": 44.69,
+      "plain": "BUY 2 MP at 44.69"
     }
   ]
 }

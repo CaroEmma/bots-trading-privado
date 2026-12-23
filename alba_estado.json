@@ -1,8 +1,27 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "MP": {
+   "orden_id": "98507a6f-0326-4c04-a1d4-8a38d94621e7",
+   "qty": 2,
+   "entrada": 44.69,
+   "stop": 43.33,
+   "target": 46.54,
+   "fecha": "2026-12-23",
+   "hora": "11:38",
+   "max_loss": 2.7,
+   "tm": {
+    "mc_avg_R": 0.023,
+    "p_target": 0.0311,
+    "p_stop": 0.2541,
+    "hist_disparos": 29,
+    "hist_avg_R": 0.09,
+    "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 11 % (target first 3.1 % vs stop first 25.4 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-23",
-  "entradas": 1,
+  "entradas": 2,
   "pnl": -0.24000000000000554,
   "r": -1.0,
   "evaluados": {
@@ -54,12 +73,15 @@
    "NET": "omitida: timemachine: R promedio simulado -0.109 no es > 0",
    "CASY": "omitida: señal vieja (96 min)",
    "CVX": "omitida: timemachine: R promedio simulado -0.088 no es > 0",
-   "UL": "omitida: señal vieja (76 min)"
+   "UL": "omitida: señal vieja (76 min)",
+   "RBRK": "omitida: señal vieja (17 min)",
+   "EOG": "omitida: timemachine: R promedio simulado -0.191 no es > 0",
+   "MP": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798043567.237931,
+  "ultimo_scan": 1798043922.015759,
   "sombra": {
    "vistos": [
     "NEE",
@@ -164,7 +186,12 @@
     "CMG",
     "CVX",
     "REGN",
-    "LULU"
+    "LULU",
+    "EOG",
+    "MP",
+    "S",
+    "NU",
+    "TSLA"
    ],
    "perdidos": [
     "AME",
@@ -239,7 +266,7 @@
     "FTAI",
     "CASY"
    ],
-   "ultimo_scan": 1798038747.309825,
+   "ultimo_scan": 1798044224.60403,
    "limitado": 0,
    "errores": 0
   }

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23T16:30:42Z",
+  "as_of": "2026-12-23T16:42:35Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -127,7 +127,8 @@
     "ALNY": 173.91,
     "CMCSA": 27.16,
     "LMT": 619.74,
-    "AKAM": 118.9
+    "AKAM": 118.9,
+    "MP": 44.677
   },
   "detail": {
     "SPCX": {
@@ -879,6 +880,12 @@
       "time": "2026-12-23T16:30:34Z",
       "source": "yahoo",
       "fetched": "2026-12-23T16:30:42Z"
+    },
+    "MP": {
+      "prev_close": 40.83,
+      "time": "2026-12-23T16:42:34Z",
+      "source": "yahoo",
+      "fetched": "2026-12-23T16:42:35Z"
     }
   }
 }
