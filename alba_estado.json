@@ -30,12 +30,18 @@
    "SBUX": "omitida: señal vieja (54 min)",
    "PG": "omitida: señal vieja (15 min)",
    "XEL": "omitida: señal vieja (60 min)",
-   "CPRT": "omitida: señal vieja (50 min)"
+   "CPRT": "omitida: señal vieja (50 min)",
+   "RTX": "omitida: timemachine: R promedio simulado -0.028 no es > 0",
+   "MA": "omitida: señal vieja (56 min)",
+   "O": "omitida: señal vieja (56 min)",
+   "KMI": "omitida: señal vieja (36 min)",
+   "DIS": "omitida: señal vieja (31 min)",
+   "SE": "omitida: señal vieja (71 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798040785.896032,
+  "ultimo_scan": 1798041489.509084,
   "sombra": {
    "vistos": [
     "NEE",
@@ -121,7 +127,10 @@
     "KBH",
     "TJX",
     "NTSK",
-    "PG"
+    "PG",
+    "RTX",
+    "U",
+    "APP"
    ],
    "perdidos": [
     "AME",
@@ -191,7 +200,8 @@
     "USAR",
     "DLR",
     "COR",
-    "ROK"
+    "ROK",
+    "SPOT"
    ],
    "ultimo_scan": 1798038747.309825,
    "limitado": 0,

@@ -2011,3 +2011,9 @@
 {"fecha": "2026-12-23", "hora": "10:46", "simbolo": "PG", "accion": "omitir", "motivo": "señal vieja (15 min)"}
 {"fecha": "2026-12-23", "hora": "10:46", "simbolo": "XEL", "accion": "omitir", "motivo": "señal vieja (60 min)"}
 {"fecha": "2026-12-23", "hora": "10:46", "simbolo": "CPRT", "accion": "omitir", "motivo": "señal vieja (50 min)"}
+{"fecha": "2026-12-23", "hora": "10:52", "simbolo": "RTX", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.028 no es > 0", "tm": {"mc_avg_R": -0.028, "p_target": 0.3127, "p_stop": 0.6665, "hist_disparos": 34, "hist_avg_R": 0.015, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 32 % (target first 31.3 % vs stop first 66.6 %)."}}
+{"fecha": "2026-12-23", "hora": "10:52", "simbolo": "MA", "accion": "omitir", "motivo": "señal vieja (56 min)"}
+{"fecha": "2026-12-23", "hora": "10:52", "simbolo": "O", "accion": "omitir", "motivo": "señal vieja (56 min)"}
+{"fecha": "2026-12-23", "hora": "10:58", "simbolo": "KMI", "accion": "omitir", "motivo": "señal vieja (36 min)"}
+{"fecha": "2026-12-23", "hora": "10:58", "simbolo": "DIS", "accion": "omitir", "motivo": "señal vieja (31 min)"}
+{"fecha": "2026-12-23", "hora": "10:58", "simbolo": "SE", "accion": "omitir", "motivo": "señal vieja (71 min)"}
