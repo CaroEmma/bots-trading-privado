@@ -1,19 +1,42 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "CMCSA": {
+   "orden_id": "8859688c-57fa-4d6c-baf5-f660c5c50f47",
+   "qty": 3,
+   "entrada": 27.16,
+   "stop": 27.08,
+   "target": 27.35,
+   "fecha": "2026-12-23",
+   "hora": "10:01",
+   "max_loss": 0.27,
+   "tm": {
+    "mc_avg_R": 0.133,
+    "p_target": 0.3776,
+    "p_stop": 0.6222,
+    "hist_disparos": 35,
+    "hist_avg_R": 0.124,
+    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 38 % (target first 37.8 % vs stop first 62.2 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-23",
-  "entradas": 0,
+  "entradas": 1,
   "pnl": 0.0,
   "r": 0.0,
   "evaluados": {
    "NEE": "omitida: timemachine: R promedio simulado -0.018 no es > 0",
    "FISV": "omitida: timemachine: R promedio simulado -0.171 no es > 0",
-   "FIX": "omitida: timemachine: R promedio simulado -0.121 no es > 0"
+   "FIX": "omitida: timemachine: R promedio simulado -0.121 no es > 0",
+   "ALNY": "omitida: budget: No order: one share of ALNY costs $173.91, more than your cash limit (cash $590.89 in trader/portfolio.json minus the $500 buffer = $90.89 / 173.91). No order.",
+   "BKR": "omitida: timemachine: R promedio simulado -0.085 no es > 0",
+   "CVS": "omitida: timemachine: R promedio simulado -0.134 no es > 0",
+   "CMCSA": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798037448.026366,
+  "ultimo_scan": 1798038074.326445,
   "sombra": {
    "vistos": [
     "NEE",
@@ -30,9 +53,44 @@
     "ADI",
     "GLW",
     "VKTX",
-    "CCI"
+    "CCI",
+    "ALNY",
+    "BKR",
+    "CVS",
+    "ICE",
+    "AMT",
+    "CME",
+    "CDNS",
+    "SNOW",
+    "VOD",
+    "CAT",
+    "CVNA",
+    "DE",
+    "LITE",
+    "RBLX",
+    "MELI",
+    "CMCSA",
+    "MA",
+    "BHP",
+    "UNP",
+    "MOD",
+    "NFLX",
+    "BRK.B",
+    "CPRT",
+    "HCA",
+    "O",
+    "PGR",
+    "LYV",
+    "CHKP",
+    "ACN",
+    "BKNG"
    ],
-   "perdidos": [],
+   "perdidos": [
+    "AME",
+    "MRVL",
+    "NXPI",
+    "SOFI"
+   ],
    "ultimo_scan": 0,
    "limitado": 0,
    "errores": 0

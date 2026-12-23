@@ -1491,6 +1491,32 @@
       "qty": "1",
       "price": 67.87,
       "plain": "SELL 1 ON at 67.87"
+    },
+    {
+      "at": "2026-12-23T10:01-05:00",
+      "date": "2026-12-23",
+      "index": 1,
+      "fingerprint": "81132d6a7f75b491",
+      "symbol": "CMCSA",
+      "side": "buy",
+      "qty": "3",
+      "kind": "entry",
+      "max_loss": 0.27,
+      "stop": 27.08,
+      "plain": "buy 3 CMCSA (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "8859688c-57fa-4d6c-baf5-f660c5c50f47",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-23T10:05:08-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "CMCSA",
+      "side": "buy",
+      "qty": "3",
+      "price": 27.16,
+      "plain": "BUY 3 CMCSA at 27.16"
     }
   ]
 }
