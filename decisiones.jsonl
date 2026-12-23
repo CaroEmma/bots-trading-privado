@@ -1999,3 +1999,9 @@
 {"fecha": "2026-12-23", "hora": "10:23", "simbolo": "AMD", "accion": "omitir", "motivo": "señal vieja (12 min)"}
 {"fecha": "2026-12-23", "hora": "10:23", "simbolo": "MCK", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.029 no es > 0", "tm": {"mc_avg_R": -0.029, "p_target": 0.3183, "p_stop": 0.6711, "hist_disparos": 34, "hist_avg_R": -0.042, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 32 % (target first 31.8 % vs stop first 67.1 %)."}}
 {"fecha": "2026-12-23", "hora": "10:23", "simbolo": "ICE", "accion": "omitir", "motivo": "señal vieja (32 min)"}
+{"fecha": "2026-12-23", "hora": "10:29", "simbolo": "BRK.B", "accion": "omitir", "motivo": "señal vieja (33 min)"}
+{"fecha": "2026-12-23", "hora": "10:29", "simbolo": "MOD", "accion": "omitir", "motivo": "señal vieja (33 min)"}
+{"fecha": "2026-12-23", "hora": "10:29", "simbolo": "NFLX", "accion": "omitir", "motivo": "señal vieja (33 min)"}
+{"fecha": "2026-12-23", "hora": "10:35", "simbolo": "XOM", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.124 no es > 0", "tm": {"mc_avg_R": -0.124, "p_target": 0.1892, "p_stop": 0.5952, "hist_disparos": 37, "hist_avg_R": -0.087, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 18.9 % vs stop first 59.5 %)."}}
+{"fecha": "2026-12-23", "hora": "10:35", "simbolo": "LLY", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.135 no es > 0", "tm": {"mc_avg_R": -0.135, "p_target": 0.2872, "p_stop": 0.7103, "hist_disparos": 32, "hist_avg_R": -0.386, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 28.7 % vs stop first 71.0 %)."}}
+{"fecha": "2026-12-23", "hora": "10:35", "simbolo": "TT", "accion": "omitir", "motivo": "señal vieja (34 min)"}

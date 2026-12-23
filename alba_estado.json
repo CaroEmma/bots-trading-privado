@@ -18,12 +18,18 @@
    "PM": "omitida: señal vieja (16 min)",
    "AMD": "omitida: señal vieja (12 min)",
    "MCK": "omitida: timemachine: R promedio simulado -0.029 no es > 0",
-   "ICE": "omitida: señal vieja (32 min)"
+   "ICE": "omitida: señal vieja (32 min)",
+   "BRK.B": "omitida: señal vieja (33 min)",
+   "MOD": "omitida: señal vieja (33 min)",
+   "NFLX": "omitida: señal vieja (33 min)",
+   "XOM": "omitida: timemachine: R promedio simulado -0.124 no es > 0",
+   "LLY": "omitida: timemachine: R promedio simulado -0.135 no es > 0",
+   "TT": "omitida: señal vieja (34 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798039411.270965,
+  "ultimo_scan": 1798040116.762601,
   "sombra": {
    "vistos": [
     "NEE",
@@ -92,7 +98,21 @@
     "EQIX",
     "MCK",
     "UL",
-    "WELL"
+    "WELL",
+    "KMI",
+    "TEVA",
+    "XOM",
+    "LLY",
+    "DIS",
+    "MDLZ",
+    "GSK",
+    "WFC",
+    "AMGN",
+    "ABBV",
+    "ZS",
+    "CRWD",
+    "PANW",
+    "KBH"
    ],
    "perdidos": [
     "AME",
