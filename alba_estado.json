@@ -208,7 +208,11 @@
     "NVDA",
     "TXN",
     "CSX",
-    "ETN"
+    "ETN",
+    "JPM",
+    "BMNR",
+    "DEO",
+    "C"
    ],
    "perdidos": [
     "AME",
@@ -284,7 +288,7 @@
     "CASY",
     "DUK"
    ],
-   "ultimo_scan": 1798047628.249226,
+   "ultimo_scan": 1798048334.662226,
    "limitado": 0,
    "errores": 0
   }
