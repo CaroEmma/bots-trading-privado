@@ -36,12 +36,18 @@
    "O": "omitida: señal vieja (56 min)",
    "KMI": "omitida: señal vieja (36 min)",
    "DIS": "omitida: señal vieja (31 min)",
-   "SE": "omitida: señal vieja (71 min)"
+   "SE": "omitida: señal vieja (71 min)",
+   "LYV": "omitida: señal vieja (67 min)",
+   "FTNT": "omitida: señal vieja (57 min)",
+   "LMT": "omitida: budget: No order: one share of LMT costs $622.49, more than your cash limit (cash $590.65 in trader/portfolio.json minus the $500 buffer = $90.65 / 622.49). No order.",
+   "ADI": "omitida: señal vieja (83 min)",
+   "GLW": "omitida: señal vieja (83 min)",
+   "AMT": "omitida: señal vieja (78 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798041489.509084,
+  "ultimo_scan": 1798042193.950821,
   "sombra": {
    "vistos": [
     "NEE",
@@ -130,7 +136,9 @@
     "PG",
     "RTX",
     "U",
-    "APP"
+    "APP",
+    "LMT",
+    "RDDT"
    ],
    "perdidos": [
     "AME",

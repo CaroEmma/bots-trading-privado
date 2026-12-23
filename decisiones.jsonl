@@ -2017,3 +2017,9 @@
 {"fecha": "2026-12-23", "hora": "10:58", "simbolo": "KMI", "accion": "omitir", "motivo": "señal vieja (36 min)"}
 {"fecha": "2026-12-23", "hora": "10:58", "simbolo": "DIS", "accion": "omitir", "motivo": "señal vieja (31 min)"}
 {"fecha": "2026-12-23", "hora": "10:58", "simbolo": "SE", "accion": "omitir", "motivo": "señal vieja (71 min)"}
+{"fecha": "2026-12-23", "hora": "11:03", "simbolo": "LYV", "accion": "omitir", "motivo": "señal vieja (67 min)"}
+{"fecha": "2026-12-23", "hora": "11:03", "simbolo": "FTNT", "accion": "omitir", "motivo": "señal vieja (57 min)"}
+{"fecha": "2026-12-23", "hora": "11:03", "simbolo": "LMT", "accion": "omitir", "motivo": "budget: No order: one share of LMT costs $622.49, more than your cash limit (cash $590.65 in trader/portfolio.json minus the $500 buffer = $90.65 / 622.49). No order.", "tm": {"mc_avg_R": 0.03, "p_target": 0.3329, "p_stop": 0.6469, "hist_disparos": 35, "hist_avg_R": 0.267, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 33.3 % vs stop first 64.7 %)."}}
+{"fecha": "2026-12-23", "hora": "11:09", "simbolo": "ADI", "accion": "omitir", "motivo": "señal vieja (83 min)"}
+{"fecha": "2026-12-23", "hora": "11:09", "simbolo": "GLW", "accion": "omitir", "motivo": "señal vieja (83 min)"}
+{"fecha": "2026-12-23", "hora": "11:09", "simbolo": "AMT", "accion": "omitir", "motivo": "señal vieja (78 min)"}
