@@ -213,7 +213,9 @@
     "BMNR",
     "DEO",
     "C",
-    "AG"
+    "AG",
+    "BLK",
+    "MLM"
    ],
    "perdidos": [
     "AME",
@@ -289,9 +291,10 @@
     "CASY",
     "DUK",
     "B",
-    "VICR"
+    "VICR",
+    "BIIB"
    ],
-   "ultimo_scan": 1798049709.094374,
+   "ultimo_scan": 1798050358.44997,
    "limitado": 0,
    "errores": 0
   }
