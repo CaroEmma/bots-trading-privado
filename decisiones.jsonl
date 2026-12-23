@@ -2023,3 +2023,9 @@
 {"fecha": "2026-12-23", "hora": "11:09", "simbolo": "ADI", "accion": "omitir", "motivo": "señal vieja (83 min)"}
 {"fecha": "2026-12-23", "hora": "11:09", "simbolo": "GLW", "accion": "omitir", "motivo": "señal vieja (83 min)"}
 {"fecha": "2026-12-23", "hora": "11:09", "simbolo": "AMT", "accion": "omitir", "motivo": "señal vieja (78 min)"}
+{"fecha": "2026-12-23", "hora": "11:15", "simbolo": "MPC", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.0 no es > 0", "tm": {"mc_avg_R": -0.0, "p_target": 0.2985, "p_stop": 0.6349, "hist_disparos": 36, "hist_avg_R": -0.182, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 32 % (target first 29.8 % vs stop first 63.5 %)."}}
+{"fecha": "2026-12-23", "hora": "11:15", "simbolo": "CME", "accion": "omitir", "motivo": "señal vieja (84 min)"}
+{"fecha": "2026-12-23", "hora": "11:15", "simbolo": "PLD", "accion": "omitir", "motivo": "señal vieja (79 min)"}
+{"fecha": "2026-12-23", "hora": "11:21", "simbolo": "VLO", "accion": "omitir", "motivo": "budget: No order: one share of VLO costs $368.12, more than your cash limit (cash $590.65 in trader/portfolio.json minus the $500 buffer = $90.65 / 368.12). No order.", "tm": {"mc_avg_R": 0.096, "p_target": 0.1422, "p_stop": 0.4139, "hist_disparos": 30, "hist_avg_R": 0.005, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 26 % (target first 14.2 % vs stop first 41.4 %)."}}
+{"fecha": "2026-12-23", "hora": "11:21", "simbolo": "ASML", "accion": "omitir", "motivo": "señal vieja (70 min)"}
+{"fecha": "2026-12-23", "hora": "11:21", "simbolo": "SPOT", "accion": "omitir", "motivo": "señal vieja (40 min)"}

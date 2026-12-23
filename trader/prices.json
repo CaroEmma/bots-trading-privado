@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23T16:07:50Z",
+  "as_of": "2026-12-23T16:25:40Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -92,7 +92,7 @@
     "TDG": 1282.55,
     "P": 112.88,
     "LNT": 72.46,
-    "VLO": 347.17,
+    "VLO": 368.12,
     "AWK": 157.8,
     "VLTO": 115.59,
     "TJX": 136.52,
@@ -664,10 +664,10 @@
       "fetched": "2026-12-10T16:12:40Z"
     },
     "VLO": {
-      "prev_close": 347.56,
-      "time": "2026-12-10T17:45:06Z",
+      "prev_close": 365.69,
+      "time": "2026-12-23T16:25:12Z",
       "source": "yahoo",
-      "fetched": "2026-12-10T17:45:20Z"
+      "fetched": "2026-12-23T16:25:40Z"
     },
     "AWK": {
       "prev_close": 157.17,
