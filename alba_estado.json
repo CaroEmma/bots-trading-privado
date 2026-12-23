@@ -224,7 +224,9 @@
     "LRCX",
     "CHTR",
     "HON",
-    "GD"
+    "GD",
+    "PWR",
+    "MDB"
    ],
    "perdidos": [
     "AME",
@@ -306,9 +308,10 @@
     "STZ",
     "ONON",
     "PEG",
-    "USB"
+    "USB",
+    "IR"
    ],
-   "ultimo_scan": 1798051752.269022,
+   "ultimo_scan": 1798052382.664715,
    "limitado": 0,
    "errores": 0
   }
