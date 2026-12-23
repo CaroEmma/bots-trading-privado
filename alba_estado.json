@@ -215,7 +215,14 @@
     "C",
     "AG",
     "BLK",
-    "MLM"
+    "MLM",
+    "AMAT",
+    "QXO",
+    "PNC",
+    "COF",
+    "DASH",
+    "LRCX",
+    "CHTR"
    ],
    "perdidos": [
     "AME",
@@ -292,9 +299,11 @@
     "DUK",
     "B",
     "VICR",
-    "BIIB"
+    "BIIB",
+    "PAYX",
+    "STZ"
    ],
-   "ultimo_scan": 1798050358.44997,
+   "ultimo_scan": 1798051047.528754,
    "limitado": 0,
    "errores": 0
   }
