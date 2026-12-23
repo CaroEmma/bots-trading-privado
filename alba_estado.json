@@ -311,9 +311,10 @@
     "PEG",
     "USB",
     "IR",
-    "ANF"
+    "ANF",
+    "NSC"
    ],
-   "ultimo_scan": 1798053005.511735,
+   "ultimo_scan": 1798053629.527854,
    "limitado": 0,
    "errores": 0
   }
