@@ -226,7 +226,8 @@
     "HON",
     "GD",
     "PWR",
-    "MDB"
+    "MDB",
+    "CRCL"
    ],
    "perdidos": [
     "AME",
@@ -309,9 +310,10 @@
     "ONON",
     "PEG",
     "USB",
-    "IR"
+    "IR",
+    "ANF"
    ],
-   "ultimo_scan": 1798052382.664715,
+   "ultimo_scan": 1798053005.511735,
    "limitado": 0,
    "errores": 0
   }
