@@ -200,7 +200,11 @@
     "SYK",
     "FANG",
     "ISRG",
-    "HONA"
+    "HONA",
+    "ROST",
+    "HL",
+    "UBER",
+    "COP"
    ],
    "perdidos": [
     "AME",
@@ -276,7 +280,7 @@
     "CASY",
     "DUK"
    ],
-   "ultimo_scan": 1798045581.165804,
+   "ultimo_scan": 1798046232.065973,
    "limitado": 0,
    "errores": 0
   }
