@@ -233,7 +233,8 @@
     "AAPL",
     "MSTR",
     "PH",
-    "ORCL"
+    "ORCL",
+    "TMUS"
    ],
    "perdidos": [
     "AME",
@@ -325,7 +326,7 @@
     "CRS",
     "JBL"
    ],
-   "ultimo_scan": 1798056747.231869,
+   "ultimo_scan": 1798057369.830279,
    "limitado": 0,
    "errores": 0
   }
