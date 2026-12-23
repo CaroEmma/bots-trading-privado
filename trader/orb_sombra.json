@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-23T17:28:59Z",
+  "created_at": "2026-12-23T17:40:28Z",
   "mode": "orb",
-  "as_of": "2026-12-23 12:28 ET",
+  "as_of": "2026-12-23 12:40 ET",
   "universe": 5899,
-  "scanned": 1089,
+  "scanned": 1028,
   "failed": 0,
-  "unconfirmed": 560,
+  "unconfirmed": 523,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -1005,19 +1005,6 @@
       "pct_over": 0.0
     },
     {
-      "symbol": "CPRT",
-      "setups": [
-        "orb"
-      ],
-      "price": 34.01,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 34.01,
-      "or_low": 33.71,
-      "pct_over": 0.03
-    },
-    {
       "symbol": "FICO",
       "setups": [
         "orb"
@@ -1094,19 +1081,6 @@
       "or_high": 229.97,
       "or_low": 228.43,
       "pct_over": 0.1
-    },
-    {
-      "symbol": "PLD",
-      "setups": [
-        "orb"
-      ],
-      "price": 130.51,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 130.45,
-      "or_low": 130.0,
-      "pct_over": 0.05
     },
     {
       "symbol": "PLTR",
@@ -1276,19 +1250,6 @@
       "or_high": 1091.52,
       "or_low": 1083.83,
       "pct_over": 0.01
-    },
-    {
-      "symbol": "WELL",
-      "setups": [
-        "orb"
-      ],
-      "price": 260.59,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 260.41,
-      "or_low": 258.84,
-      "pct_over": 0.07
     },
     {
       "symbol": "KMI",
@@ -1913,6 +1874,58 @@
       "or_high": 61.44,
       "or_low": 60.57,
       "pct_over": 0.03
+    },
+    {
+      "symbol": "NVDA",
+      "setups": [
+        "orb"
+      ],
+      "price": 136.58,
+      "at": "12:30 PM",
+      "bar_start": "12:25",
+      "bar_index": 35,
+      "or_high": 136.58,
+      "or_low": 133.61,
+      "pct_over": 0.0
+    },
+    {
+      "symbol": "TXN",
+      "setups": [
+        "orb"
+      ],
+      "price": 291.02,
+      "at": "12:30 PM",
+      "bar_start": "12:25",
+      "bar_index": 35,
+      "or_high": 290.92,
+      "or_low": 287.82,
+      "pct_over": 0.03
+    },
+    {
+      "symbol": "CSX",
+      "setups": [
+        "orb"
+      ],
+      "price": 48.94,
+      "at": "12:40 PM",
+      "bar_start": "12:35",
+      "bar_index": 37,
+      "or_high": 48.93,
+      "or_low": 48.47,
+      "pct_over": 0.03
+    },
+    {
+      "symbol": "ETN",
+      "setups": [
+        "orb"
+      ],
+      "price": 331.28,
+      "at": "12:40 PM",
+      "bar_start": "12:35",
+      "bar_index": 37,
+      "or_high": 330.99,
+      "or_low": 327.48,
+      "pct_over": 0.09
     }
   ]
 }

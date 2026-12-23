@@ -204,7 +204,11 @@
     "ROST",
     "HL",
     "UBER",
-    "COP"
+    "COP",
+    "NVDA",
+    "TXN",
+    "CSX",
+    "ETN"
    ],
    "perdidos": [
     "AME",
@@ -280,7 +284,7 @@
     "CASY",
     "DUK"
    ],
-   "ultimo_scan": 1798046939.152004,
+   "ultimo_scan": 1798047628.249226,
    "limitado": 0,
    "errores": 0
   }
