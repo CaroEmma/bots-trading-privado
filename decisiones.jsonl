@@ -2005,3 +2005,9 @@
 {"fecha": "2026-12-23", "hora": "10:35", "simbolo": "XOM", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.124 no es > 0", "tm": {"mc_avg_R": -0.124, "p_target": 0.1892, "p_stop": 0.5952, "hist_disparos": 37, "hist_avg_R": -0.087, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 24 % (target first 18.9 % vs stop first 59.5 %)."}}
 {"fecha": "2026-12-23", "hora": "10:35", "simbolo": "LLY", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.135 no es > 0", "tm": {"mc_avg_R": -0.135, "p_target": 0.2872, "p_stop": 0.7103, "hist_disparos": 32, "hist_avg_R": -0.386, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 29 % (target first 28.7 % vs stop first 71.0 %)."}}
 {"fecha": "2026-12-23", "hora": "10:35", "simbolo": "TT", "accion": "omitir", "motivo": "señal vieja (34 min)"}
+{"fecha": "2026-12-23", "hora": "10:40", "simbolo": "HLT", "accion": "omitir", "motivo": "señal vieja (34 min)"}
+{"fecha": "2026-12-23", "hora": "10:40", "simbolo": "FCX", "accion": "omitir", "motivo": "señal vieja (54 min)"}
+{"fecha": "2026-12-23", "hora": "10:40", "simbolo": "SBUX", "accion": "omitir", "motivo": "señal vieja (54 min)"}
+{"fecha": "2026-12-23", "hora": "10:46", "simbolo": "PG", "accion": "omitir", "motivo": "señal vieja (15 min)"}
+{"fecha": "2026-12-23", "hora": "10:46", "simbolo": "XEL", "accion": "omitir", "motivo": "señal vieja (60 min)"}
+{"fecha": "2026-12-23", "hora": "10:46", "simbolo": "CPRT", "accion": "omitir", "motivo": "señal vieja (50 min)"}

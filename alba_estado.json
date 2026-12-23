@@ -24,12 +24,18 @@
    "NFLX": "omitida: señal vieja (33 min)",
    "XOM": "omitida: timemachine: R promedio simulado -0.124 no es > 0",
    "LLY": "omitida: timemachine: R promedio simulado -0.135 no es > 0",
-   "TT": "omitida: señal vieja (34 min)"
+   "TT": "omitida: señal vieja (34 min)",
+   "HLT": "omitida: señal vieja (34 min)",
+   "FCX": "omitida: señal vieja (54 min)",
+   "SBUX": "omitida: señal vieja (54 min)",
+   "PG": "omitida: señal vieja (15 min)",
+   "XEL": "omitida: señal vieja (60 min)",
+   "CPRT": "omitida: señal vieja (50 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798040116.762601,
+  "ultimo_scan": 1798040785.896032,
   "sombra": {
    "vistos": [
     "NEE",
@@ -112,7 +118,10 @@
     "ZS",
     "CRWD",
     "PANW",
-    "KBH"
+    "KBH",
+    "TJX",
+    "NTSK",
+    "PG"
    ],
    "perdidos": [
     "AME",
