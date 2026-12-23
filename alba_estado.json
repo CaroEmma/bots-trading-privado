@@ -222,7 +222,9 @@
     "COF",
     "DASH",
     "LRCX",
-    "CHTR"
+    "CHTR",
+    "HON",
+    "GD"
    ],
    "perdidos": [
     "AME",
@@ -301,9 +303,12 @@
     "VICR",
     "BIIB",
     "PAYX",
-    "STZ"
+    "STZ",
+    "ONON",
+    "PEG",
+    "USB"
    ],
-   "ultimo_scan": 1798051047.528754,
+   "ultimo_scan": 1798051752.269022,
    "limitado": 0,
    "errores": 0
   }
