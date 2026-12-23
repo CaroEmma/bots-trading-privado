@@ -212,7 +212,8 @@
     "JPM",
     "BMNR",
     "DEO",
-    "C"
+    "C",
+    "AG"
    ],
    "perdidos": [
     "AME",
@@ -286,9 +287,11 @@
     "SPOT",
     "FTAI",
     "CASY",
-    "DUK"
+    "DUK",
+    "B",
+    "VICR"
    ],
-   "ultimo_scan": 1798048334.662226,
+   "ultimo_scan": 1798049024.176663,
    "limitado": 0,
    "errores": 0
   }
