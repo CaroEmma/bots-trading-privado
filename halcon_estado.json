@@ -56,7 +56,7 @@
  "eventos": [],
  "cuenta": {
   "estado": "ACTIVE",
-  "equity_alpaca": "100003.78",
+  "equity_alpaca": "100001.04",
   "terminada_en": "QL05"
  },
  "ultimo_aviso_error": 1794412076.1222377
