@@ -172,7 +172,11 @@
     "GOOG",
     "RBRK",
     "TXN",
-    "AVGO"
+    "AVGO",
+    "CRWD",
+    "FTNT",
+    "TSM",
+    "BE"
    ],
    "perdidos": [
     "HD",
@@ -229,9 +233,11 @@
     "UAL",
     "APO",
     "HUM",
-    "CI"
+    "CI",
+    "ICE",
+    "HCA"
    ],
-   "ultimo_scan": 1798482908.049453,
+   "ultimo_scan": 1798483563.531563,
    "limitado": 0,
    "errores": 0
   }
