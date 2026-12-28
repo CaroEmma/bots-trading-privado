@@ -169,7 +169,10 @@
     "XEL",
     "ELV",
     "LLY",
-    "GOOG"
+    "GOOG",
+    "RBRK",
+    "TXN",
+    "AVGO"
    ],
    "perdidos": [
     "HD",
@@ -228,7 +231,7 @@
     "HUM",
     "CI"
    ],
-   "ultimo_scan": 1798482212.43693,
+   "ultimo_scan": 1798482908.049453,
    "limitado": 0,
    "errores": 0
   }
