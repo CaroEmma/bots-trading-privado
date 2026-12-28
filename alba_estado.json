@@ -159,7 +159,8 @@
     "LIN",
     "BMY",
     "MLM",
-    "CAT"
+    "CAT",
+    "CRM"
    ],
    "perdidos": [
     "HD",
@@ -211,7 +212,7 @@
     "FICO",
     "MCO"
    ],
-   "ultimo_scan": 1798475992.271757,
+   "ultimo_scan": 1798476690.151275,
    "limitado": 0,
    "errores": 0
   }
