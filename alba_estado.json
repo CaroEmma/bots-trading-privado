@@ -136,7 +136,20 @@
     "TTWO",
     "APLD",
     "RIOT",
-    "CRDO"
+    "CRDO",
+    "UNH",
+    "AMT",
+    "V",
+    "TEVA",
+    "WDAY",
+    "ARGX",
+    "MS",
+    "ADBE",
+    "DAL",
+    "GS",
+    "ALNY",
+    "ASST",
+    "BMNR"
    ],
    "perdidos": [
     "HD",
@@ -179,9 +192,11 @@
     "KSS",
     "SNDK",
     "BBY",
-    "CRH"
+    "CRH",
+    "SNOW",
+    "CIFR"
    ],
-   "ultimo_scan": 1798471291.970737,
+   "ultimo_scan": 1798471919.591589,
    "limitado": 0,
    "errores": 0
   }
