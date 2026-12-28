@@ -179,7 +179,9 @@
     "BE",
     "NTSK",
     "DG",
-    "AMD"
+    "AMD",
+    "SOFI",
+    "KKR"
    ],
    "perdidos": [
     "HD",
@@ -240,9 +242,12 @@
     "ICE",
     "HCA",
     "SAP",
-    "PGR"
+    "PGR",
+    "ZS",
+    "XYZ",
+    "CPAY"
    ],
-   "ultimo_scan": 1798485762.08858,
+   "ultimo_scan": 1798486374.373067,
    "limitado": 0,
    "errores": 0
   }
