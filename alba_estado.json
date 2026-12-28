@@ -160,7 +160,8 @@
     "BMY",
     "MLM",
     "CAT",
-    "CRM"
+    "CRM",
+    "EBAY"
    ],
    "perdidos": [
     "HD",
@@ -210,9 +211,11 @@
     "TDG",
     "ZTS",
     "FICO",
-    "MCO"
+    "MCO",
+    "HL",
+    "ADSK"
    ],
-   "ultimo_scan": 1798476690.151275,
+   "ultimo_scan": 1798477348.866662,
    "limitado": 0,
    "errores": 0
   }
