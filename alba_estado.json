@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "ACN": "omitida: budget: No order: one share of ACN costs $227.54, more than your cash limit (cash $589.75 in trader/portfolio.json minus the $500 buffer = $89.75 / 227.54). No order.",
+   "STX": "omitida: timemachine: R promedio simulado -0.056 no es > 0",
+   "FER": "omitida: timemachine: R promedio simulado -0.048 no es > 0"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1798469415.841851,
+  "sombra": {
+   "vistos": [
+    "ACN",
+    "STX",
+    "FER",
+    "HON",
+    "JCI",
+    "SCCO",
+    "TMUS",
+    "CSX",
+    "T",
+    "VZ",
+    "KDP",
+    "NDAQ",
+    "ONON",
+    "BEP",
+    "ORLY"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }

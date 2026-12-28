@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23T16:42:35Z",
+  "as_of": "2026-12-28T14:54:09Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -128,7 +128,8 @@
     "CMCSA": 27.16,
     "LMT": 619.74,
     "AKAM": 118.9,
-    "MP": 44.677
+    "MP": 44.677,
+    "ACN": 227.1
   },
   "detail": {
     "SPCX": {
@@ -886,6 +887,12 @@
       "time": "2026-12-23T16:42:34Z",
       "source": "yahoo",
       "fetched": "2026-12-23T16:42:35Z"
+    },
+    "ACN": {
+      "prev_close": 225.67,
+      "time": "2026-12-28T14:53:58Z",
+      "source": "yahoo",
+      "fetched": "2026-12-28T14:54:09Z"
     }
   }
 }
