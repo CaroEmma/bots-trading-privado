@@ -1563,6 +1563,32 @@
       "qty": "2",
       "price": 44.24,
       "plain": "SELL 2 MP at 44.24"
+    },
+    {
+      "at": "2026-12-28T09:55-05:00",
+      "date": "2026-12-28",
+      "index": 1,
+      "fingerprint": "06992b4e8e0cb3af",
+      "symbol": "CSX",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.17,
+      "stop": 49.59,
+      "plain": "buy 1 CSX (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "f276b2e4-40be-4bdd-bc65-0065537c21c3",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-28T09:59:23-05:00",
+      "date": "2026-12-28",
+      "status": "filled",
+      "symbol": "CSX",
+      "side": "buy",
+      "qty": "1",
+      "price": 49.72,
+      "plain": "BUY 1 CSX at 49.72"
     }
   ]
 }

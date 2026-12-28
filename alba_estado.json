@@ -1,19 +1,40 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "CSX": {
+   "orden_id": "f276b2e4-40be-4bdd-bc65-0065537c21c3",
+   "qty": 1,
+   "entrada": 49.72,
+   "stop": 49.59,
+   "target": 50.1,
+   "fecha": "2026-12-28",
+   "hora": "09:55",
+   "max_loss": 0.17,
+   "tm": {
+    "mc_avg_R": 0.104,
+    "p_target": 0.3644,
+    "p_stop": 0.6278,
+    "hist_disparos": 36,
+    "hist_avg_R": 0.064,
+    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 37 % (target first 36.4 % vs stop first 62.8 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-28",
-  "entradas": 0,
+  "entradas": 1,
   "pnl": 0.0,
   "r": 0.0,
   "evaluados": {
    "ACN": "omitida: budget: No order: one share of ACN costs $227.54, more than your cash limit (cash $589.75 in trader/portfolio.json minus the $500 buffer = $89.75 / 227.54). No order.",
    "STX": "omitida: timemachine: R promedio simulado -0.056 no es > 0",
-   "FER": "omitida: timemachine: R promedio simulado -0.048 no es > 0"
+   "FER": "omitida: timemachine: R promedio simulado -0.048 no es > 0",
+   "TMUS": "omitida: budget: No order: one share of TMUS costs $174.27, more than your cash limit (cash $589.75 in trader/portfolio.json minus the $500 buffer = $89.75 / 174.27). No order.",
+   "CSX": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798469415.841851,
+  "ultimo_scan": 1798469731.097578,
   "sombra": {
    "vistos": [
     "ACN",
@@ -30,10 +51,40 @@
     "NDAQ",
     "ONON",
     "BEP",
-    "ORLY"
+    "ORLY",
+    "STM",
+    "GLW",
+    "KR",
+    "TTMI",
+    "UNP",
+    "BILL",
+    "CPB",
+    "IBN",
+    "ISRG",
+    "MDLZ",
+    "VICI",
+    "ENTG",
+    "O",
+    "LII",
+    "TSCO",
+    "MELI",
+    "ASML",
+    "CVX",
+    "AMRZ",
+    "PDD",
+    "BSX",
+    "FIG",
+    "JD",
+    "CSL",
+    "MOD",
+    "CB",
+    "KMB",
+    "UPS",
+    "ASX",
+    "CDNS"
    ],
    "perdidos": [],
-   "ultimo_scan": 0,
+   "ultimo_scan": 1798470042.154655,
    "limitado": 0,
    "errores": 0
   }

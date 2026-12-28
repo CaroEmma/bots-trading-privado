@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28T14:54:09Z",
+  "as_of": "2026-12-28T14:59:22Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -43,7 +43,7 @@
     "HD": 353.85,
     "ULTA": 652.655,
     "RTX": 205.875,
-    "CSX": 51.595,
+    "CSX": 49.71,
     "REGN": 983.08,
     "SHW": 358.3,
     "CRH": 96.6,
@@ -129,7 +129,8 @@
     "LMT": 619.74,
     "AKAM": 118.9,
     "MP": 44.677,
-    "ACN": 227.1
+    "ACN": 227.1,
+    "TMUS": 174.27
   },
   "detail": {
     "SPCX": {
@@ -373,10 +374,10 @@
       "fetched": "2026-12-03T19:49:41Z"
     },
     "CSX": {
-      "prev_close": 51.26,
-      "time": "2026-12-01T15:42:30Z",
+      "prev_close": 49.51,
+      "time": "2026-12-28T14:59:21Z",
       "source": "yahoo",
-      "fetched": "2026-12-01T15:42:39Z"
+      "fetched": "2026-12-28T14:59:22Z"
     },
     "REGN": {
       "prev_close": 969.6,
@@ -893,6 +894,12 @@
       "time": "2026-12-28T14:53:58Z",
       "source": "yahoo",
       "fetched": "2026-12-28T14:54:09Z"
+    },
+    "TMUS": {
+      "prev_close": 172.89,
+      "time": "2026-12-28T14:59:15Z",
+      "source": "yahoo",
+      "fetched": "2026-12-28T14:59:20Z"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "created_by": "trader-entry",
-  "symbol": "FER",
+  "symbol": "CSX",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-28",
@@ -8,15 +8,15 @@
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 62.47,
-  "level": 62.46,
+  "price": 49.76,
+  "level": 49.75,
   "interval": "5m",
   "opening_range": {
-    "high": 62.46,
-    "low": 62.28,
+    "high": 49.75,
+    "low": 49.44,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-28T14:54:11Z",
+  "checked_at": "2026-12-28T14:59:20Z",
   "reason": "the 9:45 bar closed above the range high"
 }

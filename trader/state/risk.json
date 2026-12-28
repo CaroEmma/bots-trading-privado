@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-23",
-  "now_new_york": "2026-12-23 11:42",
+  "date": "2026-12-28",
+  "now_new_york": "2026-12-28 09:59",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "MP",
+      "symbol": "CSX",
       "side": "buy",
       "kind": "entry",
-      "amount": "2 shares",
-      "value_usd": 89.36,
-      "entry_ref": 44.68,
+      "amount": "1 shares",
+      "value_usd": 49.76,
+      "entry_ref": 49.76,
       "entry_ref_from": "plan",
-      "stop": 43.33,
-      "target": 46.54,
-      "risk_per_share": 1.35,
-      "max_loss": 2.7,
-      "reward_risk": 1.38,
-      "fingerprint": "4bba73d477192f78",
+      "stop": 49.59,
+      "target": 50.1,
+      "risk_per_share": 0.17,
+      "max_loss": 0.17,
+      "reward_risk": 2.0,
+      "fingerprint": "06992b4e8e0cb3af",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 44.68 (the plan's entry), stop 43.33, target 46.54: risk 1.35 a share",
-        "max loss $2.70 (limit $50), reward:risk 1.38 (min 1)",
-        "today before this: 1 of 3 trades, $0.27 of $150 daily loss"
+        "entry 49.76 (the plan's entry), stop 49.59, target 50.10: risk 0.17 a share",
+        "max loss $0.17 (limit $50), reward:risk 2.00 (min 1)",
+        "today before this: 0 of 3 trades, $0 of $150 daily loss"
       ]
     }
   ],
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 501.29,
+  "cash_after": 539.99,
   "today": {
-    "orders_placed": 1,
-    "entries_placed": 1,
-    "loss_at_risk": 0.27,
+    "orders_placed": 0,
+    "entries_placed": 0,
+    "loss_at_risk": 0.0,
     "day_trades_5d": null
   },
-  "prices_as_of": "2026-12-23T16:42:35Z",
-  "checked_at": "2026-12-23T16:42:35Z",
+  "prices_as_of": "2026-12-28T14:59:22Z",
+  "checked_at": "2026-12-28T14:59:22Z",
   "orders_file": "trader/orders.json"
 }
