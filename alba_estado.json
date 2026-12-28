@@ -161,7 +161,13 @@
     "MLM",
     "CAT",
     "CRM",
-    "EBAY"
+    "EBAY",
+    "AZN",
+    "SE",
+    "PM",
+    "GOOGL",
+    "XEL",
+    "ELV"
    ],
    "perdidos": [
     "HD",
@@ -215,7 +221,7 @@
     "HL",
     "ADSK"
    ],
-   "ultimo_scan": 1798478048.593016,
+   "ultimo_scan": 1798478759.816688,
    "limitado": 0,
    "errores": 0
   }
