@@ -187,7 +187,9 @@
     "FITB",
     "SHEL",
     "GEV",
-    "CRS"
+    "CRS",
+    "MSTR",
+    "TLN"
    ],
    "perdidos": [
     "HD",
@@ -256,7 +258,7 @@
     "SYY",
     "FISV"
    ],
-   "ultimo_scan": 1798489455.853232,
+   "ultimo_scan": 1798489764.371816,
    "limitado": 0,
    "errores": 0
   }
