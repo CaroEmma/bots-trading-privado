@@ -176,7 +176,8 @@
     "CRWD",
     "FTNT",
     "TSM",
-    "BE"
+    "BE",
+    "NTSK"
    ],
    "perdidos": [
     "HD",
@@ -237,7 +238,7 @@
     "ICE",
     "HCA"
    ],
-   "ultimo_scan": 1798483907.13957,
+   "ultimo_scan": 1798484530.825801,
    "limitado": 0,
    "errores": 0
   }
