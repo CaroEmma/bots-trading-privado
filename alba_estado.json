@@ -181,7 +181,8 @@
     "DG",
     "AMD",
     "SOFI",
-    "KKR"
+    "KKR",
+    "BX"
    ],
    "perdidos": [
     "HD",
@@ -245,9 +246,10 @@
     "PGR",
     "ZS",
     "XYZ",
-    "CPAY"
+    "CPAY",
+    "COR"
    ],
-   "ultimo_scan": 1798486374.373067,
+   "ultimo_scan": 1798486990.164746,
    "limitado": 0,
    "errores": 0
   }
