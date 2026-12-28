@@ -183,7 +183,8 @@
     "SOFI",
     "KKR",
     "BX",
-    "OKLO"
+    "OKLO",
+    "FITB"
    ],
    "perdidos": [
     "HD",
@@ -251,7 +252,7 @@
     "COR",
     "SYY"
    ],
-   "ultimo_scan": 1798487604.880042,
+   "ultimo_scan": 1798488220.837335,
    "limitado": 0,
    "errores": 0
   }
