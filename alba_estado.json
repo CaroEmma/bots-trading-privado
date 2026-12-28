@@ -177,7 +177,9 @@
     "FTNT",
     "TSM",
     "BE",
-    "NTSK"
+    "NTSK",
+    "DG",
+    "AMD"
    ],
    "perdidos": [
     "HD",
@@ -240,7 +242,7 @@
     "SAP",
     "PGR"
    ],
-   "ultimo_scan": 1798485144.960431,
+   "ultimo_scan": 1798485762.08858,
    "limitado": 0,
    "errores": 0
   }
