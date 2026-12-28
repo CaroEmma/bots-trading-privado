@@ -167,7 +167,8 @@
     "PM",
     "GOOGL",
     "XEL",
-    "ELV"
+    "ELV",
+    "LLY"
    ],
    "perdidos": [
     "HD",
@@ -221,9 +222,12 @@
     "HL",
     "ADSK",
     "RF",
-    "UAL"
+    "UAL",
+    "APO",
+    "HUM",
+    "CI"
    ],
-   "ultimo_scan": 1798480111.498904,
+   "ultimo_scan": 1798480806.039647,
    "limitado": 0,
    "errores": 0
   }
