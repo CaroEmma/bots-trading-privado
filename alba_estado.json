@@ -155,7 +155,8 @@
     "MO",
     "RCL",
     "PEP",
-    "HLT"
+    "HLT",
+    "LIN"
    ],
    "perdidos": [
     "HD",
@@ -201,9 +202,10 @@
     "CRH",
     "SNOW",
     "CIFR",
-    "MAR"
+    "MAR",
+    "TDG"
    ],
-   "ultimo_scan": 1798473275.59388,
+   "ultimo_scan": 1798473983.223355,
    "limitado": 0,
    "errores": 0
   }
