@@ -158,7 +158,8 @@
     "HLT",
     "LIN",
     "BMY",
-    "MLM"
+    "MLM",
+    "CAT"
    ],
    "perdidos": [
     "HD",
@@ -207,9 +208,10 @@
     "MAR",
     "TDG",
     "ZTS",
-    "FICO"
+    "FICO",
+    "MCO"
    ],
-   "ultimo_scan": 1798475344.824882,
+   "ultimo_scan": 1798475992.271757,
    "limitado": 0,
    "errores": 0
   }
