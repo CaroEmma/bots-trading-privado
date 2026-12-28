@@ -184,7 +184,10 @@
     "KKR",
     "BX",
     "OKLO",
-    "FITB"
+    "FITB",
+    "SHEL",
+    "GEV",
+    "CRS"
    ],
    "perdidos": [
     "HD",
@@ -250,9 +253,10 @@
     "XYZ",
     "CPAY",
     "COR",
-    "SYY"
+    "SYY",
+    "FISV"
    ],
-   "ultimo_scan": 1798488837.459695,
+   "ultimo_scan": 1798489455.853232,
    "limitado": 0,
    "errores": 0
   }
