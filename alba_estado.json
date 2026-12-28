@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "CSX": {
-   "orden_id": "f276b2e4-40be-4bdd-bc65-0065537c21c3",
-   "qty": 1,
-   "entrada": 49.72,
-   "stop": 49.59,
-   "target": 50.1,
-   "fecha": "2026-12-28",
-   "hora": "09:55",
-   "max_loss": 0.17,
-   "tm": {
-    "mc_avg_R": 0.104,
-    "p_target": 0.3644,
-    "p_stop": 0.6278,
-    "hist_disparos": 36,
-    "hist_avg_R": 0.064,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 37 % (target first 36.4 % vs stop first 62.8 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-28",
   "entradas": 1,
-  "pnl": 0.0,
-  "r": 0.0,
+  "pnl": 0.10999999999999943,
+  "r": 0.8461538461538713,
   "evaluados": {
    "ACN": "omitida: budget: No order: one share of ACN costs $227.54, more than your cash limit (cash $589.75 in trader/portfolio.json minus the $500 buffer = $89.75 / 227.54). No order.",
    "STX": "omitida: timemachine: R promedio simulado -0.056 no es > 0",

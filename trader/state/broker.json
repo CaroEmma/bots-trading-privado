@@ -1589,6 +1589,16 @@
       "qty": "1",
       "price": 49.72,
       "plain": "BUY 1 CSX at 49.72"
+    },
+    {
+      "at": "2026-12-28T15:40:42-05:00",
+      "date": "2026-12-28",
+      "status": "filled",
+      "symbol": "CSX",
+      "side": "sell",
+      "qty": "1",
+      "price": 49.83,
+      "plain": "SELL 1 CSX at 49.83"
     }
   ]
 }
