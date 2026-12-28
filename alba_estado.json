@@ -149,7 +149,11 @@
     "GS",
     "ALNY",
     "ASST",
-    "BMNR"
+    "BMNR",
+    "KO",
+    "PNC",
+    "MO",
+    "RCL"
    ],
    "perdidos": [
     "HD",
@@ -196,7 +200,7 @@
     "SNOW",
     "CIFR"
    ],
-   "ultimo_scan": 1798471919.591589,
+   "ultimo_scan": 1798472577.875651,
    "limitado": 0,
    "errores": 0
   }
