@@ -153,7 +153,9 @@
     "KO",
     "PNC",
     "MO",
-    "RCL"
+    "RCL",
+    "PEP",
+    "HLT"
    ],
    "perdidos": [
     "HD",
@@ -198,9 +200,10 @@
     "BBY",
     "CRH",
     "SNOW",
-    "CIFR"
+    "CIFR",
+    "MAR"
    ],
-   "ultimo_scan": 1798472577.875651,
+   "ultimo_scan": 1798473275.59388,
    "limitado": 0,
    "errores": 0
   }

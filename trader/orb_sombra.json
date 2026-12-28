@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-28T15:42:58Z",
+  "created_at": "2026-12-28T15:54:35Z",
   "mode": "orb",
-  "as_of": "2026-12-28 10:42 ET",
+  "as_of": "2026-12-28 10:54 ET",
   "universe": 5895,
-  "scanned": 1579,
+  "scanned": 1526,
   "failed": 0,
-  "unconfirmed": 909,
+  "unconfirmed": 886,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -54,19 +54,6 @@
       "or_high": 590.53,
       "or_low": 588.33,
       "pct_over": 0.14
-    },
-    {
-      "symbol": "CB",
-      "setups": [
-        "orb"
-      ],
-      "price": 365.22,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 364.89,
-      "or_low": 363.87,
-      "pct_over": 0.09
     },
     {
       "symbol": "CIEN",
@@ -184,19 +171,6 @@
       "or_high": 103.38,
       "or_low": 102.8,
       "pct_over": 0.09
-    },
-    {
-      "symbol": "LEN",
-      "setups": [
-        "orb"
-      ],
-      "price": 63.76,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 63.72,
-      "or_low": 62.62,
-      "pct_over": 0.05
     },
     {
       "symbol": "MCD",
@@ -329,19 +303,6 @@
       "pct_over": 0.0
     },
     {
-      "symbol": "T",
-      "setups": [
-        "orb"
-      ],
-      "price": 24.64,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 24.64,
-      "or_low": 24.46,
-      "pct_over": 0.02
-    },
-    {
       "symbol": "TMUS",
       "setups": [
         "orb"
@@ -444,6 +405,19 @@
       "or_high": 1377.33,
       "or_low": 1352.51,
       "pct_over": 0.02
+    },
+    {
+      "symbol": "BBY",
+      "setups": [
+        "orb"
+      ],
+      "price": 94.17,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 93.99,
+      "or_low": 92.59,
+      "pct_over": 0.19
     },
     {
       "symbol": "CDNS",
@@ -639,19 +613,6 @@
       "or_high": 223.6,
       "or_low": 216.52,
       "pct_over": 0.48
-    },
-    {
-      "symbol": "TSEM",
-      "setups": [
-        "orb"
-      ],
-      "price": 130.06,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 129.91,
-      "or_low": 127.6,
-      "pct_over": 0.12
     },
     {
       "symbol": "WDC",
@@ -1083,19 +1044,6 @@
       "pct_over": 0.07
     },
     {
-      "symbol": "CIFR",
-      "setups": [
-        "orb"
-      ],
-      "price": 7.03,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 6.94,
-      "or_low": 6.57,
-      "pct_over": 1.22
-    },
-    {
       "symbol": "CMG",
       "setups": [
         "orb"
@@ -1421,6 +1369,19 @@
       "pct_over": 0.12
     },
     {
+      "symbol": "AMT",
+      "setups": [
+        "orb"
+      ],
+      "price": 204.63,
+      "at": "10:25 AM",
+      "bar_start": "10:20",
+      "bar_index": 10,
+      "or_high": 204.52,
+      "or_low": 203.65,
+      "pct_over": 0.06
+    },
+    {
       "symbol": "UNH",
       "setups": [
         "orb"
@@ -1538,6 +1499,19 @@
       "pct_over": 0.16
     },
     {
+      "symbol": "MAR",
+      "setups": [
+        "orb"
+      ],
+      "price": 403.86,
+      "at": "10:30 AM",
+      "bar_start": "10:25",
+      "bar_index": 11,
+      "or_high": 403.78,
+      "or_low": 401.08,
+      "pct_over": 0.02
+    },
+    {
       "symbol": "MS",
       "setups": [
         "orb"
@@ -1601,6 +1575,32 @@
       "or_high": 302.44,
       "or_low": 296.27,
       "pct_over": 0.42
+    },
+    {
+      "symbol": "HLT",
+      "setups": [
+        "orb"
+      ],
+      "price": 357.33,
+      "at": "10:50 AM",
+      "bar_start": "10:45",
+      "bar_index": 15,
+      "or_high": 357.2,
+      "or_low": 355.46,
+      "pct_over": 0.04
+    },
+    {
+      "symbol": "PEP",
+      "setups": [
+        "orb"
+      ],
+      "price": 142.43,
+      "at": "10:50 AM",
+      "bar_start": "10:45",
+      "bar_index": 15,
+      "or_high": 142.4,
+      "or_low": 141.45,
+      "pct_over": 0.02
     }
   ]
 }
