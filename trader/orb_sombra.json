@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-29T18:50:52Z",
+  "created_at": "2026-12-29T19:01:03Z",
   "mode": "orb",
-  "as_of": "2026-12-29 13:50 ET",
+  "as_of": "2026-12-29 14:01 ET",
   "universe": 5895,
-  "scanned": 732,
+  "scanned": 718,
   "failed": 2,
-  "unconfirmed": 275,
+  "unconfirmed": 267,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -28,19 +28,6 @@
       "or_high": 320.23,
       "or_low": 317.91,
       "pct_over": 0.03
-    },
-    {
-      "symbol": "AVAV",
-      "setups": [
-        "orb"
-      ],
-      "price": 134.11,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 133.19,
-      "or_low": 129.38,
-      "pct_over": 0.69
     },
     {
       "symbol": "CACI",
@@ -223,19 +210,6 @@
       "or_high": 174.23,
       "or_low": 173.03,
       "pct_over": 0.12
-    },
-    {
-      "symbol": "HWM",
-      "setups": [
-        "orb"
-      ],
-      "price": 249.57,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 249.23,
-      "or_low": 248.4,
-      "pct_over": 0.14
     },
     {
       "symbol": "IBM",
@@ -1070,6 +1044,19 @@
       "pct_over": 0.07
     },
     {
+      "symbol": "NEE",
+      "setups": [
+        "orb"
+      ],
+      "price": 84.08,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 84.0,
+      "or_low": 83.59,
+      "pct_over": 0.1
+    },
+    {
       "symbol": "NUE",
       "setups": [
         "orb"
@@ -1081,6 +1068,19 @@
       "or_high": 280.32,
       "or_low": 277.08,
       "pct_over": 0.02
+    },
+    {
+      "symbol": "PEP",
+      "setups": [
+        "orb"
+      ],
+      "price": 141.4,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 141.34,
+      "or_low": 140.76,
+      "pct_over": 0.04
     },
     {
       "symbol": "SGLY",
@@ -1276,19 +1276,6 @@
       "or_high": 815.78,
       "or_low": 812.02,
       "pct_over": 0.08
-    },
-    {
-      "symbol": "ULTA",
-      "setups": [
-        "orb"
-      ],
-      "price": 604.6,
-      "at": "10:35 AM",
-      "bar_start": "10:30",
-      "bar_index": 12,
-      "or_high": 604.35,
-      "or_low": 601.0,
-      "pct_over": 0.04
     },
     {
       "symbol": "MRNA",
