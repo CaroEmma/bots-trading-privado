@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "AON": "omitida: budget: No order: one share of AON costs $330.38, more than your cash limit (cash $589.86 in trader/portfolio.json minus the $500 buffer = $89.86 / 330.38). No order.",
+   "CHKP": "omitida: budget: No order: one share of CHKP costs $187.93, more than your cash limit (cash $589.86 in trader/portfolio.json minus the $500 buffer = $89.86 / 187.93). No order.",
+   "EBAY": "omitida: timemachine: R promedio simulado -0.112 no es > 0"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1798555847.634057,
+  "sombra": {
+   "vistos": [
+    "AON",
+    "CHKP",
+    "EBAY",
+    "HCA",
+    "OLLI",
+    "REGN",
+    "TMO",
+    "MOD",
+    "XOM",
+    "ADP",
+    "CRL",
+    "CVX",
+    "DVN",
+    "MMM",
+    "PFE"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }

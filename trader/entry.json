@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CSX",
+  "symbol": "EBAY",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "status": "triggered",
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 49.76,
-  "level": 49.75,
+  "price": 98.0,
+  "level": 97.99,
   "interval": "5m",
   "opening_range": {
-    "high": 49.75,
-    "low": 49.44,
+    "high": 97.99,
+    "low": 97.21,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-28T14:59:20Z",
+  "checked_at": "2026-12-29T14:54:42Z",
   "reason": "the 9:45 bar closed above the range high"
 }

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28T14:59:22Z",
+  "as_of": "2026-12-29T14:54:42Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -130,7 +130,9 @@
     "AKAM": 118.9,
     "MP": 44.677,
     "ACN": 227.1,
-    "TMUS": 174.27
+    "TMUS": 174.27,
+    "AON": 330.085,
+    "CHKP": 187.65
   },
   "detail": {
     "SPCX": {
@@ -900,6 +902,18 @@
       "time": "2026-12-28T14:59:15Z",
       "source": "yahoo",
       "fetched": "2026-12-28T14:59:20Z"
+    },
+    "AON": {
+      "prev_close": 330.18,
+      "time": "2026-12-29T14:50:54Z",
+      "source": "yahoo",
+      "fetched": "2026-12-29T14:54:39Z"
+    },
+    "CHKP": {
+      "prev_close": 186.31,
+      "time": "2026-12-29T14:53:58Z",
+      "source": "yahoo",
+      "fetched": "2026-12-29T14:54:42Z"
     }
   }
 }
