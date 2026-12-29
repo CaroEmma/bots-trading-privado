@@ -25,12 +25,18 @@
    "META": "omitida: timemachine: R promedio simulado -0.073 no es > 0",
    "TRGP": "omitida: señal vieja (25 min)",
    "ATI": "omitida: señal vieja (20 min)",
-   "MOD": "omitida: señal vieja (40 min)"
+   "MOD": "omitida: señal vieja (40 min)",
+   "OXY": "omitida: señal vieja (46 min)",
+   "XOM": "omitida: señal vieja (46 min)",
+   "MCHP": "omitida: señal vieja (36 min)",
+   "PH": "omitida: señal vieja (41 min)",
+   "FTNT": "omitida: budget: No order: one share of FTNT costs $207.34, more than your cash limit (cash $589.76 in trader/portfolio.json minus the $500 buffer = $89.76 / 207.34). No order.",
+   "BA": "omitida: señal vieja (36 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798557990.226903,
+  "ultimo_scan": 1798558641.255051,
   "sombra": {
    "vistos": [
     "AON",
@@ -105,7 +111,15 @@
     "ATI",
     "META",
     "ADI",
-    "ECHO"
+    "ECHO",
+    "PLTR",
+    "RBRK",
+    "FTNT",
+    "ULTA",
+    "AKAM",
+    "FIVE",
+    "GEV",
+    "ANT"
    ],
    "perdidos": [
     "IBM",
@@ -154,7 +168,10 @@
     "USAR",
     "LYB",
     "PBR",
-    "TRGP"
+    "TRGP",
+    "BEP",
+    "PH",
+    "TDG"
    ],
    "ultimo_scan": 1798557401.478707,
    "limitado": 0,
