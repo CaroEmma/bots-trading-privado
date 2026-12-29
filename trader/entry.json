@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "ONC",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-29",
+  "status": "triggered",
+  "time": "11:45 AM",
+  "bar_start": "11:40",
+  "bar_index": 26,
+  "price": 451.92,
+  "level": 451.47,
+  "interval": "5m",
+  "opening_range": {
+    "high": 451.47,
+    "low": 447.72,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-29T20:31:57Z",
+  "reason": "the 11:40 bar closed above the range high"
+}

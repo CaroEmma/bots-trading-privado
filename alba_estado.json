@@ -104,12 +104,18 @@
    "EQT": "omitida: señal vieja (26 min)",
    "CHRD": "omitida: señal vieja (326 min)",
    "FIVE": "omitida: señal vieja (286 min)",
-   "CBOE": "omitida: noticia con 'halt' (suspensión)"
+   "CBOE": "omitida: noticia con 'halt' (suspensión)",
+   "GWW": "omitida: señal vieja (331 min)",
+   "CMI": "omitida: señal vieja (321 min)",
+   "TENB": "omitida: señal vieja (266 min)",
+   "FFIV": "omitida: señal vieja (261 min)",
+   "CHTR": "omitida: señal vieja (336 min)",
+   "ONC": "omitida: señal vieja (226 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798575500.539552,
+  "ultimo_scan": 1798576126.443539,
   "sombra": {
    "vistos": [
     "AON",

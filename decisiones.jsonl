@@ -2142,3 +2142,9 @@
 {"fecha": "2026-12-29", "hora": "15:18", "simbolo": "CHRD", "accion": "omitir", "motivo": "señal vieja (326 min)"}
 {"fecha": "2026-12-29", "hora": "15:18", "simbolo": "FIVE", "accion": "omitir", "motivo": "señal vieja (286 min)"}
 {"fecha": "2026-12-29", "hora": "15:18", "simbolo": "CBOE", "accion": "omitir", "motivo": "noticia con 'halt' (suspensión)"}
+{"fecha": "2026-12-29", "hora": "15:23", "simbolo": "GWW", "accion": "omitir", "motivo": "señal vieja (331 min)"}
+{"fecha": "2026-12-29", "hora": "15:23", "simbolo": "CMI", "accion": "omitir", "motivo": "señal vieja (321 min)"}
+{"fecha": "2026-12-29", "hora": "15:23", "simbolo": "TENB", "accion": "omitir", "motivo": "señal vieja (266 min)"}
+{"fecha": "2026-12-29", "hora": "15:28", "simbolo": "FFIV", "accion": "omitir", "motivo": "señal vieja (261 min)"}
+{"fecha": "2026-12-29", "hora": "15:28", "simbolo": "CHTR", "accion": "omitir", "motivo": "señal vieja (336 min)"}
+{"fecha": "2026-12-29", "hora": "15:28", "simbolo": "ONC", "accion": "omitir", "motivo": "señal vieja (226 min)"}
