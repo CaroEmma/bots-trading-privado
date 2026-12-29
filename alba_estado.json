@@ -49,12 +49,18 @@
    "RTX": "omitida: señal vieja (69 min)",
    "TRV": "omitida: timemachine: R promedio simulado -0.131 no es > 0",
    "PEP": "omitida: señal vieja (70 min)",
-   "VZ": "omitida: señal vieja (70 min)"
+   "VZ": "omitida: señal vieja (70 min)",
+   "ADI": "omitida: señal vieja (60 min)",
+   "ULTA": "omitida: señal vieja (45 min)",
+   "U": "omitida: señal vieja (30 min)",
+   "COST": "omitida: señal vieja (16 min)",
+   "CRWD": "omitida: señal vieja (16 min)",
+   "CAH": "omitida: señal vieja (96 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798560700.61191,
+  "ultimo_scan": 1798561348.544359,
   "sombra": {
    "vistos": [
     "AON",
@@ -152,7 +158,8 @@
     "FFIV",
     "LSCC",
     "ZS",
-    "NET"
+    "NET",
+    "NVO"
    ],
    "perdidos": [
     "IBM",
@@ -209,7 +216,8 @@
     "APA",
     "PWR",
     "GWW",
-    "QLYS"
+    "QLYS",
+    "VMC"
    ],
    "ultimo_scan": 1798557401.478707,
    "limitado": 0,

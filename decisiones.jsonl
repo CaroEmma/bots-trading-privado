@@ -2087,3 +2087,9 @@
 {"fecha": "2026-12-29", "hora": "11:11", "simbolo": "TRV", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.131 no es > 0", "tm": {"mc_avg_R": -0.131, "p_target": 0.2417, "p_stop": 0.6637, "hist_disparos": 27, "hist_avg_R": 0.102, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 27 % (target first 24.2 % vs stop first 66.4 %)."}}
 {"fecha": "2026-12-29", "hora": "11:11", "simbolo": "PEP", "accion": "omitir", "motivo": "señal vieja (70 min)"}
 {"fecha": "2026-12-29", "hora": "11:11", "simbolo": "VZ", "accion": "omitir", "motivo": "señal vieja (70 min)"}
+{"fecha": "2026-12-29", "hora": "11:16", "simbolo": "ADI", "accion": "omitir", "motivo": "señal vieja (60 min)"}
+{"fecha": "2026-12-29", "hora": "11:16", "simbolo": "ULTA", "accion": "omitir", "motivo": "señal vieja (45 min)"}
+{"fecha": "2026-12-29", "hora": "11:16", "simbolo": "U", "accion": "omitir", "motivo": "señal vieja (30 min)"}
+{"fecha": "2026-12-29", "hora": "11:22", "simbolo": "COST", "accion": "omitir", "motivo": "señal vieja (16 min)"}
+{"fecha": "2026-12-29", "hora": "11:22", "simbolo": "CRWD", "accion": "omitir", "motivo": "señal vieja (16 min)"}
+{"fecha": "2026-12-29", "hora": "11:22", "simbolo": "CAH", "accion": "omitir", "motivo": "señal vieja (96 min)"}
