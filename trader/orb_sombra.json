@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-29T17:20:29Z",
+  "created_at": "2026-12-29T17:32:02Z",
   "mode": "orb",
-  "as_of": "2026-12-29 12:20 ET",
+  "as_of": "2026-12-29 12:32 ET",
   "universe": 5895,
-  "scanned": 1039,
+  "scanned": 1014,
   "failed": 2,
-  "unconfirmed": 465,
+  "unconfirmed": 452,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -54,19 +54,6 @@
       "or_high": 187.91,
       "or_low": 186.2,
       "pct_over": 0.01
-    },
-    {
-      "symbol": "CMG",
-      "setups": [
-        "orb"
-      ],
-      "price": 37.02,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 37.0,
-      "or_low": 36.76,
-      "pct_over": 0.05
     },
     {
       "symbol": "COP",
@@ -496,6 +483,19 @@
       "or_high": 726.71,
       "or_low": 723.28,
       "pct_over": 0.01
+    },
+    {
+      "symbol": "UPS",
+      "setups": [
+        "orb"
+      ],
+      "price": 115.89,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 115.7,
+      "or_low": 115.25,
+      "pct_over": 0.16
     },
     {
       "symbol": "VST",
@@ -1588,6 +1588,58 @@
       "or_high": 64.32,
       "or_low": 63.92,
       "pct_over": 0.03
+    },
+    {
+      "symbol": "BKR",
+      "setups": [
+        "orb"
+      ],
+      "price": 49.0,
+      "at": "12:25 PM",
+      "bar_start": "12:20",
+      "bar_index": 34,
+      "or_high": 48.97,
+      "or_low": 48.74,
+      "pct_over": 0.06
+    },
+    {
+      "symbol": "DHR",
+      "setups": [
+        "orb"
+      ],
+      "price": 239.31,
+      "at": "12:25 PM",
+      "bar_start": "12:20",
+      "bar_index": 34,
+      "or_high": 239.29,
+      "or_low": 238.1,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "MPWR",
+      "setups": [
+        "orb"
+      ],
+      "price": 1435.5,
+      "at": "12:25 PM",
+      "bar_start": "12:20",
+      "bar_index": 34,
+      "or_high": 1434.99,
+      "or_low": 1416.17,
+      "pct_over": 0.04
+    },
+    {
+      "symbol": "NXT",
+      "setups": [
+        "orb"
+      ],
+      "price": 77.79,
+      "at": "12:25 PM",
+      "bar_start": "12:20",
+      "bar_index": 34,
+      "or_high": 77.79,
+      "or_low": 76.75,
+      "pct_over": 0.01
     }
   ]
 }

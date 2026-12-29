@@ -199,7 +199,11 @@
     "GILD",
     "BIIB",
     "GM",
-    "MDLZ"
+    "MDLZ",
+    "DHR",
+    "NXT",
+    "MPWR",
+    "BKR"
    ],
    "perdidos": [
     "IBM",
@@ -263,9 +267,10 @@
     "CLF",
     "PGR",
     "CTAS",
-    "ILMN"
+    "ILMN",
+    "NUE"
    ],
-   "ultimo_scan": 1798564829.726562,
+   "ultimo_scan": 1798565522.028096,
    "limitado": 0,
    "errores": 0
   }
