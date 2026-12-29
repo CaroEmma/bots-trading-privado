@@ -207,7 +207,8 @@
     "GRMN",
     "WM",
     "ABBV",
-    "HUM"
+    "HUM",
+    "MA"
    ],
    "perdidos": [
     "IBM",
@@ -282,9 +283,10 @@
     "ALL",
     "RSG",
     "DLR",
-    "TXRH"
+    "TXRH",
+    "ONC"
    ],
-   "ultimo_scan": 1798570863.43644,
+   "ultimo_scan": 1798571487.412306,
    "limitado": 0,
    "errores": 0
   }
