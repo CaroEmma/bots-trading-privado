@@ -1625,6 +1625,16 @@
       "qty": "2",
       "price": 33.99,
       "plain": "BUY 2 CPRT at 33.99"
+    },
+    {
+      "at": "2026-12-29T10:21:27-05:00",
+      "date": "2026-12-29",
+      "status": "filled",
+      "symbol": "CPRT",
+      "side": "sell",
+      "qty": "2",
+      "price": 33.94,
+      "plain": "SELL 2 CPRT at 33.94"
     }
   ]
 }

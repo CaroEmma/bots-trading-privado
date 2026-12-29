@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "CPRT": {
-   "orden_id": "156a65ec-300b-43f6-92c6-0ac64240c7d1",
-   "qty": 2,
-   "entrada": 33.99,
-   "stop": 33.94,
-   "target": 34.24,
-   "fecha": "2026-12-29",
-   "hora": "10:11",
-   "max_loss": 0.2,
-   "tm": {
-    "mc_avg_R": 0.097,
-    "p_target": 0.3656,
-    "p_stop": 0.6344,
-    "hist_disparos": 37,
-    "hist_avg_R": 0.339,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 37 % (target first 36.6 % vs stop first 63.4 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-29",
   "entradas": 1,
-  "pnl": 0.0,
-  "r": 0.0,
+  "pnl": -0.10000000000000853,
+  "r": -1.0,
   "evaluados": {
    "AON": "omitida: budget: No order: one share of AON costs $330.38, more than your cash limit (cash $589.86 in trader/portfolio.json minus the $500 buffer = $89.86 / 330.38). No order.",
    "CHKP": "omitida: budget: No order: one share of CHKP costs $187.93, more than your cash limit (cash $589.86 in trader/portfolio.json minus the $500 buffer = $89.86 / 187.93). No order.",
@@ -38,12 +19,18 @@
    "DVN": "omitida: señal vieja (20 min)",
    "SHW": "omitida: budget: No order: one share of SHW costs $345.08, more than your cash limit (cash $589.86 in trader/portfolio.json minus the $500 buffer = $89.86 / 345.08). No order.",
    "AMT": "omitida: señal vieja (20 min)",
-   "CPRT": "COMPRADA"
+   "CPRT": "COMPRADA",
+   "MRK": "omitida: señal vieja (25 min)",
+   "FCX": "omitida: señal vieja (15 min)",
+   "META": "omitida: timemachine: R promedio simulado -0.073 no es > 0",
+   "TRGP": "omitida: señal vieja (25 min)",
+   "ATI": "omitida: señal vieja (20 min)",
+   "MOD": "omitida: señal vieja (40 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798557100.803123,
+  "ultimo_scan": 1798557990.226903,
   "sombra": {
    "vistos": [
     "AON",
@@ -114,7 +101,11 @@
     "MP",
     "SLB",
     "SGLY",
-    "TSEM"
+    "TSEM",
+    "ATI",
+    "META",
+    "ADI",
+    "ECHO"
    ],
    "perdidos": [
     "IBM",
@@ -160,9 +151,12 @@
     "ECO",
     "INFQ",
     "AVAV",
-    "USAR"
+    "USAR",
+    "LYB",
+    "PBR",
+    "TRGP"
    ],
-   "ultimo_scan": 0,
+   "ultimo_scan": 1798557401.478707,
    "limitado": 0,
    "errores": 0
   }

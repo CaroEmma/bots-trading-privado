@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CPRT",
+  "symbol": "MOD",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-29",
   "status": "triggered",
-  "time": "10:10 AM",
-  "bar_start": "10:05",
-  "bar_index": 7,
-  "price": 34.04,
-  "level": 34.03,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 253.7,
+  "level": 253.65,
   "interval": "5m",
   "opening_range": {
-    "high": 34.03,
-    "low": 33.85,
+    "high": 253.65,
+    "low": 253.34,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-29T15:15:24Z",
-  "reason": "the 10:05 bar closed above the range high"
+  "checked_at": "2026-12-29T15:30:19Z",
+  "reason": "the 9:45 bar closed above the range high"
 }
