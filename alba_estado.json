@@ -204,7 +204,8 @@
     "NXT",
     "MPWR",
     "BKR",
-    "GRMN"
+    "GRMN",
+    "WM"
    ],
    "perdidos": [
     "IBM",
@@ -274,9 +275,10 @@
     "ADSK",
     "FDX",
     "KDP",
-    "EAT"
+    "EAT",
+    "CASY"
    ],
-   "ultimo_scan": 1798566867.200739,
+   "ultimo_scan": 1798567557.963882,
    "limitado": 0,
    "errores": 0
   }
