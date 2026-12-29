@@ -280,9 +280,11 @@
     "EAT",
     "CASY",
     "ALL",
-    "RSG"
+    "RSG",
+    "DLR",
+    "TXRH"
    ],
-   "ultimo_scan": 1798569549.603515,
+   "ultimo_scan": 1798570252.46186,
    "limitado": 0,
    "errores": 0
   }
