@@ -80,12 +80,18 @@
    "RSG": "omitida: señal vieja (94 min)",
    "CRL": "omitida: señal vieja (289 min)",
    "MDLZ": "omitida: señal vieja (144 min)",
-   "MPWR": "omitida: señal vieja (134 min)"
+   "MPWR": "omitida: señal vieja (134 min)",
+   "PM": "omitida: timemachine: R promedio simulado -0.154 no es > 0",
+   "COR": "omitida: timemachine: R promedio simulado -0.005 no es > 0",
+   "MA": "omitida: señal vieja (39 min)",
+   "AMGN": "omitida: timemachine: R promedio simulado -0.088 no es > 0",
+   "DLR": "omitida: señal vieja (300 min)",
+   "CASY": "omitida: señal vieja (290 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798572985.995184,
+  "ultimo_scan": 1798573615.776047,
   "sombra": {
    "vistos": [
     "AON",
@@ -202,7 +208,10 @@
     "ABBV",
     "HUM",
     "MA",
-    "TMUS"
+    "TMUS",
+    "PM",
+    "COR",
+    "AMGN"
    ],
    "perdidos": [
     "IBM",
@@ -278,7 +287,8 @@
     "RSG",
     "DLR",
     "TXRH",
-    "ONC"
+    "ONC",
+    "UHS"
    ],
    "ultimo_scan": 1798571800.268506,
    "limitado": 0,
