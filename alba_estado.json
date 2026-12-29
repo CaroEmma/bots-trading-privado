@@ -276,9 +276,10 @@
     "FDX",
     "KDP",
     "EAT",
-    "CASY"
+    "CASY",
+    "ALL"
    ],
-   "ultimo_scan": 1798567557.963882,
+   "ultimo_scan": 1798568164.200994,
    "limitado": 0,
    "errores": 0
   }
