@@ -203,7 +203,8 @@
     "DHR",
     "NXT",
     "MPWR",
-    "BKR"
+    "BKR",
+    "GRMN"
    ],
    "perdidos": [
     "IBM",
@@ -268,9 +269,12 @@
     "PGR",
     "CTAS",
     "ILMN",
-    "NUE"
+    "NUE",
+    "OKE",
+    "ADSK",
+    "FDX"
    ],
-   "ultimo_scan": 1798565522.028096,
+   "ultimo_scan": 1798566206.085763,
    "limitado": 0,
    "errores": 0
   }
