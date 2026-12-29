@@ -86,12 +86,18 @@
    "MA": "omitida: señal vieja (39 min)",
    "AMGN": "omitida: timemachine: R promedio simulado -0.088 no es > 0",
    "DLR": "omitida: señal vieja (300 min)",
-   "CASY": "omitida: señal vieja (290 min)"
+   "CASY": "omitida: señal vieja (290 min)",
+   "KO": "omitida: timemachine: R promedio simulado -0.002 no es > 0",
+   "OKE": "omitida: señal vieja (285 min)",
+   "BDX": "omitida: señal vieja (295 min)",
+   "LLY": "omitida: timemachine: R promedio simulado -0.114 no es > 0",
+   "VMC": "omitida: señal vieja (300 min)",
+   "MPC": "omitida: señal vieja (305 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798573615.776047,
+  "ultimo_scan": 1798574245.225196,
   "sombra": {
    "vistos": [
     "AON",
@@ -211,7 +217,11 @@
     "TMUS",
     "PM",
     "COR",
-    "AMGN"
+    "AMGN",
+    "KO",
+    "EQT",
+    "TPR",
+    "LLY"
    ],
    "perdidos": [
     "IBM",

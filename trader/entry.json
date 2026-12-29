@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CASY",
+  "symbol": "MPC",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-29",
   "status": "triggered",
-  "time": "10:00 AM",
-  "bar_start": "09:55",
-  "bar_index": 5,
-  "price": 777.41,
-  "level": 777.03,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 369.11,
+  "level": 368.85,
   "interval": "5m",
   "opening_range": {
-    "high": 777.03,
-    "low": 772.5,
+    "high": 368.85,
+    "low": 365.71,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-29T19:50:06Z",
-  "reason": "the 9:55 bar closed above the range high"
+  "checked_at": "2026-12-29T20:00:39Z",
+  "reason": "the 9:50 bar closed above the range high"
 }
