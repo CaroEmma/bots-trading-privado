@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29T14:54:42Z",
+  "as_of": "2026-12-29T15:05:12Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -44,7 +44,7 @@
     "ULTA": 652.655,
     "RTX": 205.875,
     "CSX": 49.71,
-    "REGN": 983.08,
+    "REGN": 1045.47,
     "SHW": 358.3,
     "CRH": 96.6,
     "NEM": 106.64,
@@ -104,7 +104,7 @@
     "ETN": 323.57,
     "MSI": 566.51,
     "FER": 61.04,
-    "SBUX": 103.97,
+    "SBUX": 108.005,
     "XERS": 19.72,
     "URI": 1038.135,
     "MDLN": 41.08,
@@ -122,7 +122,7 @@
     "ZBH": 103.91,
     "WWD": 370.745,
     "ZTS": 83.47,
-    "HCA": 501.86,
+    "HCA": 514.195,
     "ON": 68.16,
     "ALNY": 173.91,
     "CMCSA": 27.16,
@@ -132,7 +132,8 @@
     "ACN": 227.1,
     "TMUS": 174.27,
     "AON": 330.085,
-    "CHKP": 187.65
+    "CHKP": 187.65,
+    "FTAI": 205.04
   },
   "detail": {
     "SPCX": {
@@ -382,10 +383,10 @@
       "fetched": "2026-12-28T14:59:22Z"
     },
     "REGN": {
-      "prev_close": 969.6,
-      "time": "2026-12-01T16:32:47Z",
+      "prev_close": 1040.0,
+      "time": "2026-12-29T14:59:14Z",
       "source": "yahoo",
-      "fetched": "2026-12-01T16:33:25Z"
+      "fetched": "2026-12-29T14:59:53Z"
     },
     "SHW": {
       "prev_close": 359.56,
@@ -742,10 +743,10 @@
       "fetched": "2026-12-14T15:04:51Z"
     },
     "SBUX": {
-      "prev_close": 102.76,
-      "time": "2026-12-14T19:40:25Z",
+      "prev_close": 107.89,
+      "time": "2026-12-29T15:05:09Z",
       "source": "yahoo",
-      "fetched": "2026-12-14T19:40:35Z"
+      "fetched": "2026-12-29T15:05:12Z"
     },
     "XERS": {
       "prev_close": 19.18,
@@ -850,10 +851,10 @@
       "fetched": "2026-12-22T15:31:38Z"
     },
     "HCA": {
-      "prev_close": 492.43,
-      "time": "2026-12-22T18:38:40Z",
+      "prev_close": 513.98,
+      "time": "2026-12-29T14:59:44Z",
       "source": "yahoo",
-      "fetched": "2026-12-22T18:38:58Z"
+      "fetched": "2026-12-29T14:59:50Z"
     },
     "ON": {
       "prev_close": 71.07,
@@ -914,6 +915,12 @@
       "time": "2026-12-29T14:53:58Z",
       "source": "yahoo",
       "fetched": "2026-12-29T14:54:42Z"
+    },
+    "FTAI": {
+      "prev_close": 201.28,
+      "time": "2026-12-29T15:04:57Z",
+      "source": "yahoo",
+      "fetched": "2026-12-29T15:05:10Z"
     }
   }
 }
