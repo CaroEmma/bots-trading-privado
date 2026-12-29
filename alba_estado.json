@@ -197,7 +197,8 @@
     "FLEX",
     "KMI",
     "GILD",
-    "BIIB"
+    "BIIB",
+    "GM"
    ],
    "perdidos": [
     "IBM",
@@ -258,9 +259,10 @@
     "VMC",
     "GEN",
     "CBOE",
-    "CLF"
+    "CLF",
+    "PGR"
    ],
-   "ultimo_scan": 1798563421.111692,
+   "ultimo_scan": 1798564126.469151,
    "limitado": 0,
    "errores": 0
   }
