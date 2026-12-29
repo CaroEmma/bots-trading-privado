@@ -198,7 +198,8 @@
     "KMI",
     "GILD",
     "BIIB",
-    "GM"
+    "GM",
+    "MDLZ"
    ],
    "perdidos": [
     "IBM",
@@ -260,9 +261,11 @@
     "GEN",
     "CBOE",
     "CLF",
-    "PGR"
+    "PGR",
+    "CTAS",
+    "ILMN"
    ],
-   "ultimo_scan": 1798564126.469151,
+   "ultimo_scan": 1798564829.726562,
    "limitado": 0,
    "errores": 0
   }
