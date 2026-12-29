@@ -92,12 +92,18 @@
    "BDX": "omitida: señal vieja (295 min)",
    "LLY": "omitida: timemachine: R promedio simulado -0.114 no es > 0",
    "VMC": "omitida: señal vieja (300 min)",
-   "MPC": "omitida: señal vieja (305 min)"
+   "MPC": "omitida: señal vieja (305 min)",
+   "BRK.B": "omitida: exit: ader/plan.json.\nNext: /trader-timemachine replays it, then /trader-budget sizes it to your max loss. Nothing was placed.",
+   "AXP": "omitida: señal vieja (305 min)",
+   "CAT": "omitida: señal vieja (300 min)",
+   "CCJ": "omitida: señal vieja (306 min)",
+   "JPM": "omitida: señal vieja (306 min)",
+   "AKAM": "omitida: señal vieja (276 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798574245.225196,
+  "ultimo_scan": 1798574875.220842,
   "sombra": {
    "vistos": [
     "AON",
@@ -221,7 +227,8 @@
     "KO",
     "EQT",
     "TPR",
-    "LLY"
+    "LLY",
+    "BRK.B"
    ],
    "perdidos": [
     "IBM",
@@ -298,7 +305,8 @@
     "DLR",
     "TXRH",
     "ONC",
-    "UHS"
+    "UHS",
+    "NRG"
    ],
    "ultimo_scan": 1798571800.268506,
    "limitado": 0,

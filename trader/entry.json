@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "MPC",
+  "symbol": "AKAM",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-29",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 369.11,
-  "level": 368.85,
+  "time": "10:35 AM",
+  "bar_start": "10:30",
+  "bar_index": 12,
+  "price": 120.91,
+  "level": 120.83,
   "interval": "5m",
   "opening_range": {
-    "high": 368.85,
-    "low": 365.71,
+    "high": 120.83,
+    "low": 118.18,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-29T20:00:39Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-29T20:11:06Z",
+  "reason": "the 10:30 bar closed above the range high"
 }

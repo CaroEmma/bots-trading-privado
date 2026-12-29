@@ -2130,3 +2130,9 @@
 {"fecha": "2026-12-29", "hora": "14:57", "simbolo": "LLY", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.114 no es > 0", "tm": {"mc_avg_R": -0.114, "p_target": 0.0344, "p_stop": 0.3519, "hist_disparos": 32, "hist_avg_R": -0.388, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 9 % (target first 3.4 % vs stop first 35.2 %)."}}
 {"fecha": "2026-12-29", "hora": "14:57", "simbolo": "VMC", "accion": "omitir", "motivo": "señal vieja (300 min)"}
 {"fecha": "2026-12-29", "hora": "14:57", "simbolo": "MPC", "accion": "omitir", "motivo": "señal vieja (305 min)"}
+{"fecha": "2026-12-29", "hora": "15:02", "simbolo": "BRK.B", "accion": "omitir", "motivo": "exit: ader/plan.json.\nNext: /trader-timemachine replays it, then /trader-budget sizes it to your max loss. Nothing was placed."}
+{"fecha": "2026-12-29", "hora": "15:02", "simbolo": "AXP", "accion": "omitir", "motivo": "señal vieja (305 min)"}
+{"fecha": "2026-12-29", "hora": "15:02", "simbolo": "CAT", "accion": "omitir", "motivo": "señal vieja (300 min)"}
+{"fecha": "2026-12-29", "hora": "15:07", "simbolo": "CCJ", "accion": "omitir", "motivo": "señal vieja (306 min)"}
+{"fecha": "2026-12-29", "hora": "15:07", "simbolo": "JPM", "accion": "omitir", "motivo": "señal vieja (306 min)"}
+{"fecha": "2026-12-29", "hora": "15:07", "simbolo": "AKAM", "accion": "omitir", "motivo": "señal vieja (276 min)"}
