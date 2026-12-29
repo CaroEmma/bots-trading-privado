@@ -2136,3 +2136,9 @@
 {"fecha": "2026-12-29", "hora": "15:07", "simbolo": "CCJ", "accion": "omitir", "motivo": "señal vieja (306 min)"}
 {"fecha": "2026-12-29", "hora": "15:07", "simbolo": "JPM", "accion": "omitir", "motivo": "señal vieja (306 min)"}
 {"fecha": "2026-12-29", "hora": "15:07", "simbolo": "AKAM", "accion": "omitir", "motivo": "señal vieja (276 min)"}
+{"fecha": "2026-12-29", "hora": "15:13", "simbolo": "RCL", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.199 no es > 0", "tm": {"mc_avg_R": -0.199, "p_target": 0.0345, "p_stop": 0.3905, "hist_disparos": 35, "hist_avg_R": 0.116, "veredicto": "Strongly toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 8 % (target first 3.5 % vs stop first 39.1 %)."}}
+{"fecha": "2026-12-29", "hora": "15:13", "simbolo": "EFX", "accion": "omitir", "motivo": "señal vieja (321 min)"}
+{"fecha": "2026-12-29", "hora": "15:13", "simbolo": "EQT", "accion": "omitir", "motivo": "señal vieja (26 min)"}
+{"fecha": "2026-12-29", "hora": "15:18", "simbolo": "CHRD", "accion": "omitir", "motivo": "señal vieja (326 min)"}
+{"fecha": "2026-12-29", "hora": "15:18", "simbolo": "FIVE", "accion": "omitir", "motivo": "señal vieja (286 min)"}
+{"fecha": "2026-12-29", "hora": "15:18", "simbolo": "CBOE", "accion": "omitir", "motivo": "noticia con 'halt' (suspensión)"}

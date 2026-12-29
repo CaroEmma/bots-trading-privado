@@ -98,12 +98,18 @@
    "CAT": "omitida: señal vieja (300 min)",
    "CCJ": "omitida: señal vieja (306 min)",
    "JPM": "omitida: señal vieja (306 min)",
-   "AKAM": "omitida: señal vieja (276 min)"
+   "AKAM": "omitida: señal vieja (276 min)",
+   "RCL": "omitida: timemachine: R promedio simulado -0.199 no es > 0",
+   "EFX": "omitida: señal vieja (321 min)",
+   "EQT": "omitida: señal vieja (26 min)",
+   "CHRD": "omitida: señal vieja (326 min)",
+   "FIVE": "omitida: señal vieja (286 min)",
+   "CBOE": "omitida: noticia con 'halt' (suspensión)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798574875.220842,
+  "ultimo_scan": 1798575500.539552,
   "sombra": {
    "vistos": [
     "AON",
@@ -228,7 +234,8 @@
     "EQT",
     "TPR",
     "LLY",
-    "BRK.B"
+    "BRK.B",
+    "RCL"
    ],
    "perdidos": [
     "IBM",
@@ -306,7 +313,8 @@
     "TXRH",
     "ONC",
     "UHS",
-    "NRG"
+    "NRG",
+    "EFX"
    ],
    "ultimo_scan": 1798571800.268506,
    "limitado": 0,
