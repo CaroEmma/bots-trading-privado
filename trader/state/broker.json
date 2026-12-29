@@ -1661,6 +1661,16 @@
       "qty": "2",
       "price": 33.85,
       "plain": "BUY 2 KMI at 33.85"
+    },
+    {
+      "at": "2026-12-29T14:20:50-05:00",
+      "date": "2026-12-29",
+      "status": "filled",
+      "symbol": "KMI",
+      "side": "sell",
+      "qty": "2",
+      "price": 34.01,
+      "plain": "SELL 2 KMI at 34.01"
     }
   ]
 }

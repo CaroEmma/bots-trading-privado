@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "KMI": {
-   "orden_id": "58dc1a21-590e-47cc-924b-544c54283473",
-   "qty": 2,
-   "entrada": 33.85,
-   "stop": 33.74,
-   "target": 34.01,
-   "fecha": "2026-12-29",
-   "hora": "11:51",
-   "max_loss": 0.22,
-   "tm": {
-    "mc_avg_R": 0.144,
-    "p_target": 0.3749,
-    "p_stop": 0.6117,
-    "hist_disparos": 32,
-    "hist_avg_R": 0.278,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 38 % (target first 37.5 % vs stop first 61.2 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-29",
   "entradas": 2,
-  "pnl": -0.10000000000000853,
-  "r": -1.0,
+  "pnl": 0.21999999999998465,
+  "r": 0.45454545454543105,
   "evaluados": {
    "AON": "omitida: budget: No order: one share of AON costs $330.38, more than your cash limit (cash $589.86 in trader/portfolio.json minus the $500 buffer = $89.86 / 330.38). No order.",
    "CHKP": "omitida: budget: No order: one share of CHKP costs $187.93, more than your cash limit (cash $589.86 in trader/portfolio.json minus the $500 buffer = $89.86 / 187.93). No order.",
@@ -87,12 +68,18 @@
    "S": "omitida: señal vieja (118 min)",
    "WMT": "omitida: señal vieja (118 min)",
    "CME": "omitida: señal vieja (113 min)",
-   "KMI": "COMPRADA"
+   "KMI": "COMPRADA",
+   "TMUS": "omitida: timemachine: R promedio simulado -0.065 no es > 0",
+   "PGR": "omitida: señal vieja (264 min)",
+   "ADSK": "omitida: señal vieja (144 min)",
+   "DHR": "omitida: señal vieja (124 min)",
+   "ABBV": "omitida: señal vieja (59 min)",
+   "WM": "omitida: señal vieja (44 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798563062.400377,
+  "ultimo_scan": 1798572363.354514,
   "sombra": {
    "vistos": [
     "AON",
@@ -208,7 +195,8 @@
     "WM",
     "ABBV",
     "HUM",
-    "MA"
+    "MA",
+    "TMUS"
    ],
    "perdidos": [
     "IBM",
@@ -286,7 +274,7 @@
     "TXRH",
     "ONC"
    ],
-   "ultimo_scan": 1798571487.412306,
+   "ultimo_scan": 1798571800.268506,
    "limitado": 0,
    "errores": 0
   }

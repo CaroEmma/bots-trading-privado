@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "KMI",
+  "symbol": "WM",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-29",
   "status": "triggered",
-  "time": "11:50 AM",
-  "bar_start": "11:45",
-  "bar_index": 27,
-  "price": 33.83,
-  "level": 33.83,
+  "time": "1:45 PM",
+  "bar_start": "13:40",
+  "bar_index": 50,
+  "price": 243.21,
+  "level": 243.17,
   "interval": "5m",
   "opening_range": {
-    "high": 33.83,
-    "low": 33.65,
+    "high": 243.17,
+    "low": 241.46,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-29T16:54:52Z",
-  "reason": "the 11:45 bar closed above the range high"
+  "checked_at": "2026-12-29T19:29:13Z",
+  "reason": "the 13:40 bar closed above the range high"
 }
