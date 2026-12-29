@@ -37,12 +37,18 @@
    "CVX": "omitida: señal vieja (56 min)",
    "LOW": "omitida: señal vieja (61 min)",
    "CSCO": "omitida: señal vieja (56 min)",
-   "AZO": "omitida: señal vieja (51 min)"
+   "AZO": "omitida: señal vieja (51 min)",
+   "MAR": "omitida: señal vieja (57 min)",
+   "MO": "omitida: señal vieja (52 min)",
+   "A": "omitida: señal vieja (12 min)",
+   "PWR": "omitida: señal vieja (18 min)",
+   "MMM": "omitida: señal vieja (73 min)",
+   "PFE": "omitida: señal vieja (73 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798559296.887624,
+  "ultimo_scan": 1798559992.755707,
   "sombra": {
    "vistos": [
     "AON",
@@ -130,7 +136,8 @@
     "MRNA",
     "OKTA",
     "A",
-    "CVLT"
+    "CVLT",
+    "U"
    ],
    "perdidos": [
     "IBM",
@@ -182,7 +189,10 @@
     "TRGP",
     "BEP",
     "PH",
-    "TDG"
+    "TDG",
+    "CMI",
+    "APA",
+    "PWR"
    ],
    "ultimo_scan": 1798557401.478707,
    "limitado": 0,
