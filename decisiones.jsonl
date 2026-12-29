@@ -2099,3 +2099,9 @@
 {"fecha": "2026-12-29", "hora": "11:34", "simbolo": "TEVA", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.147 no es > 0", "tm": {"mc_avg_R": -0.147, "p_target": 0.2843, "p_stop": 0.7157, "hist_disparos": 44, "hist_avg_R": -0.296, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 28.4 % vs stop first 71.6 %)."}}
 {"fecha": "2026-12-29", "hora": "11:34", "simbolo": "LNG", "accion": "omitir", "motivo": "señal vieja (103 min)"}
 {"fecha": "2026-12-29", "hora": "11:34", "simbolo": "DE", "accion": "omitir", "motivo": "señal vieja (98 min)"}
+{"fecha": "2026-12-29", "hora": "11:40", "simbolo": "CI", "accion": "omitir", "motivo": "budget: No order: one share of CI costs $265.61, more than your cash limit (cash $589.76 in trader/portfolio.json minus the $500 buffer = $89.76 / 265.61). No order.", "tm": {"mc_avg_R": 0.018, "p_target": 0.3284, "p_stop": 0.6492, "hist_disparos": 26, "hist_avg_R": -0.068, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 32.8 % vs stop first 64.9 %)."}}
+{"fecha": "2026-12-29", "hora": "11:40", "simbolo": "SPCX", "accion": "omitir", "motivo": "señal vieja (94 min)"}
+{"fecha": "2026-12-29", "hora": "11:40", "simbolo": "NTSK", "accion": "omitir", "motivo": "señal vieja (64 min)"}
+{"fecha": "2026-12-29", "hora": "11:45", "simbolo": "S", "accion": "omitir", "motivo": "señal vieja (118 min)"}
+{"fecha": "2026-12-29", "hora": "11:45", "simbolo": "WMT", "accion": "omitir", "motivo": "señal vieja (118 min)"}
+{"fecha": "2026-12-29", "hora": "11:45", "simbolo": "CME", "accion": "omitir", "motivo": "señal vieja (113 min)"}

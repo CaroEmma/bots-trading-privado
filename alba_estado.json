@@ -61,12 +61,18 @@
    "MCD": "omitida: señal vieja (102 min)",
    "TEVA": "omitida: timemachine: R promedio simulado -0.147 no es > 0",
    "LNG": "omitida: señal vieja (103 min)",
-   "DE": "omitida: señal vieja (98 min)"
+   "DE": "omitida: señal vieja (98 min)",
+   "CI": "omitida: budget: No order: one share of CI costs $265.61, more than your cash limit (cash $589.76 in trader/portfolio.json minus the $500 buffer = $89.76 / 265.61). No order.",
+   "SPCX": "omitida: señal vieja (94 min)",
+   "NTSK": "omitida: señal vieja (64 min)",
+   "S": "omitida: señal vieja (118 min)",
+   "WMT": "omitida: señal vieja (118 min)",
+   "CME": "omitida: señal vieja (113 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798562061.359009,
+  "ultimo_scan": 1798562708.176093,
   "sombra": {
    "vistos": [
     "AON",
@@ -166,7 +172,9 @@
     "ZS",
     "NET",
     "NVO",
-    "TEVA"
+    "TEVA",
+    "CI",
+    "FLEX"
    ],
    "perdidos": [
     "IBM",
@@ -225,7 +233,9 @@
     "GWW",
     "QLYS",
     "VMC",
-    "GEN"
+    "GEN",
+    "CBOE",
+    "CLF"
    ],
    "ultimo_scan": 1798557401.478707,
    "limitado": 0,
