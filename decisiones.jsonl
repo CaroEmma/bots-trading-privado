@@ -2069,3 +2069,9 @@
 {"fecha": "2026-12-29", "hora": "10:37", "simbolo": "PH", "accion": "omitir", "motivo": "señal vieja (41 min)"}
 {"fecha": "2026-12-29", "hora": "10:37", "simbolo": "FTNT", "accion": "omitir", "motivo": "budget: No order: one share of FTNT costs $207.34, more than your cash limit (cash $589.76 in trader/portfolio.json minus the $500 buffer = $89.76 / 207.34). No order.", "tm": {"mc_avg_R": 0.057, "p_target": 0.302, "p_stop": 0.5948, "hist_disparos": 32, "hist_avg_R": 0.143, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 30.2 % vs stop first 59.5 %)."}}
 {"fecha": "2026-12-29", "hora": "10:37", "simbolo": "BA", "accion": "omitir", "motivo": "señal vieja (36 min)"}
+{"fecha": "2026-12-29", "hora": "10:42", "simbolo": "ADP", "accion": "omitir", "motivo": "señal vieja (56 min)"}
+{"fecha": "2026-12-29", "hora": "10:42", "simbolo": "CB", "accion": "omitir", "motivo": "señal vieja (56 min)"}
+{"fecha": "2026-12-29", "hora": "10:42", "simbolo": "CVX", "accion": "omitir", "motivo": "señal vieja (56 min)"}
+{"fecha": "2026-12-29", "hora": "10:48", "simbolo": "LOW", "accion": "omitir", "motivo": "señal vieja (61 min)"}
+{"fecha": "2026-12-29", "hora": "10:48", "simbolo": "CSCO", "accion": "omitir", "motivo": "señal vieja (56 min)"}
+{"fecha": "2026-12-29", "hora": "10:48", "simbolo": "AZO", "accion": "omitir", "motivo": "señal vieja (51 min)"}

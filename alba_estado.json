@@ -31,12 +31,18 @@
    "MCHP": "omitida: señal vieja (36 min)",
    "PH": "omitida: señal vieja (41 min)",
    "FTNT": "omitida: budget: No order: one share of FTNT costs $207.34, more than your cash limit (cash $589.76 in trader/portfolio.json minus the $500 buffer = $89.76 / 207.34). No order.",
-   "BA": "omitida: señal vieja (36 min)"
+   "BA": "omitida: señal vieja (36 min)",
+   "ADP": "omitida: señal vieja (56 min)",
+   "CB": "omitida: señal vieja (56 min)",
+   "CVX": "omitida: señal vieja (56 min)",
+   "LOW": "omitida: señal vieja (61 min)",
+   "CSCO": "omitida: señal vieja (56 min)",
+   "AZO": "omitida: señal vieja (51 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798558641.255051,
+  "ultimo_scan": 1798559296.887624,
   "sombra": {
    "vistos": [
     "AON",
@@ -119,7 +125,12 @@
     "AKAM",
     "FIVE",
     "GEV",
-    "ANT"
+    "ANT",
+    "NTSK",
+    "MRNA",
+    "OKTA",
+    "A",
+    "CVLT"
    ],
    "perdidos": [
     "IBM",

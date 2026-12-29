@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "BA",
+  "symbol": "AZO",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-29",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 162.69,
-  "level": 162.65,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 3068.67,
+  "level": 3067.79,
   "interval": "5m",
   "opening_range": {
-    "high": 162.65,
-    "low": 161.37,
+    "high": 3067.79,
+    "low": 3054.75,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-29T15:41:24Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-29T15:51:57Z",
+  "reason": "the 9:55 bar closed above the range high"
 }
