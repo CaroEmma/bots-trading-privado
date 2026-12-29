@@ -1,8 +1,27 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "KMI": {
+   "orden_id": "58dc1a21-590e-47cc-924b-544c54283473",
+   "qty": 2,
+   "entrada": 33.85,
+   "stop": 33.74,
+   "target": 34.01,
+   "fecha": "2026-12-29",
+   "hora": "11:51",
+   "max_loss": 0.22,
+   "tm": {
+    "mc_avg_R": 0.144,
+    "p_target": 0.3749,
+    "p_stop": 0.6117,
+    "hist_disparos": 32,
+    "hist_avg_R": 0.278,
+    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 38 % (target first 37.5 % vs stop first 61.2 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-29",
-  "entradas": 1,
+  "entradas": 2,
   "pnl": -0.10000000000000853,
   "r": -1.0,
   "evaluados": {
@@ -67,12 +86,13 @@
    "NTSK": "omitida: señal vieja (64 min)",
    "S": "omitida: señal vieja (118 min)",
    "WMT": "omitida: señal vieja (118 min)",
-   "CME": "omitida: señal vieja (113 min)"
+   "CME": "omitida: señal vieja (113 min)",
+   "KMI": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798562708.176093,
+  "ultimo_scan": 1798563062.400377,
   "sombra": {
    "vistos": [
     "AON",
@@ -174,7 +194,10 @@
     "NVO",
     "TEVA",
     "CI",
-    "FLEX"
+    "FLEX",
+    "KMI",
+    "GILD",
+    "BIIB"
    ],
    "perdidos": [
     "IBM",
@@ -237,7 +260,7 @@
     "CBOE",
     "CLF"
    ],
-   "ultimo_scan": 1798557401.478707,
+   "ultimo_scan": 1798563421.111692,
    "limitado": 0,
    "errores": 0
   }

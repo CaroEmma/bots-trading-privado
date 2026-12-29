@@ -1,5 +1,5 @@
 {
-  "cash": 589.76,
+  "cash": 522.06,
   "positions": [
     {
       "ticker": "SO",
@@ -22,6 +22,18 @@
           "date": "2026-11-27",
           "shares": 2.0,
           "cost": 669.37
+        }
+      ]
+    },
+    {
+      "ticker": "KMI",
+      "shares": 2.0,
+      "lots": [
+        {
+          "id": "KMI-1",
+          "date": "2026-12-29",
+          "shares": 2.0,
+          "cost": 67.7
         }
       ]
     }

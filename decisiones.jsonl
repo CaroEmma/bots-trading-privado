@@ -2105,3 +2105,4 @@
 {"fecha": "2026-12-29", "hora": "11:45", "simbolo": "S", "accion": "omitir", "motivo": "señal vieja (118 min)"}
 {"fecha": "2026-12-29", "hora": "11:45", "simbolo": "WMT", "accion": "omitir", "motivo": "señal vieja (118 min)"}
 {"fecha": "2026-12-29", "hora": "11:45", "simbolo": "CME", "accion": "omitir", "motivo": "señal vieja (113 min)"}
+{"fecha": "2026-12-29", "hora": "11:51", "simbolo": "KMI", "accion": "comprar", "motivo": "todas las skills en verde", "qty": 2, "fill": 33.85, "stop": 33.74, "target": 34.01, "tm": {"mc_avg_R": 0.144, "p_target": 0.3749, "p_stop": 0.6117, "hist_disparos": 32, "hist_avg_R": 0.278, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 38 % (target first 37.5 % vs stop first 61.2 %)."}}

@@ -1635,6 +1635,32 @@
       "qty": "2",
       "price": 33.94,
       "plain": "SELL 2 CPRT at 33.94"
+    },
+    {
+      "at": "2026-12-29T11:51-05:00",
+      "date": "2026-12-29",
+      "index": 1,
+      "fingerprint": "9aa5907838964aee",
+      "symbol": "KMI",
+      "side": "buy",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 0.22,
+      "stop": 33.74,
+      "plain": "buy 2 KMI (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "58dc1a21-590e-47cc-924b-544c54283473",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-29T11:54:55-05:00",
+      "date": "2026-12-29",
+      "status": "filled",
+      "symbol": "KMI",
+      "side": "buy",
+      "qty": "2",
+      "price": 33.85,
+      "plain": "BUY 2 KMI at 33.85"
     }
   ]
 }
