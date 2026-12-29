@@ -205,7 +205,9 @@
     "MPWR",
     "BKR",
     "GRMN",
-    "WM"
+    "WM",
+    "ABBV",
+    "HUM"
    ],
    "perdidos": [
     "IBM",
@@ -280,7 +282,7 @@
     "ALL",
     "RSG"
    ],
-   "ultimo_scan": 1798568855.260915,
+   "ultimo_scan": 1798569549.603515,
    "limitado": 0,
    "errores": 0
   }
