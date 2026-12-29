@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "ABT",
+  "symbol": "CPRT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-29",
   "status": "triggered",
-  "time": "10:00 AM",
-  "bar_start": "09:55",
-  "bar_index": 5,
-  "price": 107.28,
-  "level": 107.27,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 34.04,
+  "level": 34.03,
   "interval": "5m",
   "opening_range": {
-    "high": 107.27,
-    "low": 106.85,
+    "high": 34.03,
+    "low": 33.85,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-29T15:05:13Z",
-  "reason": "the 9:55 bar closed above the range high"
+  "checked_at": "2026-12-29T15:15:24Z",
+  "reason": "the 10:05 bar closed above the range high"
 }

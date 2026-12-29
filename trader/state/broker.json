@@ -1599,6 +1599,32 @@
       "qty": "1",
       "price": 49.83,
       "plain": "SELL 1 CSX at 49.83"
+    },
+    {
+      "at": "2026-12-29T10:11-05:00",
+      "date": "2026-12-29",
+      "index": 1,
+      "fingerprint": "9167b01c35eaf9f0",
+      "symbol": "CPRT",
+      "side": "buy",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 0.2,
+      "stop": 33.94,
+      "plain": "buy 2 CPRT (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "156a65ec-300b-43f6-92c6-0ac64240c7d1",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-29T10:15:27-05:00",
+      "date": "2026-12-29",
+      "status": "filled",
+      "symbol": "CPRT",
+      "side": "buy",
+      "qty": "2",
+      "price": 33.99,
+      "plain": "BUY 2 CPRT at 33.99"
     }
   ]
 }
