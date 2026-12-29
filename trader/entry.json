@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CAH",
+  "symbol": "DE",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-29",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 280.36,
-  "level": 280.22,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 639.74,
+  "level": 639.42,
   "interval": "5m",
   "opening_range": {
-    "high": 280.22,
-    "low": 278.67,
+    "high": 639.42,
+    "low": 631.8,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-29T16:26:25Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-29T16:38:04Z",
+  "reason": "the 9:55 bar closed above the range high"
 }

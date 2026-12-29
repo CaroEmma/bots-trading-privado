@@ -55,12 +55,18 @@
    "U": "omitida: señal vieja (30 min)",
    "COST": "omitida: señal vieja (16 min)",
    "CRWD": "omitida: señal vieja (16 min)",
-   "CAH": "omitida: señal vieja (96 min)"
+   "CAH": "omitida: señal vieja (96 min)",
+   "CMG": "omitida: señal vieja (102 min)",
+   "HD": "omitida: señal vieja (102 min)",
+   "MCD": "omitida: señal vieja (102 min)",
+   "TEVA": "omitida: timemachine: R promedio simulado -0.147 no es > 0",
+   "LNG": "omitida: señal vieja (103 min)",
+   "DE": "omitida: señal vieja (98 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798561348.544359,
+  "ultimo_scan": 1798562061.359009,
   "sombra": {
    "vistos": [
     "AON",
@@ -159,7 +165,8 @@
     "LSCC",
     "ZS",
     "NET",
-    "NVO"
+    "NVO",
+    "TEVA"
    ],
    "perdidos": [
     "IBM",
@@ -217,7 +224,8 @@
     "PWR",
     "GWW",
     "QLYS",
-    "VMC"
+    "VMC",
+    "GEN"
    ],
    "ultimo_scan": 1798557401.478707,
    "limitado": 0,

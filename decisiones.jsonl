@@ -2093,3 +2093,9 @@
 {"fecha": "2026-12-29", "hora": "11:22", "simbolo": "COST", "accion": "omitir", "motivo": "señal vieja (16 min)"}
 {"fecha": "2026-12-29", "hora": "11:22", "simbolo": "CRWD", "accion": "omitir", "motivo": "señal vieja (16 min)"}
 {"fecha": "2026-12-29", "hora": "11:22", "simbolo": "CAH", "accion": "omitir", "motivo": "señal vieja (96 min)"}
+{"fecha": "2026-12-29", "hora": "11:28", "simbolo": "CMG", "accion": "omitir", "motivo": "señal vieja (102 min)"}
+{"fecha": "2026-12-29", "hora": "11:28", "simbolo": "HD", "accion": "omitir", "motivo": "señal vieja (102 min)"}
+{"fecha": "2026-12-29", "hora": "11:28", "simbolo": "MCD", "accion": "omitir", "motivo": "señal vieja (102 min)"}
+{"fecha": "2026-12-29", "hora": "11:34", "simbolo": "TEVA", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.147 no es > 0", "tm": {"mc_avg_R": -0.147, "p_target": 0.2843, "p_stop": 0.7157, "hist_disparos": 44, "hist_avg_R": -0.296, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 28.4 % vs stop first 71.6 %)."}}
+{"fecha": "2026-12-29", "hora": "11:34", "simbolo": "LNG", "accion": "omitir", "motivo": "señal vieja (103 min)"}
+{"fecha": "2026-12-29", "hora": "11:34", "simbolo": "DE", "accion": "omitir", "motivo": "señal vieja (98 min)"}
