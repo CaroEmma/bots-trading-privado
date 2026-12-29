@@ -74,12 +74,18 @@
    "ADSK": "omitida: señal vieja (144 min)",
    "DHR": "omitida: señal vieja (124 min)",
    "ABBV": "omitida: señal vieja (59 min)",
-   "WM": "omitida: señal vieja (44 min)"
+   "WM": "omitida: señal vieja (44 min)",
+   "ALL": "omitida: señal vieja (279 min)",
+   "FDX": "omitida: señal vieja (269 min)",
+   "RSG": "omitida: señal vieja (94 min)",
+   "CRL": "omitida: señal vieja (289 min)",
+   "MDLZ": "omitida: señal vieja (144 min)",
+   "MPWR": "omitida: señal vieja (134 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798572363.354514,
+  "ultimo_scan": 1798572985.995184,
   "sombra": {
    "vistos": [
     "AON",

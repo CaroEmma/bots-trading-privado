@@ -2112,3 +2112,9 @@
 {"fecha": "2026-12-29", "hora": "14:26", "simbolo": "DHR", "accion": "omitir", "motivo": "señal vieja (124 min)"}
 {"fecha": "2026-12-29", "hora": "14:26", "simbolo": "ABBV", "accion": "omitir", "motivo": "señal vieja (59 min)"}
 {"fecha": "2026-12-29", "hora": "14:26", "simbolo": "WM", "accion": "omitir", "motivo": "señal vieja (44 min)"}
+{"fecha": "2026-12-29", "hora": "14:31", "simbolo": "ALL", "accion": "omitir", "motivo": "señal vieja (279 min)"}
+{"fecha": "2026-12-29", "hora": "14:31", "simbolo": "FDX", "accion": "omitir", "motivo": "señal vieja (269 min)"}
+{"fecha": "2026-12-29", "hora": "14:31", "simbolo": "RSG", "accion": "omitir", "motivo": "señal vieja (94 min)"}
+{"fecha": "2026-12-29", "hora": "14:36", "simbolo": "CRL", "accion": "omitir", "motivo": "señal vieja (289 min)"}
+{"fecha": "2026-12-29", "hora": "14:36", "simbolo": "MDLZ", "accion": "omitir", "motivo": "señal vieja (144 min)"}
+{"fecha": "2026-12-29", "hora": "14:36", "simbolo": "MPWR", "accion": "omitir", "motivo": "señal vieja (134 min)"}

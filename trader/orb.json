@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-29T19:26:03Z",
+  "created_at": "2026-12-29T19:36:26Z",
   "mode": "orb",
-  "as_of": "2026-12-29 14:26 ET",
+  "as_of": "2026-12-29 14:36 ET",
   "universe": 5895,
-  "scanned": 677,
+  "scanned": 667,
   "failed": 2,
-  "unconfirmed": 246,
+  "unconfirmed": 245,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -992,6 +992,19 @@
       "pct_over": 0.07
     },
     {
+      "symbol": "CCJ",
+      "setups": [
+        "orb"
+      ],
+      "price": 67.61,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 67.56,
+      "or_low": 66.8,
+      "pct_over": 0.07
+    },
+    {
       "symbol": "CMI",
       "setups": [
         "orb"
@@ -1226,19 +1239,6 @@
       "pct_over": 0.01
     },
     {
-      "symbol": "GEV",
-      "setups": [
-        "orb"
-      ],
-      "price": 816.4,
-      "at": "10:35 AM",
-      "bar_start": "10:30",
-      "bar_index": 12,
-      "or_high": 815.78,
-      "or_low": 812.02,
-      "pct_over": 0.08
-    },
-    {
       "symbol": "MRNA",
       "setups": [
         "orb"
@@ -1276,6 +1276,19 @@
       "or_high": 239.33,
       "or_low": 233.2,
       "pct_over": 0.35
+    },
+    {
+      "symbol": "QLYS",
+      "setups": [
+        "orb"
+      ],
+      "price": 246.2,
+      "at": "10:40 AM",
+      "bar_start": "10:35",
+      "bar_index": 13,
+      "or_high": 245.82,
+      "or_low": 242.5,
+      "pct_over": 0.15
     },
     {
       "symbol": "A",
@@ -1497,32 +1510,6 @@
       "or_high": 451.47,
       "or_low": 447.72,
       "pct_over": 0.1
-    },
-    {
-      "symbol": "GILD",
-      "setups": [
-        "orb"
-      ],
-      "price": 165.92,
-      "at": "11:50 AM",
-      "bar_start": "11:45",
-      "bar_index": 27,
-      "or_high": 165.85,
-      "or_low": 164.97,
-      "pct_over": 0.04
-    },
-    {
-      "symbol": "KMI",
-      "setups": [
-        "orb"
-      ],
-      "price": 33.83,
-      "at": "11:50 AM",
-      "bar_start": "11:45",
-      "bar_index": 27,
-      "or_high": 33.83,
-      "or_low": 33.65,
-      "pct_over": 0.01
     },
     {
       "symbol": "ADSK",

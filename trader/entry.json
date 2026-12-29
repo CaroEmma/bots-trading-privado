@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "WM",
+  "symbol": "MPWR",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-29",
   "status": "triggered",
-  "time": "1:45 PM",
-  "bar_start": "13:40",
-  "bar_index": 50,
-  "price": 243.21,
-  "level": 243.17,
+  "time": "12:25 PM",
+  "bar_start": "12:20",
+  "bar_index": 34,
+  "price": 1435.5,
+  "level": 1434.99,
   "interval": "5m",
   "opening_range": {
-    "high": 243.17,
-    "low": 241.46,
+    "high": 1434.99,
+    "low": 1416.17,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-29T19:29:13Z",
-  "reason": "the 13:40 bar closed above the range high"
+  "checked_at": "2026-12-29T19:39:37Z",
+  "reason": "the 12:20 bar closed above the range high"
 }
