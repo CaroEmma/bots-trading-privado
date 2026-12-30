@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "GWRE",
+  "symbol": "ADM",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-30",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 130.8,
-  "level": 130.69,
+  "time": "10:15 AM",
+  "bar_start": "10:10",
+  "bar_index": 8,
+  "price": 62.52,
+  "level": 62.46,
   "interval": "5m",
   "opening_range": {
-    "high": 130.69,
-    "low": 129.41,
+    "high": 62.46,
+    "low": 62.18,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-30T19:54:10Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-30T20:05:00Z",
+  "reason": "the 10:10 bar closed above the range high"
 }

@@ -52,12 +52,18 @@
    "CVLT": "omitida: señal vieja (293 min)",
    "AER": "omitida: señal vieja (304 min)",
    "KGS": "omitida: señal vieja (299 min)",
-   "GWRE": "omitida: señal vieja (299 min)"
+   "GWRE": "omitida: señal vieja (299 min)",
+   "BAH": "omitida: señal vieja (309 min)",
+   "TECK": "omitida: señal vieja (309 min)",
+   "ADSK": "omitida: señal vieja (304 min)",
+   "ALM": "omitida: señal vieja (309 min)",
+   "FTNT": "omitida: señal vieja (309 min)",
+   "ADM": "omitida: señal vieja (290 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798660188.099418,
+  "ultimo_scan": 1798660835.206543,
   "sombra": {
    "vistos": [
     "RGA",
@@ -220,7 +226,11 @@
     "ECO",
     "AER",
     "KGS",
-    "MUSA"
+    "MUSA",
+    "SU",
+    "FDS",
+    "EXTR",
+    "LDOS"
    ],
    "ultimo_scan": 1798656681.772538,
    "limitado": 0,

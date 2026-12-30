@@ -2195,3 +2195,9 @@
 {"fecha": "2026-12-30", "hora": "14:49", "simbolo": "AER", "accion": "omitir", "motivo": "señal vieja (304 min)"}
 {"fecha": "2026-12-30", "hora": "14:49", "simbolo": "KGS", "accion": "omitir", "motivo": "señal vieja (299 min)"}
 {"fecha": "2026-12-30", "hora": "14:49", "simbolo": "GWRE", "accion": "omitir", "motivo": "señal vieja (299 min)"}
+{"fecha": "2026-12-30", "hora": "14:55", "simbolo": "BAH", "accion": "omitir", "motivo": "señal vieja (309 min)"}
+{"fecha": "2026-12-30", "hora": "14:55", "simbolo": "TECK", "accion": "omitir", "motivo": "señal vieja (309 min)"}
+{"fecha": "2026-12-30", "hora": "14:55", "simbolo": "ADSK", "accion": "omitir", "motivo": "señal vieja (304 min)"}
+{"fecha": "2026-12-30", "hora": "15:00", "simbolo": "ALM", "accion": "omitir", "motivo": "señal vieja (309 min)"}
+{"fecha": "2026-12-30", "hora": "15:00", "simbolo": "FTNT", "accion": "omitir", "motivo": "señal vieja (309 min)"}
+{"fecha": "2026-12-30", "hora": "15:00", "simbolo": "ADM", "accion": "omitir", "motivo": "señal vieja (290 min)"}
