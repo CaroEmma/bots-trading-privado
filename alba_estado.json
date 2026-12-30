@@ -186,9 +186,11 @@
     "CRS",
     "MTN",
     "WWD",
-    "TSCO"
+    "TSCO",
+    "TSN",
+    "NVT"
    ],
-   "ultimo_scan": 1798653160.034975,
+   "ultimo_scan": 1798653796.398372,
    "limitado": 0,
    "errores": 0
   }
