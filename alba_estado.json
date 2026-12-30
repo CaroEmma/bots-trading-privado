@@ -125,7 +125,9 @@
     "AMZN",
     "CHKP",
     "NTSK",
-    "DAL"
+    "DAL",
+    "BTI",
+    "FRO"
    ],
    "perdidos": [
     "PWR",
@@ -179,7 +181,7 @@
     "TRP",
     "TOST"
    ],
-   "ultimo_scan": 1798648056.99583,
+   "ultimo_scan": 1798648691.861411,
    "limitado": 0,
    "errores": 0
   }
