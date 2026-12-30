@@ -122,7 +122,8 @@
     "SBUX",
     "APP",
     "XYZ",
-    "AMZN"
+    "AMZN",
+    "CHKP"
    ],
    "perdidos": [
     "PWR",
@@ -174,7 +175,7 @@
     "ARQQ",
     "DFLI"
    ],
-   "ultimo_scan": 1798645513.038415,
+   "ultimo_scan": 1798646149.951715,
    "limitado": 0,
    "errores": 0
   }
