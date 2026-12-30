@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-30T17:31:29Z",
+  "created_at": "2026-12-30T17:42:05Z",
   "mode": "orb",
-  "as_of": "2026-12-30 12:31 ET",
+  "as_of": "2026-12-30 12:42 ET",
   "universe": 5894,
-  "scanned": 1007,
+  "scanned": 958,
   "failed": 2,
-  "unconfirmed": 251,
+  "unconfirmed": 227,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -329,19 +329,6 @@
       "pct_over": 0.05
     },
     {
-      "symbol": "NET",
-      "setups": [
-        "orb"
-      ],
-      "price": 419.92,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 419.61,
-      "or_low": 406.3,
-      "pct_over": 0.07
-    },
-    {
       "symbol": "NOC",
       "setups": [
         "orb"
@@ -407,6 +394,19 @@
       "pct_over": 0.02
     },
     {
+      "symbol": "QNT",
+      "setups": [
+        "orb"
+      ],
+      "price": 61.01,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 59.94,
+      "or_low": 58.0,
+      "pct_over": 1.78
+    },
+    {
       "symbol": "RDW",
       "setups": [
         "orb"
@@ -418,19 +418,6 @@
       "or_high": 6.14,
       "or_low": 6.0,
       "pct_over": 0.65
-    },
-    {
-      "symbol": "RKLB",
-      "setups": [
-        "orb"
-      ],
-      "price": 54.13,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 53.9,
-      "or_low": 52.82,
-      "pct_over": 0.43
     },
     {
       "symbol": "S",
@@ -1016,6 +1003,19 @@
       "or_high": 179.41,
       "or_low": 177.16,
       "pct_over": 0.07
+    },
+    {
+      "symbol": "COP",
+      "setups": [
+        "orb"
+      ],
+      "price": 139.4,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 8,
+      "or_high": 139.35,
+      "or_low": 138.17,
+      "pct_over": 0.03
     },
     {
       "symbol": "ENB",
