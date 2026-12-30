@@ -64,12 +64,18 @@
    "NOC": "omitida: señal vieja (320 min)",
    "TYL": "omitida: señal vieja (320 min)",
    "FDS": "omitida: señal vieja (290 min)",
-   "LMT": "omitida: señal vieja (325 min)"
+   "LMT": "omitida: señal vieja (325 min)",
+   "MPC": "omitida: señal vieja (286 min)",
+   "HII": "omitida: señal vieja (331 min)",
+   "HWM": "omitida: señal vieja (331 min)",
+   "S": "omitida: señal vieja (336 min)",
+   "GD": "omitida: señal vieja (326 min)",
+   "ALAB": "omitida: señal vieja (336 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798661486.037219,
+  "ultimo_scan": 1798662145.767516,
   "sombra": {
    "vistos": [
     "RGA",
@@ -155,7 +161,9 @@
     "BTI",
     "FRO",
     "OKTA",
-    "DRI"
+    "DRI",
+    "SFM",
+    "RCL"
    ],
    "perdidos": [
     "PWR",
