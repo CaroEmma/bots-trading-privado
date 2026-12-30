@@ -70,12 +70,15 @@
    "HWM": "omitida: señal vieja (331 min)",
    "S": "omitida: señal vieja (336 min)",
    "GD": "omitida: señal vieja (326 min)",
-   "ALAB": "omitida: señal vieja (336 min)"
+   "ALAB": "omitida: señal vieja (336 min)",
+   "QSR": "omitida: señal vieja (312 min)",
+   "SFM": "omitida: señal vieja (17 min)",
+   "ATI": "omitida: señal vieja (342 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798662145.767516,
+  "ultimo_scan": 1798662471.151064,
   "sombra": {
    "vistos": [
     "RGA",
@@ -247,7 +250,8 @@
     "LDOS",
     "TYL",
     "HII",
-    "PL"
+    "PL",
+    "QSR"
    ],
    "ultimo_scan": 1798656681.772538,
    "limitado": 0,
