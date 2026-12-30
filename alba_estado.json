@@ -101,7 +101,25 @@
     "SHOP",
     "BA",
     "CLF",
-    "LUV"
+    "LUV",
+    "TXRH",
+    "COP",
+    "VZ",
+    "LNG",
+    "ZTS",
+    "DVN",
+    "TENB",
+    "ENB",
+    "MPC",
+    "ACN",
+    "BP",
+    "MAR",
+    "SHEL",
+    "NTRA",
+    "XOM",
+    "NCLH",
+    "YOU",
+    "SBUX"
    ],
    "perdidos": [
     "PWR",
@@ -152,7 +170,7 @@
     "ESTC",
     "ARQQ"
    ],
-   "ultimo_scan": 0,
+   "ultimo_scan": 1798644225.246917,
    "limitado": 0,
    "errores": 0
   }
