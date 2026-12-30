@@ -123,7 +123,9 @@
     "APP",
     "XYZ",
     "AMZN",
-    "CHKP"
+    "CHKP",
+    "NTSK",
+    "DAL"
    ],
    "perdidos": [
     "PWR",
@@ -173,9 +175,10 @@
     "QNT",
     "ESTC",
     "ARQQ",
-    "DFLI"
+    "DFLI",
+    "TRP"
    ],
-   "ultimo_scan": 1798646149.951715,
+   "ultimo_scan": 1798646784.951859,
    "limitado": 0,
    "errores": 0
   }
