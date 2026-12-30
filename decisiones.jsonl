@@ -2201,3 +2201,9 @@
 {"fecha": "2026-12-30", "hora": "15:00", "simbolo": "ALM", "accion": "omitir", "motivo": "señal vieja (309 min)"}
 {"fecha": "2026-12-30", "hora": "15:00", "simbolo": "FTNT", "accion": "omitir", "motivo": "señal vieja (309 min)"}
 {"fecha": "2026-12-30", "hora": "15:00", "simbolo": "ADM", "accion": "omitir", "motivo": "señal vieja (290 min)"}
+{"fecha": "2026-12-30", "hora": "15:06", "simbolo": "SU", "accion": "omitir", "motivo": "señal vieja (290 min)"}
+{"fecha": "2026-12-30", "hora": "15:06", "simbolo": "YOU", "accion": "omitir", "motivo": "señal vieja (290 min)"}
+{"fecha": "2026-12-30", "hora": "15:06", "simbolo": "NOC", "accion": "omitir", "motivo": "señal vieja (320 min)"}
+{"fecha": "2026-12-30", "hora": "15:11", "simbolo": "TYL", "accion": "omitir", "motivo": "señal vieja (320 min)"}
+{"fecha": "2026-12-30", "hora": "15:11", "simbolo": "FDS", "accion": "omitir", "motivo": "señal vieja (290 min)"}
+{"fecha": "2026-12-30", "hora": "15:11", "simbolo": "LMT", "accion": "omitir", "motivo": "señal vieja (325 min)"}

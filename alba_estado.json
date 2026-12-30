@@ -58,12 +58,18 @@
    "ADSK": "omitida: señal vieja (304 min)",
    "ALM": "omitida: señal vieja (309 min)",
    "FTNT": "omitida: señal vieja (309 min)",
-   "ADM": "omitida: señal vieja (290 min)"
+   "ADM": "omitida: señal vieja (290 min)",
+   "SU": "omitida: señal vieja (290 min)",
+   "YOU": "omitida: señal vieja (290 min)",
+   "NOC": "omitida: señal vieja (320 min)",
+   "TYL": "omitida: señal vieja (320 min)",
+   "FDS": "omitida: señal vieja (290 min)",
+   "LMT": "omitida: señal vieja (325 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798660835.206543,
+  "ultimo_scan": 1798661486.037219,
   "sombra": {
    "vistos": [
     "RGA",
@@ -230,7 +236,10 @@
     "SU",
     "FDS",
     "EXTR",
-    "LDOS"
+    "LDOS",
+    "TYL",
+    "HII",
+    "PL"
    ],
    "ultimo_scan": 1798656681.772538,
    "limitado": 0,
