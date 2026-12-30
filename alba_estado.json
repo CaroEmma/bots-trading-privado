@@ -191,9 +191,12 @@
     "NVT",
     "LHX",
     "TECK",
-    "ADM"
+    "ADM",
+    "FIG",
+    "APPN",
+    "PURR"
    ],
-   "ultimo_scan": 1798654434.859103,
+   "ultimo_scan": 1798655085.997421,
    "limitado": 0,
    "errores": 0
   }
