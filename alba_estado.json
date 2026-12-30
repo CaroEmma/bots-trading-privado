@@ -34,12 +34,18 @@
    "SITM": "omitida: señal vieja (266 min)",
    "VRSN": "omitida: señal vieja (271 min)",
    "ADBE": "omitida: señal vieja (266 min)",
-   "VZ": "omitida: señal vieja (246 min)"
+   "VZ": "omitida: señal vieja (246 min)",
+   "BTI": "omitida: señal vieja (177 min)",
+   "VEEV": "omitida: señal vieja (272 min)",
+   "NTRA": "omitida: señal vieja (247 min)",
+   "APP": "omitida: señal vieja (247 min)",
+   "CHKP": "omitida: señal vieja (222 min)",
+   "CSCO": "omitida: señal vieja (267 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798658248.685493,
+  "ultimo_scan": 1798658892.659409,
   "sombra": {
    "vistos": [
     "RGA",
@@ -195,7 +201,9 @@
     "BN",
     "SNX",
     "HEI",
-    "TKO"
+    "TKO",
+    "GWRE",
+    "ALK"
    ],
    "ultimo_scan": 1798656681.772538,
    "limitado": 0,
