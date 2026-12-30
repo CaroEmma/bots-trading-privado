@@ -127,7 +127,8 @@
     "NTSK",
     "DAL",
     "BTI",
-    "FRO"
+    "FRO",
+    "OKTA"
    ],
    "perdidos": [
     "PWR",
@@ -184,9 +185,10 @@
     "PAYX",
     "CRS",
     "MTN",
-    "WWD"
+    "WWD",
+    "TSCO"
    ],
-   "ultimo_scan": 1798651253.059546,
+   "ultimo_scan": 1798651889.57577,
    "limitado": 0,
    "errores": 0
   }
