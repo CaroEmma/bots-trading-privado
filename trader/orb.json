@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-30T19:06:42Z",
+  "created_at": "2026-12-30T19:17:28Z",
   "mode": "orb",
-  "as_of": "2026-12-30 14:06 ET",
+  "as_of": "2026-12-30 14:17 ET",
   "universe": 5894,
-  "scanned": 746,
+  "scanned": 718,
   "failed": 2,
-  "unconfirmed": 150,
+  "unconfirmed": 140,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -745,6 +745,19 @@
       "pct_over": 0.33
     },
     {
+      "symbol": "MTN",
+      "setups": [
+        "orb"
+      ],
+      "price": 122.65,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 122.21,
+      "or_low": 120.75,
+      "pct_over": 0.36
+    },
+    {
       "symbol": "PANW",
       "setups": [
         "orb"
@@ -927,19 +940,6 @@
       "pct_over": 0.21
     },
     {
-      "symbol": "QBTS",
-      "setups": [
-        "orb"
-      ],
-      "price": 9.12,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 9.1,
-      "or_low": 8.69,
-      "pct_over": 0.22
-    },
-    {
       "symbol": "RGTI",
       "setups": [
         "orb"
@@ -977,19 +977,6 @@
       "or_high": 6.7,
       "or_low": 6.46,
       "pct_over": 0.22
-    },
-    {
-      "symbol": "AVPT",
-      "setups": [
-        "orb"
-      ],
-      "price": 21.0,
-      "at": "10:05 AM",
-      "bar_start": "10:00",
-      "bar_index": 6,
-      "or_high": 20.87,
-      "or_low": 19.98,
-      "pct_over": 0.62
     },
     {
       "symbol": "CSCO",
@@ -1354,6 +1341,19 @@
       "or_high": 263.3,
       "or_low": 247.99,
       "pct_over": 0.07
+    },
+    {
+      "symbol": "DRI",
+      "setups": [
+        "orb"
+      ],
+      "price": 248.33,
+      "at": "2:10 PM",
+      "bar_start": "14:05",
+      "bar_index": 55,
+      "or_high": 248.23,
+      "or_low": 246.87,
+      "pct_over": 0.04
     }
   ]
 }

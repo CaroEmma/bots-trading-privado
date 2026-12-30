@@ -28,12 +28,18 @@
    "BP": "omitida: señal vieja (225 min)",
    "MAR": "omitida: señal vieja (231 min)",
    "TKO": "omitida: señal vieja (171 min)",
-   "LHX": "omitida: señal vieja (261 min)"
+   "LHX": "omitida: señal vieja (261 min)",
+   "DRI": "omitida: budget: No order: one share of DRI costs $248.33, more than your cash limit (cash $589.92 in trader/portfolio.json minus the $500 buffer = $89.92 / 248.33). No order.",
+   "MSI": "omitida: señal vieja (266 min)",
+   "SITM": "omitida: señal vieja (266 min)",
+   "VRSN": "omitida: señal vieja (271 min)",
+   "ADBE": "omitida: señal vieja (266 min)",
+   "VZ": "omitida: señal vieja (246 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798657602.021838,
+  "ultimo_scan": 1798658248.685493,
   "sombra": {
    "vistos": [
     "RGA",
@@ -118,7 +124,8 @@
     "DAL",
     "BTI",
     "FRO",
-    "OKTA"
+    "OKTA",
+    "DRI"
    ],
    "perdidos": [
     "PWR",

@@ -2171,3 +2171,9 @@
 {"fecha": "2026-12-30", "hora": "14:06", "simbolo": "MAR", "accion": "omitir", "motivo": "señal vieja (231 min)"}
 {"fecha": "2026-12-30", "hora": "14:06", "simbolo": "TKO", "accion": "omitir", "motivo": "señal vieja (171 min)"}
 {"fecha": "2026-12-30", "hora": "14:06", "simbolo": "LHX", "accion": "omitir", "motivo": "señal vieja (261 min)"}
+{"fecha": "2026-12-30", "hora": "14:12", "simbolo": "DRI", "accion": "omitir", "motivo": "budget: No order: one share of DRI costs $248.33, more than your cash limit (cash $589.92 in trader/portfolio.json minus the $500 buffer = $89.92 / 248.33). No order.", "tm": {"mc_avg_R": 0.144, "p_target": 0.3002, "p_stop": 0.5395, "hist_disparos": 33, "hist_avg_R": -0.121, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 36 % (target first 30.0 % vs stop first 53.9 %)."}}
+{"fecha": "2026-12-30", "hora": "14:12", "simbolo": "MSI", "accion": "omitir", "motivo": "señal vieja (266 min)"}
+{"fecha": "2026-12-30", "hora": "14:12", "simbolo": "SITM", "accion": "omitir", "motivo": "señal vieja (266 min)"}
+{"fecha": "2026-12-30", "hora": "14:17", "simbolo": "VRSN", "accion": "omitir", "motivo": "señal vieja (271 min)"}
+{"fecha": "2026-12-30", "hora": "14:17", "simbolo": "ADBE", "accion": "omitir", "motivo": "señal vieja (266 min)"}
+{"fecha": "2026-12-30", "hora": "14:17", "simbolo": "VZ", "accion": "omitir", "motivo": "señal vieja (246 min)"}
