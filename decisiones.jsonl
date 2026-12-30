@@ -2162,3 +2162,12 @@
 {"fecha": "2026-12-30", "hora": "10:07", "simbolo": "SNOW", "accion": "omitir", "motivo": "señal vieja (21 min)"}
 {"fecha": "2026-12-30", "hora": "10:12", "simbolo": "APA", "accion": "omitir", "motivo": "señal vieja (12 min)"}
 {"fecha": "2026-12-30", "hora": "10:12", "simbolo": "IBN", "accion": "comprar", "motivo": "todas las skills en verde", "qty": 2, "fill": 36.99, "stop": 36.91, "target": 37.39, "tm": {"mc_avg_R": 0.159, "p_target": 0.2383, "p_stop": 0.4567, "hist_disparos": 34, "hist_avg_R": 0.136, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 23.8 % vs stop first 45.7 %)."}}
+{"fecha": "2026-12-30", "hora": "13:55", "simbolo": "TXRH", "accion": "omitir", "motivo": "señal vieja (225 min)"}
+{"fecha": "2026-12-30", "hora": "13:55", "simbolo": "BN", "accion": "omitir", "motivo": "señal vieja (225 min)"}
+{"fecha": "2026-12-30", "hora": "13:55", "simbolo": "COP", "accion": "omitir", "motivo": "señal vieja (225 min)"}
+{"fecha": "2026-12-30", "hora": "14:01", "simbolo": "ENB", "accion": "omitir", "motivo": "señal vieja (230 min)"}
+{"fecha": "2026-12-30", "hora": "14:01", "simbolo": "ACN", "accion": "omitir", "motivo": "señal vieja (225 min)"}
+{"fecha": "2026-12-30", "hora": "14:01", "simbolo": "BP", "accion": "omitir", "motivo": "señal vieja (225 min)"}
+{"fecha": "2026-12-30", "hora": "14:06", "simbolo": "MAR", "accion": "omitir", "motivo": "señal vieja (231 min)"}
+{"fecha": "2026-12-30", "hora": "14:06", "simbolo": "TKO", "accion": "omitir", "motivo": "señal vieja (171 min)"}
+{"fecha": "2026-12-30", "hora": "14:06", "simbolo": "LHX", "accion": "omitir", "motivo": "señal vieja (261 min)"}

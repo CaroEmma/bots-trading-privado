@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "IBN": {
-   "orden_id": "e4fae6f2-e926-45d3-ae54-c18b4708e700",
-   "qty": 2,
-   "entrada": 36.99,
-   "stop": 36.91,
-   "target": 37.39,
-   "fecha": "2026-12-30",
-   "hora": "10:12",
-   "max_loss": 0.32,
-   "tm": {
-    "mc_avg_R": 0.159,
-    "p_target": 0.2383,
-    "p_stop": 0.4567,
-    "hist_disparos": 34,
-    "hist_avg_R": 0.136,
-    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 23.8 % vs stop first 45.7 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-30",
   "entradas": 1,
-  "pnl": 0.0,
-  "r": 0.0,
+  "pnl": -0.1600000000000108,
+  "r": -1.0,
   "evaluados": {
    "RGA": "omitida: timemachine sin resultado",
    "TDG": "omitida: budget: No order: one share of TDG costs $1,304.18, more than your cash limit (cash $590.08 in trader/portfolio.json minus the $500 buffer = $90.08 / 1304.18). No order",
@@ -38,12 +19,21 @@
    "MOD": "omitida: señal vieja (21 min)",
    "SNOW": "omitida: señal vieja (21 min)",
    "APA": "omitida: señal vieja (12 min)",
-   "IBN": "COMPRADA"
+   "IBN": "COMPRADA",
+   "TXRH": "omitida: señal vieja (225 min)",
+   "BN": "omitida: señal vieja (225 min)",
+   "COP": "omitida: señal vieja (225 min)",
+   "ENB": "omitida: señal vieja (230 min)",
+   "ACN": "omitida: señal vieja (225 min)",
+   "BP": "omitida: señal vieja (225 min)",
+   "MAR": "omitida: señal vieja (231 min)",
+   "TKO": "omitida: señal vieja (171 min)",
+   "LHX": "omitida: señal vieja (261 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798643571.001915,
+  "ultimo_scan": 1798657602.021838,
   "sombra": {
    "vistos": [
     "RGA",

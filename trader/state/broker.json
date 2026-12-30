@@ -1697,6 +1697,16 @@
       "qty": "2",
       "price": 36.99,
       "plain": "BUY 2 IBN at 36.99"
+    },
+    {
+      "at": "2026-12-30T13:55:59-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "IBN",
+      "side": "sell",
+      "qty": "2",
+      "price": 36.91,
+      "plain": "SELL 2 IBN at 36.91"
     }
   ]
 }
