@@ -119,7 +119,10 @@
     "XOM",
     "NCLH",
     "YOU",
-    "SBUX"
+    "SBUX",
+    "APP",
+    "XYZ",
+    "AMZN"
    ],
    "perdidos": [
     "PWR",
@@ -170,7 +173,7 @@
     "ESTC",
     "ARQQ"
    ],
-   "ultimo_scan": 1798644225.246917,
+   "ultimo_scan": 1798644879.00015,
    "limitado": 0,
    "errores": 0
   }
