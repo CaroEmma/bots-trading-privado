@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30T14:54:35Z",
+  "as_of": "2026-12-30T15:00:16Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -138,7 +138,8 @@
     "FTNT": 207.34,
     "CI": 265.48,
     "KMI": 33.845,
-    "SYNA": 116.92
+    "SYNA": 116.92,
+    "ZM": 89.385
   },
   "detail": {
     "SPCX": {
@@ -956,6 +957,12 @@
       "time": "2026-12-30T14:50:25Z",
       "source": "yahoo",
       "fetched": "2026-12-30T14:54:35Z"
+    },
+    "ZM": {
+      "prev_close": 88.12,
+      "time": "2026-12-30T15:00:14Z",
+      "source": "yahoo",
+      "fetched": "2026-12-30T15:00:16Z"
     }
   }
 }
