@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CSCO",
+  "symbol": "NBIS",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-30",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 138.39,
-  "level": 138.3,
+  "time": "10:00 AM",
+  "bar_start": "09:55",
+  "bar_index": 5,
+  "price": 92.17,
+  "level": 92.1,
   "interval": "5m",
   "opening_range": {
-    "high": 138.3,
-    "low": 136.22,
+    "high": 92.1,
+    "low": 89.33,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-30T19:32:33Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-30T19:43:20Z",
+  "reason": "the 9:55 bar closed above the range high"
 }

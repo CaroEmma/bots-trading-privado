@@ -40,12 +40,18 @@
    "NTRA": "omitida: señal vieja (247 min)",
    "APP": "omitida: señal vieja (247 min)",
    "CHKP": "omitida: señal vieja (222 min)",
-   "CSCO": "omitida: señal vieja (267 min)"
+   "CSCO": "omitida: señal vieja (267 min)",
+   "SHOP": "omitida: señal vieja (267 min)",
+   "XOM": "omitida: señal vieja (257 min)",
+   "NTSK": "omitida: señal vieja (217 min)",
+   "ECO": "omitida: señal vieja (233 min)",
+   "OKTA": "omitida: señal vieja (138 min)",
+   "NBIS": "omitida: señal vieja (283 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798658892.659409,
+  "ultimo_scan": 1798659538.731371,
   "sombra": {
    "vistos": [
     "RGA",
@@ -203,7 +209,9 @@
     "HEI",
     "TKO",
     "GWRE",
-    "ALK"
+    "ALK",
+    "BSP",
+    "ECO"
    ],
    "ultimo_scan": 1798656681.772538,
    "limitado": 0,
