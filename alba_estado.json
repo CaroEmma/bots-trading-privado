@@ -1,8 +1,27 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "IBN": {
+   "orden_id": "e4fae6f2-e926-45d3-ae54-c18b4708e700",
+   "qty": 2,
+   "entrada": 36.99,
+   "stop": 36.91,
+   "target": 37.39,
+   "fecha": "2026-12-30",
+   "hora": "10:12",
+   "max_loss": 0.32,
+   "tm": {
+    "mc_avg_R": 0.159,
+    "p_target": 0.2383,
+    "p_stop": 0.4567,
+    "hist_disparos": 34,
+    "hist_avg_R": 0.136,
+    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 23.8 % vs stop first 45.7 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-30",
-  "entradas": 0,
+  "entradas": 1,
   "pnl": 0.0,
   "r": 0.0,
   "evaluados": {
@@ -14,12 +33,17 @@
    "ANET": "omitida: timemachine: R promedio simulado -0.133 no es > 0",
    "DOCU": "omitida: timemachine: R promedio simulado -0.076 no es > 0",
    "BWIN": "omitida: señal vieja (16 min)",
-   "PWR": "omitida: señal vieja (16 min)"
+   "PWR": "omitida: señal vieja (16 min)",
+   "JCI": "omitida: señal vieja (21 min)",
+   "MOD": "omitida: señal vieja (21 min)",
+   "SNOW": "omitida: señal vieja (21 min)",
+   "APA": "omitida: señal vieja (12 min)",
+   "IBN": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798642900.475837,
+  "ultimo_scan": 1798643571.001915,
   "sombra": {
    "vistos": [
     "RGA",
@@ -66,7 +90,18 @@
     "RPD",
     "RGTI",
     "IBM",
-    "MSFT"
+    "MSFT",
+    "APA",
+    "CSCO",
+    "CMG",
+    "LULU",
+    "CRDO",
+    "AVPT",
+    "IBN",
+    "SHOP",
+    "BA",
+    "CLF",
+    "LUV"
    ],
    "perdidos": [
     "PWR",
@@ -85,7 +120,37 @@
     "WOLF",
     "AKAM",
     "CACI",
-    "ORCL"
+    "ORCL",
+    "KYMR",
+    "ZS",
+    "BE",
+    "NTAP",
+    "CLS",
+    "DELL",
+    "TWLO",
+    "CRM",
+    "RKLB",
+    "CRWD",
+    "STX",
+    "RBRK",
+    "FSLY",
+    "GTLB",
+    "DT",
+    "NOW",
+    "BB",
+    "WDAY",
+    "RDW",
+    "KTOS",
+    "LUNR",
+    "SNAP",
+    "ONDS",
+    "GEN",
+    "AVAV",
+    "DDOG",
+    "HXL",
+    "QNT",
+    "ESTC",
+    "ARQQ"
    ],
    "ultimo_scan": 0,
    "limitado": 0,

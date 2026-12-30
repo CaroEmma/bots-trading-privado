@@ -2157,3 +2157,8 @@
 {"fecha": "2026-12-30", "hora": "10:01", "simbolo": "DOCU", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.076 no es > 0", "tm": {"mc_avg_R": -0.076, "p_target": 0.1841, "p_stop": 0.5643, "hist_disparos": 36, "hist_avg_R": -0.059, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 25 % (target first 18.4 % vs stop first 56.4 %)."}}
 {"fecha": "2026-12-30", "hora": "10:01", "simbolo": "BWIN", "accion": "omitir", "motivo": "señal vieja (16 min)"}
 {"fecha": "2026-12-30", "hora": "10:01", "simbolo": "PWR", "accion": "omitir", "motivo": "señal vieja (16 min)"}
+{"fecha": "2026-12-30", "hora": "10:07", "simbolo": "JCI", "accion": "omitir", "motivo": "señal vieja (21 min)"}
+{"fecha": "2026-12-30", "hora": "10:07", "simbolo": "MOD", "accion": "omitir", "motivo": "señal vieja (21 min)"}
+{"fecha": "2026-12-30", "hora": "10:07", "simbolo": "SNOW", "accion": "omitir", "motivo": "señal vieja (21 min)"}
+{"fecha": "2026-12-30", "hora": "10:12", "simbolo": "APA", "accion": "omitir", "motivo": "señal vieja (12 min)"}
+{"fecha": "2026-12-30", "hora": "10:12", "simbolo": "IBN", "accion": "comprar", "motivo": "todas las skills en verde", "qty": 2, "fill": 36.99, "stop": 36.91, "target": 37.39, "tm": {"mc_avg_R": 0.159, "p_target": 0.2383, "p_stop": 0.4567, "hist_disparos": 34, "hist_avg_R": 0.136, "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 34 % (target first 23.8 % vs stop first 45.7 %)."}}

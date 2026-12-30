@@ -1671,6 +1671,32 @@
       "qty": "2",
       "price": 34.01,
       "plain": "SELL 2 KMI at 34.01"
+    },
+    {
+      "at": "2026-12-30T10:12-05:00",
+      "date": "2026-12-30",
+      "index": 1,
+      "fingerprint": "58fa4906a36c2cf6",
+      "symbol": "IBN",
+      "side": "buy",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 0.32,
+      "stop": 36.91,
+      "plain": "buy 2 IBN (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "e4fae6f2-e926-45d3-ae54-c18b4708e700",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-30T10:17:10-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "IBN",
+      "side": "buy",
+      "qty": "2",
+      "price": 36.99,
+      "plain": "BUY 2 IBN at 36.99"
     }
   ]
 }
