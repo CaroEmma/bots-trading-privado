@@ -181,9 +181,12 @@
     "TRP",
     "TOST",
     "ATI",
-    "PAYX"
+    "PAYX",
+    "CRS",
+    "MTN",
+    "WWD"
    ],
-   "ultimo_scan": 1798650616.930586,
+   "ultimo_scan": 1798651253.059546,
    "limitado": 0,
    "errores": 0
   }
