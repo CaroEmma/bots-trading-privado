@@ -1171,3 +1171,8 @@
 2026-12-30 11:30:17 UTC | ETH/USD: hay posicion NO gestionada por el bot; no la toco
 2026-12-30 11:30:17 UTC | ETH/USD: vela 2026-12-30 04:00 UTC evaluada | close=1573.31 | entrada>1624.01 | salida<1396.00 | sin posicion
 2026-12-30 11:44:41 UTC | Conectado a Alpaca PAPER | cuenta ACTIVE | equity=100008 USD
+2026-12-30 18:58:24 UTC | Conectado a Alpaca PAPER | cuenta ACTIVE | equity=99990.46 USD
+2026-12-30 18:58:25 UTC | BTC/USD: vela 2026-12-30 12:00 UTC evaluada | close=48838.87 | entrada>50662.04 | salida<44440.16 | sin posicion
+2026-12-30 18:58:27 UTC | ETH/USD: hay posicion NO gestionada por el bot; no la toco
+2026-12-30 18:58:27 UTC | ETH/USD: hay posicion NO gestionada por el bot; no la toco
+2026-12-30 18:58:27 UTC | ETH/USD: vela 2026-12-30 12:00 UTC evaluada | close=1576.08 | entrada>1624.01 | salida<1396.00 | sin posicion
