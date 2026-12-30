@@ -195,9 +195,12 @@
     "FIG",
     "APPN",
     "PURR",
-    "BN"
+    "BN",
+    "SNX",
+    "HEI",
+    "TKO"
    ],
-   "ultimo_scan": 1798655727.909513,
+   "ultimo_scan": 1798656362.976828,
    "limitado": 0,
    "errores": 0
   }
