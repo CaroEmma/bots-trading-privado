@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "RGA": "omitida: timemachine sin resultado",
+   "TDG": "omitida: budget: No order: one share of TDG costs $1,304.18, more than your cash limit (cash $590.08 in trader/portfolio.json minus the $500 buffer = $90.08 / 1304.18). No order",
+   "SYNA": "omitida: budget: No order: one share of SYNA costs $116.92, more than your cash limit (cash $590.08 in trader/portfolio.json minus the $500 buffer = $90.08 / 116.92). No order."
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1798642211.882689,
+  "sombra": {
+   "vistos": [
+    "RGA",
+    "TDG",
+    "SYNA",
+    "ZM",
+    "BWIN",
+    "RTX",
+    "MOD",
+    "SNOW",
+    "SAP",
+    "MSI",
+    "SITM",
+    "TEAM",
+    "VRSN",
+    "ESLT",
+    "VEEV"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }

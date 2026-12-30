@@ -3144,7 +3144,6 @@ LOAN|Manhattan Bridge Capital, Inc - Common Stock
 LOAR|Loar Holdings Inc. Common Stock
 LOB|Live Oak Bancshares, Inc. Common Stock
 LOBO|LOBO TECHNOLOGIES LTD. - Class A Ordinary Shares
-LOCL|Local Bounti Corporation Common Stock
 LOCO|El Pollo Loco Holdings, Inc. - Common Stock
 LODE|Comstock Inc. Common Stock
 LOGI|Logitech International S.A. - Registered Shares
