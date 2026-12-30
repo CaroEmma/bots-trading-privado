@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-30T19:38:58Z",
+  "created_at": "2026-12-30T19:49:48Z",
   "mode": "orb",
-  "as_of": "2026-12-30 14:38 ET",
+  "as_of": "2026-12-30 14:49 ET",
   "universe": 5894,
-  "scanned": 679,
+  "scanned": 656,
   "failed": 2,
-  "unconfirmed": 120,
+  "unconfirmed": 109,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -16,6 +16,19 @@
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
+    {
+      "symbol": "AER",
+      "setups": [
+        "orb"
+      ],
+      "price": 178.1,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 178.0,
+      "or_low": 176.89,
+      "pct_over": 0.06
+    },
     {
       "symbol": "AKAM",
       "setups": [
@@ -41,6 +54,19 @@
       "or_high": 199.52,
       "or_low": 196.55,
       "pct_over": 0.14
+    },
+    {
+      "symbol": "ALK",
+      "setups": [
+        "orb"
+      ],
+      "price": 37.25,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 37.09,
+      "or_low": 36.47,
+      "pct_over": 0.43
     },
     {
       "symbol": "ATI",
@@ -251,19 +277,6 @@
       "pct_over": 0.21
     },
     {
-      "symbol": "JBS",
-      "setups": [
-        "orb"
-      ],
-      "price": 14.48,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 14.45,
-      "or_low": 13.93,
-      "pct_over": 0.21
-    },
-    {
       "symbol": "KTOS",
       "setups": [
         "orb"
@@ -316,6 +329,19 @@
       "pct_over": 0.05
     },
     {
+      "symbol": "NOC",
+      "setups": [
+        "orb"
+      ],
+      "price": 586.63,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 586.01,
+      "or_low": 579.89,
+      "pct_over": 0.11
+    },
+    {
       "symbol": "NTAP",
       "setups": [
         "orb"
@@ -327,19 +353,6 @@
       "or_high": 204.8,
       "or_low": 202.0,
       "pct_over": 0.37
-    },
-    {
-      "symbol": "NVT",
-      "setups": [
-        "orb"
-      ],
-      "price": 120.43,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 120.15,
-      "or_low": 119.28,
-      "pct_over": 0.23
     },
     {
       "symbol": "ORCL",
@@ -680,6 +693,19 @@
       "pct_over": 0.1
     },
     {
+      "symbol": "GWRE",
+      "setups": [
+        "orb"
+      ],
+      "price": 130.8,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 130.69,
+      "or_low": 129.41,
+      "pct_over": 0.08
+    },
+    {
       "symbol": "IBM",
       "setups": [
         "orb"
@@ -693,17 +719,17 @@
       "pct_over": 0.3
     },
     {
-      "symbol": "MDB",
+      "symbol": "KGS",
       "setups": [
         "orb"
       ],
-      "price": 289.6,
+      "price": 47.22,
       "at": "9:55 AM",
       "bar_start": "09:50",
       "bar_index": 4,
-      "or_high": 289.2,
-      "or_low": 282.22,
-      "pct_over": 0.14
+      "or_high": 47.19,
+      "or_low": 46.88,
+      "pct_over": 0.06
     },
     {
       "symbol": "MSFT",
@@ -875,6 +901,19 @@
       "pct_over": 0.2
     },
     {
+      "symbol": "MUSA",
+      "setups": [
+        "orb"
+      ],
+      "price": 494.19,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 493.42,
+      "or_low": 491.39,
+      "pct_over": 0.16
+    },
+    {
       "symbol": "NBIS",
       "setups": [
         "orb"
@@ -911,19 +950,6 @@
       "bar_index": 5,
       "or_high": 246.95,
       "or_low": 244.6,
-      "pct_over": 0.22
-    },
-    {
-      "symbol": "UUUU",
-      "setups": [
-        "orb"
-      ],
-      "price": 6.72,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 6.7,
-      "or_low": 6.46,
       "pct_over": 0.22
     },
     {
@@ -1237,6 +1263,19 @@
       "or_high": 44.37,
       "or_low": 42.05,
       "pct_over": 0.07
+    },
+    {
+      "symbol": "TKO",
+      "setups": [
+        "orb"
+      ],
+      "price": 223.34,
+      "at": "11:20 AM",
+      "bar_start": "11:15",
+      "bar_index": 21,
+      "or_high": 223.24,
+      "or_low": 221.72,
+      "pct_over": 0.04
     },
     {
       "symbol": "FRO",
