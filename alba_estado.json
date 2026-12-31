@@ -111,7 +111,12 @@
     "STM",
     "EXE",
     "ETSY",
-    "ALB"
+    "ALB",
+    "F",
+    "MPC",
+    "TSEM",
+    "PAAS",
+    "CDE"
    ],
    "perdidos": [
     "DUK",
@@ -137,9 +142,10 @@
     "MKC",
     "OKTA",
     "ACN",
-    "DDOG"
+    "DDOG",
+    "PCG"
    ],
-   "ultimo_scan": 1798729959.646014,
+   "ultimo_scan": 1798730612.566705,
    "limitado": 0,
    "errores": 0
   }
