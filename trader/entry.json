@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CCI",
+  "symbol": "CRBG",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-31",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 89.08,
-  "level": 89.0,
+  "time": "10:30 AM",
+  "bar_start": "10:25",
+  "bar_index": 11,
+  "price": 32.07,
+  "level": 32.03,
   "interval": "5m",
   "opening_range": {
-    "high": 89.0,
-    "low": 88.07,
+    "high": 32.03,
+    "low": 31.73,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-31T18:18:20Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-31T18:29:08Z",
+  "reason": "the 10:25 bar closed above the range high"
 }

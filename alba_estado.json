@@ -54,12 +54,18 @@
    "VKTX": "omitida: señal vieja (62 min)",
    "GEHC": "omitida: señal vieja (203 min)",
    "TTWO": "omitida: señal vieja (208 min)",
-   "CCI": "omitida: señal vieja (203 min)"
+   "CCI": "omitida: señal vieja (203 min)",
+   "FDX": "omitida: señal vieja (194 min)",
+   "ELF": "omitida: señal vieja (209 min)",
+   "P": "omitida: señal vieja (209 min)",
+   "MSI": "omitida: señal vieja (214 min)",
+   "MPC": "omitida: señal vieja (194 min)",
+   "CRBG": "omitida: señal vieja (179 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798740877.612728,
+  "ultimo_scan": 1798741523.921627,
   "sombra": {
    "vistos": [
     "NVS",
@@ -178,7 +184,9 @@
     "ODFL",
     "NTNX",
     "FWONK",
-    "VKTX"
+    "VKTX",
+    "FDX",
+    "JEM"
    ],
    "ultimo_scan": 1798738495.623759,
    "limitado": 0,
