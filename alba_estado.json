@@ -96,12 +96,13 @@
    "OKTA": "omitida: señal vieja (282 min)",
    "ALB": "omitida: señal vieja (268 min)",
    "ACN": "omitida: señal vieja (288 min)",
-   "DDOG": "omitida: señal vieja (288 min)"
+   "DDOG": "omitida: señal vieja (288 min)",
+   "JEM": "omitida: señal vieja (99 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798745679.31195,
+  "ultimo_scan": 1798746377.147595,
   "sombra": {
    "vistos": [
     "NVS",
