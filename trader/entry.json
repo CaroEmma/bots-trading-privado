@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "OMC",
+  "symbol": "CDE",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-31",
   "status": "triggered",
-  "time": "10:00 AM",
-  "bar_start": "09:55",
-  "bar_index": 5,
-  "price": 91.5,
-  "level": 91.44,
+  "time": "10:20 AM",
+  "bar_start": "10:15",
+  "bar_index": 9,
+  "price": 11.82,
+  "level": 11.81,
   "interval": "5m",
   "opening_range": {
-    "high": 91.44,
-    "low": 90.88,
+    "high": 11.81,
+    "low": 11.57,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-31T17:55:22Z",
-  "reason": "the 9:55 bar closed above the range high"
+  "checked_at": "2026-12-31T18:06:59Z",
+  "reason": "the 10:15 bar closed above the range high"
 }
