@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-31T18:03:07Z",
+  "created_at": "2026-12-31T18:14:37Z",
   "mode": "orb",
-  "as_of": "2026-12-31 13:03 ET",
+  "as_of": "2026-12-31 13:14 ET",
   "universe": 5894,
-  "scanned": 886,
+  "scanned": 868,
   "failed": 2,
-  "unconfirmed": 225,
+  "unconfirmed": 214,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -28,6 +28,19 @@
       "or_high": 232.0,
       "or_low": 230.43,
       "pct_over": 0.61
+    },
+    {
+      "symbol": "AWK",
+      "setups": [
+        "orb"
+      ],
+      "price": 152.04,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 152.03,
+      "or_low": 151.5,
+      "pct_over": 0.01
     },
     {
       "symbol": "CB",
@@ -459,19 +472,6 @@
       "pct_over": 0.07
     },
     {
-      "symbol": "HAS",
-      "setups": [
-        "orb"
-      ],
-      "price": 104.64,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 104.6,
-      "or_low": 103.2,
-      "pct_over": 0.04
-    },
-    {
       "symbol": "JNJ",
       "setups": [
         "orb"
@@ -755,6 +755,19 @@
       "bar_index": 7,
       "or_high": 382.74,
       "or_low": 378.27,
+      "pct_over": 0.07
+    },
+    {
+      "symbol": "CVE",
+      "setups": [
+        "orb"
+      ],
+      "price": 26.84,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 8,
+      "or_high": 26.82,
+      "or_low": 26.67,
       "pct_over": 0.07
     },
     {

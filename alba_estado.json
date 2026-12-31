@@ -48,12 +48,18 @@
    "FROG": "omitida: señal vieja (181 min)",
    "KOD": "omitida: señal vieja (186 min)",
    "VLO": "omitida: señal vieja (176 min)",
-   "CDE": "omitida: señal vieja (166 min)"
+   "CDE": "omitida: señal vieja (166 min)",
+   "AWK": "omitida: señal vieja (202 min)",
+   "CVE": "omitida: señal vieja (177 min)",
+   "VKTX": "omitida: señal vieja (62 min)",
+   "GEHC": "omitida: señal vieja (203 min)",
+   "TTWO": "omitida: señal vieja (208 min)",
+   "CCI": "omitida: señal vieja (203 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798740186.941643,
+  "ultimo_scan": 1798740877.612728,
   "sombra": {
    "vistos": [
     "NVS",
@@ -171,7 +177,8 @@
     "CVE",
     "ODFL",
     "NTNX",
-    "FWONK"
+    "FWONK",
+    "VKTX"
    ],
    "ultimo_scan": 1798738495.623759,
    "limitado": 0,

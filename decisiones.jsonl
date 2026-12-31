@@ -2259,3 +2259,9 @@
 {"fecha": "2026-12-31", "hora": "13:03", "simbolo": "KOD", "accion": "omitir", "motivo": "señal vieja (186 min)"}
 {"fecha": "2026-12-31", "hora": "13:03", "simbolo": "VLO", "accion": "omitir", "motivo": "señal vieja (176 min)"}
 {"fecha": "2026-12-31", "hora": "13:03", "simbolo": "CDE", "accion": "omitir", "motivo": "señal vieja (166 min)"}
+{"fecha": "2026-12-31", "hora": "13:09", "simbolo": "AWK", "accion": "omitir", "motivo": "señal vieja (202 min)"}
+{"fecha": "2026-12-31", "hora": "13:09", "simbolo": "CVE", "accion": "omitir", "motivo": "señal vieja (177 min)"}
+{"fecha": "2026-12-31", "hora": "13:09", "simbolo": "VKTX", "accion": "omitir", "motivo": "señal vieja (62 min)"}
+{"fecha": "2026-12-31", "hora": "13:14", "simbolo": "GEHC", "accion": "omitir", "motivo": "señal vieja (203 min)"}
+{"fecha": "2026-12-31", "hora": "13:14", "simbolo": "TTWO", "accion": "omitir", "motivo": "señal vieja (208 min)"}
+{"fecha": "2026-12-31", "hora": "13:14", "simbolo": "CCI", "accion": "omitir", "motivo": "señal vieja (203 min)"}
