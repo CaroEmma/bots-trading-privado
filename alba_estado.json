@@ -213,7 +213,8 @@
     "ANF",
     "GM",
     "NFLX",
-    "ADBE"
+    "ADBE",
+    "BBY"
    ],
    "perdidos": [
     "DUK",
@@ -256,9 +257,10 @@
     "SJM",
     "BG",
     "WYNN",
-    "Z"
+    "Z",
+    "EFX"
    ],
-   "ultimo_scan": 1798748478.63638,
+   "ultimo_scan": 1798748828.922235,
    "limitado": 0,
    "errores": 0
   }
