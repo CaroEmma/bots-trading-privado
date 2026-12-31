@@ -1,21 +1,14 @@
 {
  "capital_inicial": 10000.0,
- "pnl_total": 917.9860290484922,
+ "pnl_total": 854.1147538176363,
  "pares": {
   "BTC/USD": {
-   "barra_ts": 1798689600000,
-   "largo": {
-    "qty": 0.030971,
-    "entrada": 51259.5,
-    "stop": 49496.91750433453,
-    "dist": 1762.582495665469,
-    "ts": 1798675200000,
-    "real": true
-   },
+   "barra_ts": 1798718400000,
+   "largo": null,
    "corto": null
   },
   "ETH/USD": {
-   "barra_ts": 1798689600000,
+   "barra_ts": 1798718400000,
    "largo": {
     "qty": 0.773388,
     "entrada": 1570.8,
@@ -57,13 +50,28 @@
    "pnl": 622.8406894122385,
    "tardia": false,
    "estimado": false
+  },
+  {
+   "sym": "BTC/USD",
+   "lado": "largo",
+   "real": true,
+   "entrada_ts": 1798675200000,
+   "salida_ts": 1798704000000,
+   "qty": 0.030971,
+   "entrada": 51259.5,
+   "salida": 49448.978236667,
+   "motivo": "stop",
+   "R": -1.1700405308666388,
+   "pnl": -63.87127523085597,
+   "tardia": false,
+   "estimado": false
   }
  ],
  "entradas_perdidas": 0,
  "eventos": [],
  "cuenta": {
   "estado": "ACTIVE",
-  "equity_alpaca": "99815.84",
+  "equity_alpaca": "98765.9",
   "terminada_en": "QL05"
  },
  "ultimo_aviso_error": 1794412076.1222377
