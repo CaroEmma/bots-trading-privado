@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T15:06:13Z",
+  "as_of": "2026-12-31T16:18:50Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -140,7 +140,7 @@
     "KMI": 33.845,
     "SYNA": 116.92,
     "ZM": 89.385,
-    "IBN": 36.99,
+    "IBN": 37.065,
     "DRI": 248.13,
     "NVS": 150.18
   },
@@ -968,10 +968,10 @@
       "fetched": "2026-12-30T15:00:16Z"
     },
     "IBN": {
-      "prev_close": 37.18,
-      "time": "2026-12-30T15:16:26Z",
+      "prev_close": 36.91,
+      "time": "2026-12-31T16:18:48Z",
       "source": "yahoo",
-      "fetched": "2026-12-30T15:17:09Z"
+      "fetched": "2026-12-31T16:18:50Z"
     },
     "DRI": {
       "prev_close": 247.38,

@@ -2243,3 +2243,4 @@
 {"fecha": "2026-12-31", "hora": "11:08", "simbolo": "MS", "accion": "omitir", "motivo": "señal vieja (62 min)"}
 {"fecha": "2026-12-31", "hora": "11:08", "simbolo": "NLY", "accion": "omitir", "motivo": "señal vieja (77 min)"}
 {"fecha": "2026-12-31", "hora": "11:08", "simbolo": "AGNC", "accion": "omitir", "motivo": "señal vieja (67 min)"}
+{"fecha": "2026-12-31", "hora": "11:14", "simbolo": "IBN", "accion": "comprar", "motivo": "todas las skills en verde", "qty": 2, "fill": 37.07, "stop": 36.91, "target": 37.36, "tm": {"mc_avg_R": 0.065, "p_target": 0.1696, "p_stop": 0.4392, "hist_disparos": 34, "hist_avg_R": 0.114, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 17.0 % vs stop first 43.9 %)."}}

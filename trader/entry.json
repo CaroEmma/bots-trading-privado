@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "AGNC",
+  "symbol": "IBN",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-31",
   "status": "triggered",
-  "time": "10:05 AM",
-  "bar_start": "10:00",
-  "bar_index": 6,
-  "price": 7.88,
-  "level": 7.87,
+  "time": "11:10 AM",
+  "bar_start": "11:05",
+  "bar_index": 19,
+  "price": 37.06,
+  "level": 37.05,
   "interval": "5m",
   "opening_range": {
-    "high": 7.87,
-    "low": 7.8,
+    "high": 37.05,
+    "low": 36.78,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-31T16:12:55Z",
-  "reason": "the 10:00 bar closed above the range high"
+  "checked_at": "2026-12-31T16:18:49Z",
+  "reason": "the 11:05 bar closed above the range high"
 }

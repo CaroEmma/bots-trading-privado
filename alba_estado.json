@@ -1,8 +1,27 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "IBN": {
+   "orden_id": "63b9ae99-8264-49da-88eb-19057f580f8e",
+   "qty": 2,
+   "entrada": 37.07,
+   "stop": 36.91,
+   "target": 37.36,
+   "fecha": "2026-12-31",
+   "hora": "11:14",
+   "max_loss": 0.32,
+   "tm": {
+    "mc_avg_R": 0.065,
+    "p_target": 0.1696,
+    "p_stop": 0.4392,
+    "hist_disparos": 34,
+    "hist_avg_R": 0.114,
+    "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 17.0 % vs stop first 43.9 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-31",
-  "entradas": 1,
+  "entradas": 2,
   "pnl": -0.1599999999999966,
   "r": -1.066666666666654,
   "evaluados": {
@@ -32,12 +51,13 @@
    "SPOT": "omitida: señal vieja (56 min)",
    "MS": "omitida: señal vieja (62 min)",
    "NLY": "omitida: señal vieja (77 min)",
-   "AGNC": "omitida: señal vieja (67 min)"
+   "AGNC": "omitida: señal vieja (67 min)",
+   "IBN": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798733338.694663,
+  "ultimo_scan": 1798733697.109952,
   "sombra": {
    "vistos": [
     "NVS",
@@ -117,7 +137,9 @@
     "PAAS",
     "CDE",
     "CRBG",
-    "JLHL"
+    "JLHL",
+    "IBN",
+    "EQH"
    ],
    "perdidos": [
     "DUK",
@@ -146,7 +168,7 @@
     "DDOG",
     "PCG"
    ],
-   "ultimo_scan": 1798731314.165085,
+   "ultimo_scan": 1798734056.598041,
    "limitado": 0,
    "errores": 0
   }
