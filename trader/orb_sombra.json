@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-31T19:58:00Z",
+  "created_at": "2026-12-31T20:09:37Z",
   "mode": "orb",
-  "as_of": "2026-12-31 14:58 ET",
+  "as_of": "2026-12-31 15:09 ET",
   "universe": 5894,
-  "scanned": 609,
+  "scanned": 603,
   "failed": 2,
-  "unconfirmed": 101,
+  "unconfirmed": 107,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -719,6 +719,19 @@
       "pct_over": 0.01
     },
     {
+      "symbol": "MS",
+      "setups": [
+        "orb"
+      ],
+      "price": 164.3,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 164.23,
+      "or_low": 163.49,
+      "pct_over": 0.05
+    },
+    {
       "symbol": "NKE",
       "setups": [
         "orb"
@@ -927,30 +940,17 @@
       "pct_over": 0.02
     },
     {
-      "symbol": "LYFT",
-      "setups": [
-        "orb"
-      ],
-      "price": 15.41,
-      "at": "2:50 PM",
-      "bar_start": "14:45",
-      "bar_index": 63,
-      "or_high": 15.39,
-      "or_low": 15.19,
-      "pct_over": 0.13
-    },
-    {
       "symbol": "CVNA",
       "setups": [
         "orb"
       ],
-      "price": 77.58,
+      "price": 77.56,
       "at": "2:55 PM",
       "bar_start": "14:50",
       "bar_index": 64,
       "or_high": 77.21,
       "or_low": 76.1,
-      "pct_over": 0.48
+      "pct_over": 0.45
     }
   ]
 }
