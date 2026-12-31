@@ -90,12 +90,18 @@
    "FICO": "omitida: señal vieja (261 min)",
    "HUBS": "omitida: señal vieja (276 min)",
    "ETSY": "omitida: señal vieja (256 min)",
-   "SNOW": "omitida: señal vieja (276 min)"
+   "SNOW": "omitida: señal vieja (276 min)",
+   "SJM": "omitida: señal vieja (202 min)",
+   "BG": "omitida: señal vieja (272 min)",
+   "OKTA": "omitida: señal vieja (282 min)",
+   "ALB": "omitida: señal vieja (268 min)",
+   "ACN": "omitida: señal vieja (288 min)",
+   "DDOG": "omitida: señal vieja (288 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798744983.900947,
+  "ultimo_scan": 1798745679.31195,
   "sombra": {
    "vistos": [
     "NVS",
@@ -218,7 +224,9 @@
     "FWONK",
     "VKTX",
     "FDX",
-    "JEM"
+    "JEM",
+    "SJM",
+    "BG"
    ],
    "ultimo_scan": 1798738495.623759,
    "limitado": 0,

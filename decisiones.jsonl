@@ -2301,3 +2301,9 @@
 {"fecha": "2026-12-31", "hora": "14:23", "simbolo": "HUBS", "accion": "omitir", "motivo": "señal vieja (276 min)"}
 {"fecha": "2026-12-31", "hora": "14:23", "simbolo": "ETSY", "accion": "omitir", "motivo": "señal vieja (256 min)"}
 {"fecha": "2026-12-31", "hora": "14:23", "simbolo": "SNOW", "accion": "omitir", "motivo": "señal vieja (276 min)"}
+{"fecha": "2026-12-31", "hora": "14:28", "simbolo": "SJM", "accion": "omitir", "motivo": "señal vieja (202 min)"}
+{"fecha": "2026-12-31", "hora": "14:28", "simbolo": "BG", "accion": "omitir", "motivo": "señal vieja (272 min)"}
+{"fecha": "2026-12-31", "hora": "14:28", "simbolo": "OKTA", "accion": "omitir", "motivo": "señal vieja (282 min)"}
+{"fecha": "2026-12-31", "hora": "14:34", "simbolo": "ALB", "accion": "omitir", "motivo": "señal vieja (268 min)"}
+{"fecha": "2026-12-31", "hora": "14:34", "simbolo": "ACN", "accion": "omitir", "motivo": "señal vieja (288 min)"}
+{"fecha": "2026-12-31", "hora": "14:34", "simbolo": "DDOG", "accion": "omitir", "motivo": "señal vieja (288 min)"}

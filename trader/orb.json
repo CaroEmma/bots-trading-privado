@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-31T19:23:04Z",
+  "created_at": "2026-12-31T19:34:39Z",
   "mode": "orb",
-  "as_of": "2026-12-31 14:23 ET",
+  "as_of": "2026-12-31 14:34 ET",
   "universe": 5894,
-  "scanned": 680,
+  "scanned": 664,
   "failed": 2,
-  "unconfirmed": 136,
+  "unconfirmed": 130,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -381,19 +381,6 @@
       "pct_over": 0.12
     },
     {
-      "symbol": "NLY",
-      "setups": [
-        "orb"
-      ],
-      "price": 17.05,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 17.03,
-      "or_low": 16.86,
-      "pct_over": 0.06
-    },
-    {
       "symbol": "P",
       "setups": [
         "orb"
@@ -405,6 +392,19 @@
       "or_high": 138.81,
       "or_low": 137.52,
       "pct_over": 0.1
+    },
+    {
+      "symbol": "RSG",
+      "setups": [
+        "orb"
+      ],
+      "price": 251.6,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 251.5,
+      "or_low": 250.32,
+      "pct_over": 0.04
     },
     {
       "symbol": "ADP",
@@ -444,6 +444,19 @@
       "or_high": 14.83,
       "or_low": 14.27,
       "pct_over": 0.17
+    },
+    {
+      "symbol": "BG",
+      "setups": [
+        "orb"
+      ],
+      "price": 89.82,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 89.56,
+      "or_low": 88.66,
+      "pct_over": 0.3
     },
     {
       "symbol": "CSX",
@@ -654,19 +667,6 @@
       "pct_over": 0.0
     },
     {
-      "symbol": "CL",
-      "setups": [
-        "orb"
-      ],
-      "price": 94.26,
-      "at": "10:05 AM",
-      "bar_start": "10:00",
-      "bar_index": 6,
-      "or_high": 94.23,
-      "or_low": 93.69,
-      "pct_over": 0.03
-    },
-    {
       "symbol": "DOW",
       "setups": [
         "orb"
@@ -836,6 +836,19 @@
       "pct_over": 0.07
     },
     {
+      "symbol": "CVE",
+      "setups": [
+        "orb"
+      ],
+      "price": 26.84,
+      "at": "10:15 AM",
+      "bar_start": "10:10",
+      "bar_index": 8,
+      "or_high": 26.82,
+      "or_low": 26.67,
+      "pct_over": 0.07
+    },
+    {
       "symbol": "MPC",
       "setups": [
         "orb"
@@ -912,6 +925,19 @@
       "or_high": 32.03,
       "or_low": 31.73,
       "pct_over": 0.12
+    },
+    {
+      "symbol": "SJM",
+      "setups": [
+        "orb"
+      ],
+      "price": 128.44,
+      "at": "11:10 AM",
+      "bar_start": "11:05",
+      "bar_index": 19,
+      "or_high": 128.43,
+      "or_low": 127.42,
+      "pct_over": 0.01
     },
     {
       "symbol": "VKTX",
