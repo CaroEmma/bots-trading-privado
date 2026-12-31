@@ -2271,3 +2271,9 @@
 {"fecha": "2026-12-31", "hora": "13:25", "simbolo": "MSI", "accion": "omitir", "motivo": "señal vieja (214 min)"}
 {"fecha": "2026-12-31", "hora": "13:25", "simbolo": "MPC", "accion": "omitir", "motivo": "señal vieja (194 min)"}
 {"fecha": "2026-12-31", "hora": "13:25", "simbolo": "CRBG", "accion": "omitir", "motivo": "señal vieja (179 min)"}
+{"fecha": "2026-12-31", "hora": "13:31", "simbolo": "OLN", "accion": "omitir", "motivo": "señal vieja (224 min)"}
+{"fecha": "2026-12-31", "hora": "13:31", "simbolo": "CBOE", "accion": "omitir", "motivo": "señal vieja (224 min)"}
+{"fecha": "2026-12-31", "hora": "13:31", "simbolo": "NET", "accion": "omitir", "motivo": "señal vieja (224 min)"}
+{"fecha": "2026-12-31", "hora": "13:36", "simbolo": "APP", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.058 no es > 0", "tm": {"mc_avg_R": -0.058, "p_target": 0.1314, "p_stop": 0.4939, "hist_disparos": 34, "hist_avg_R": -0.171, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 13.1 % vs stop first 49.4 %)."}}
+{"fecha": "2026-12-31", "hora": "13:36", "simbolo": "FIVE", "accion": "omitir", "motivo": "señal vieja (220 min)"}
+{"fecha": "2026-12-31", "hora": "13:36", "simbolo": "TGB", "accion": "omitir", "motivo": "señal vieja (210 min)"}

@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CRBG",
+  "symbol": "TGB",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-31",
   "status": "triggered",
-  "time": "10:30 AM",
-  "bar_start": "10:25",
-  "bar_index": 11,
-  "price": 32.07,
-  "level": 32.03,
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 7.26,
+  "level": 7.26,
   "interval": "5m",
   "opening_range": {
-    "high": 32.03,
-    "low": 31.73,
+    "high": 7.26,
+    "low": 6.84,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-31T18:29:08Z",
-  "reason": "the 10:25 bar closed above the range high"
+  "checked_at": "2026-12-31T18:40:39Z",
+  "reason": "the 10:05 bar closed above the range high"
 }

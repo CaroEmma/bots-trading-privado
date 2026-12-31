@@ -60,12 +60,18 @@
    "P": "omitida: señal vieja (209 min)",
    "MSI": "omitida: señal vieja (214 min)",
    "MPC": "omitida: señal vieja (194 min)",
-   "CRBG": "omitida: señal vieja (179 min)"
+   "CRBG": "omitida: señal vieja (179 min)",
+   "OLN": "omitida: señal vieja (224 min)",
+   "CBOE": "omitida: señal vieja (224 min)",
+   "NET": "omitida: señal vieja (224 min)",
+   "APP": "omitida: timemachine: R promedio simulado -0.058 no es > 0",
+   "FIVE": "omitida: señal vieja (220 min)",
+   "TGB": "omitida: señal vieja (210 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798741523.921627,
+  "ultimo_scan": 1798742211.235587,
   "sombra": {
    "vistos": [
     "NVS",
@@ -147,7 +153,8 @@
     "CRBG",
     "JLHL",
     "IBN",
-    "EQH"
+    "EQH",
+    "APP"
    ],
    "perdidos": [
     "DUK",
