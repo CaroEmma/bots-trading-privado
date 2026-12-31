@@ -209,7 +209,11 @@
     "APP",
     "FLEX",
     "LYFT",
-    "CVNA"
+    "CVNA",
+    "ANF",
+    "GM",
+    "NFLX",
+    "ADBE"
    ],
    "perdidos": [
     "DUK",
@@ -251,9 +255,10 @@
     "JEM",
     "SJM",
     "BG",
-    "WYNN"
+    "WYNN",
+    "Z"
    ],
-   "ultimo_scan": 1798747776.739759,
+   "ultimo_scan": 1798748478.63638,
    "limitado": 0,
    "errores": 0
   }
