@@ -1183,3 +1183,9 @@
 2026-12-31 00:51:21 UTC | ETH/USD: hay posicion NO gestionada por el bot; no la toco
 2026-12-31 00:51:21 UTC | ETH/USD: vela 2026-12-30 20:00 UTC evaluada | close=1594.55 | entrada>1624.01 | salida<1396.00 | sin posicion
 2026-12-31 00:58:43 UTC | Conectado a Alpaca PAPER | cuenta ACTIVE | equity=100047.33 USD
+2026-12-31 07:51:39 UTC | Conectado a Alpaca PAPER | cuenta ACTIVE | equity=100054.39 USD
+2026-12-31 07:51:41 UTC | BTC/USD: AVISO no pude colocar el stop-limit en el servidor: Alpaca 403 en POST /v2/orders: {"available":"0.566237857","balance":"0.566237857","code":40310000,"message":"insufficient balance for BTC (requested: 0.566238, available: 0.566237857)","symbol":"USD"}
+2026-12-31 07:51:41 UTC | BTC/USD: COMPRA qty=0.566238 fill=51307.41 stop=49544.82 (ATR=881.29, riesgo=2.0% de manga 50027 USD)
+2026-12-31 07:51:42 UTC | BTC/USD: vela 2026-12-31 00:00 UTC evaluada | close=51072.50 | entrada>50662.04 | salida<44440.16 | EN POSICION
+2026-12-31 07:51:43 UTC | ETH/USD: hay posicion NO gestionada por el bot; no la toco
+2026-12-31 07:51:43 UTC | ETH/USD: vela 2026-12-31 00:00 UTC evaluada | close=1643.11 | entrada>1624.01 | salida<1396.00 | sin posicion
