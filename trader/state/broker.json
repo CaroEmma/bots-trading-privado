@@ -1707,6 +1707,32 @@
       "qty": "2",
       "price": 36.91,
       "plain": "SELL 2 IBN at 36.91"
+    },
+    {
+      "at": "2026-12-31T10:02-05:00",
+      "date": "2026-12-31",
+      "index": 1,
+      "fingerprint": "50b6b2bbf00c7a62",
+      "symbol": "CSX",
+      "side": "buy",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.15,
+      "stop": 49.4,
+      "plain": "buy 1 CSX (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "1378806f-d899-4699-89a9-b29ed15272af",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-31T10:06:15-05:00",
+      "date": "2026-12-31",
+      "status": "filled",
+      "symbol": "CSX",
+      "side": "buy",
+      "qty": "1",
+      "price": 49.55,
+      "plain": "BUY 1 CSX at 49.55"
     }
   ]
 }

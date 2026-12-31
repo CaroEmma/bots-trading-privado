@@ -1,19 +1,44 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "CSX": {
+   "orden_id": "1378806f-d899-4699-89a9-b29ed15272af",
+   "qty": 1,
+   "entrada": 49.55,
+   "stop": 49.4,
+   "target": 49.73,
+   "fecha": "2026-12-31",
+   "hora": "10:02",
+   "max_loss": 0.15,
+   "tm": {
+    "mc_avg_R": 0.051,
+    "p_target": 0.3503,
+    "p_stop": 0.6497,
+    "hist_disparos": 35,
+    "hist_avg_R": 0.157,
+    "veredicto": "Close to break-even: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 35 % (target first 35.0 % vs stop first 65.0 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-31",
-  "entradas": 0,
+  "entradas": 1,
   "pnl": 0.0,
   "r": 0.0,
   "evaluados": {
    "NVS": "omitida: budget: No order: one share of NVS costs $150.32, more than your cash limit (cash $589.92 in trader/portfolio.json minus the $500 buffer = $89.92 / 150.32). No order.",
    "BSY": "omitida: timemachine: R promedio simulado -0.138 no es > 0",
-   "CB": "omitida: timemachine: R promedio simulado -0.07 no es > 0"
+   "CB": "omitida: timemachine: R promedio simulado -0.07 no es > 0",
+   "CME": "omitida: timemachine: R promedio simulado -0.024 no es > 0",
+   "VMRK": "omitida: timemachine: R promedio simulado -0.04 no es > 0",
+   "AMT": "omitida: timemachine: R promedio simulado -0.087 no es > 0",
+   "NOW": "omitida: timemachine: R promedio simulado -0.199 no es > 0",
+   "AON": "omitida: timemachine: R promedio simulado -0.002 no es > 0",
+   "CSX": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798728656.644851,
+  "ultimo_scan": 1798729337.083844,
   "sombra": {
    "vistos": [
     "NVS",
@@ -30,7 +55,37 @@
     "CNC",
     "EIX",
     "GLPI",
-    "HUBS"
+    "HUBS",
+    "HUM",
+    "COO",
+    "RSG",
+    "CI",
+    "NLY",
+    "OLN",
+    "WM",
+    "ED",
+    "GEHC",
+    "IE",
+    "MSI",
+    "OHI",
+    "TTWO",
+    "P",
+    "CTSH",
+    "NOW",
+    "AON",
+    "CSX",
+    "UNP",
+    "WCC",
+    "JNJ",
+    "ADP",
+    "KOD",
+    "OMC",
+    "CCI",
+    "FROG",
+    "IOT",
+    "WING",
+    "CVS",
+    "PAYX"
    ],
    "perdidos": [],
    "ultimo_scan": 0,
