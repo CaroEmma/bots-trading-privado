@@ -36,12 +36,18 @@
    "IBN": "COMPRADA",
    "WCC": "omitida: señal vieja (163 min)",
    "DECK": "omitida: señal vieja (153 min)",
-   "TRV": "omitida: señal vieja (158 min)"
+   "TRV": "omitida: señal vieja (158 min)",
+   "EQH": "omitida: señal vieja (89 min)",
+   "COO": "omitida: señal vieja (174 min)",
+   "HAS": "omitida: señal vieja (169 min)",
+   "PAAS": "omitida: señal vieja (155 min)",
+   "ODFL": "omitida: señal vieja (175 min)",
+   "OMC": "omitida: señal vieja (175 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798738776.069832,
+  "ultimo_scan": 1798739493.904456,
   "sombra": {
    "vistos": [
     "NVS",
@@ -156,7 +162,10 @@
     "SAIA",
     "DECK",
     "HAS",
-    "CVE"
+    "CVE",
+    "ODFL",
+    "NTNX",
+    "FWONK"
    ],
    "ultimo_scan": 1798738495.623759,
    "limitado": 0,
