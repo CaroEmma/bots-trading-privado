@@ -20,12 +20,18 @@
    "DUK": "omitida: señal vieja (54 min)",
    "SPGI": "omitida: señal vieja (44 min)",
    "UPS": "omitida: señal vieja (39 min)",
-   "TSEM": "omitida: señal vieja (29 min)"
+   "TSEM": "omitida: señal vieja (29 min)",
+   "JNJ": "omitida: señal vieja (55 min)",
+   "CL": "omitida: señal vieja (50 min)",
+   "PCG": "omitida: señal vieja (50 min)",
+   "NKE": "omitida: señal vieja (51 min)",
+   "CI": "omitida: señal vieja (71 min)",
+   "CNC": "omitida: señal vieja (71 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798731961.237644,
+  "ultimo_scan": 1798732640.867897,
   "sombra": {
    "vistos": [
     "NVS",
