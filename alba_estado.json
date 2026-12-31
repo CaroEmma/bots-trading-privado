@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "IBN": {
-   "orden_id": "63b9ae99-8264-49da-88eb-19057f580f8e",
-   "qty": 2,
-   "entrada": 37.07,
-   "stop": 36.91,
-   "target": 37.36,
-   "fecha": "2026-12-31",
-   "hora": "11:14",
-   "max_loss": 0.32,
-   "tm": {
-    "mc_avg_R": 0.065,
-    "p_target": 0.1696,
-    "p_stop": 0.4392,
-    "hist_disparos": 34,
-    "hist_avg_R": 0.114,
-    "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 17.0 % vs stop first 43.9 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-31",
   "entradas": 2,
-  "pnl": -0.1599999999999966,
-  "r": -1.066666666666654,
+  "pnl": -0.480000000000004,
+  "r": -2.066666666666654,
   "evaluados": {
    "NVS": "omitida: budget: No order: one share of NVS costs $150.32, more than your cash limit (cash $589.92 in trader/portfolio.json minus the $500 buffer = $89.92 / 150.32). No order.",
    "BSY": "omitida: timemachine: R promedio simulado -0.138 no es > 0",
@@ -52,12 +33,15 @@
    "MS": "omitida: señal vieja (62 min)",
    "NLY": "omitida: señal vieja (77 min)",
    "AGNC": "omitida: señal vieja (67 min)",
-   "IBN": "COMPRADA"
+   "IBN": "COMPRADA",
+   "WCC": "omitida: señal vieja (163 min)",
+   "DECK": "omitida: señal vieja (153 min)",
+   "TRV": "omitida: señal vieja (158 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798733697.109952,
+  "ultimo_scan": 1798738776.069832,
   "sombra": {
    "vistos": [
     "NVS",
@@ -171,9 +155,10 @@
     "ELF",
     "SAIA",
     "DECK",
-    "HAS"
+    "HAS",
+    "CVE"
    ],
-   "ultimo_scan": 1798738143.474561,
+   "ultimo_scan": 1798738495.623759,
    "limitado": 0,
    "errores": 0
   }
