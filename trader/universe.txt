@@ -3080,7 +3080,7 @@ LFUS|Littelfuse, Inc. - Common Stock
 LFVN|Lifevantage Corporation - Common Stock
 LFWD|Lifeward Ltd. - Ordinary Shares
 LGCL|Lucas GC Limited - Class A Ordinary Shares
-LGCY|Legacy Education Inc. Common Stock
+LGCY|Legacy Education Inc. - Common Stock
 LGHL|Lion Group Holding Ltd. - American Depositary Share
 LGI|Lazard Global Total Return and Income Fund Common Stock
 LGIH|LGI Homes, Inc. - Common Stock
@@ -4817,7 +4817,7 @@ SLDP|Solid Power, Inc. - Class A Common Stock
 SLF|Sun Life Financial Inc. Common Stock
 SLG|SL Green Realty Corp Common Stock
 SLGB|Smart Logistics Global Limited - Class A Ordinary Shares
-SLGL|Sol-Gel Technologies Ltd. - Ordinary Shares
+SLGL|Sol-Gel Therapeutics Ltd. - Ordinary Shares
 SLGN|Silgan Holdings Inc. Common Stock
 SLI|Standard Lithium Ltd. Common Shares
 SLM|SLM Corporation - Common Stock

@@ -5,9 +5,37 @@
   "entradas": 0,
   "pnl": 0.0,
   "r": 0.0,
-  "evaluados": {},
-  "universo": false,
+  "evaluados": {
+   "NVS": "omitida: budget: No order: one share of NVS costs $150.32, more than your cash limit (cash $589.92 in trader/portfolio.json minus the $500 buffer = $89.92 / 150.32). No order.",
+   "BSY": "omitida: timemachine: R promedio simulado -0.138 no es > 0",
+   "CB": "omitida: timemachine: R promedio simulado -0.07 no es > 0"
+  },
+  "universo": true,
   "sesion": true,
-  "informe": false
+  "informe": false,
+  "ultimo_scan": 1798728656.644851,
+  "sombra": {
+   "vistos": [
+    "NVS",
+    "BSY",
+    "CB",
+    "FLUT",
+    "ACGL",
+    "CME",
+    "VMRK",
+    "AMT",
+    "AWK",
+    "SIRI",
+    "ZIM",
+    "CNC",
+    "EIX",
+    "GLPI",
+    "HUBS"
+   ],
+   "perdidos": [],
+   "ultimo_scan": 0,
+   "limitado": 0,
+   "errores": 0
+  }
  }
 }
