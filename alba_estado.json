@@ -1,29 +1,10 @@
 {
- "abiertas": {
-  "LYFT": {
-   "orden_id": "638e922e-d817-46f5-8181-b6baaf4a8c13",
-   "qty": 5,
-   "entrada": 15.41,
-   "stop": 15.29,
-   "target": 15.65,
-   "fecha": "2026-12-31",
-   "hora": "14:52",
-   "max_loss": 0.6,
-   "tm": {
-    "mc_avg_R": 0.149,
-    "p_target": 0.1308,
-    "p_stop": 0.3401,
-    "hist_disparos": 36,
-    "hist_avg_R": -0.025,
-    "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 13.1 % vs stop first 34.0 %)."
-   }
-  }
- },
+ "abiertas": {},
  "hoy": {
   "fecha": "2026-12-31",
   "entradas": 3,
-  "pnl": -0.480000000000004,
-  "r": -2.066666666666654,
+  "pnl": -0.13000000000000256,
+  "r": -1.4833333333333232,
   "evaluados": {
    "NVS": "omitida: budget: No order: one share of NVS costs $150.32, more than your cash limit (cash $589.92 in trader/portfolio.json minus the $500 buffer = $89.92 / 150.32). No order.",
    "BSY": "omitida: timemachine: R promedio simulado -0.138 no es > 0",

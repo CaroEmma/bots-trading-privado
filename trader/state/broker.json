@@ -1805,6 +1805,16 @@
       "qty": "5",
       "price": 15.41,
       "plain": "BUY 5 LYFT at 15.41"
+    },
+    {
+      "at": "2026-12-31T15:40:06-05:00",
+      "date": "2026-12-31",
+      "status": "filled",
+      "symbol": "LYFT",
+      "side": "sell",
+      "qty": "5",
+      "price": 15.48,
+      "plain": "SELL 5 LYFT at 15.48"
     }
   ]
 }
