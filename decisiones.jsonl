@@ -2295,3 +2295,9 @@
 {"fecha": "2026-12-31", "hora": "14:11", "simbolo": "FLEX", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.053 no es > 0", "tm": {"mc_avg_R": -0.053, "p_target": 0.2271, "p_stop": 0.5948, "hist_disparos": 33, "hist_avg_R": -0.116, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 22.7 % vs stop first 59.5 %)."}}
 {"fecha": "2026-12-31", "hora": "14:11", "simbolo": "DXCM", "accion": "omitir", "motivo": "señal vieja (265 min)"}
 {"fecha": "2026-12-31", "hora": "14:11", "simbolo": "SAIA", "accion": "omitir", "motivo": "señal vieja (235 min)"}
+{"fecha": "2026-12-31", "hora": "14:17", "simbolo": "EXE", "accion": "omitir", "motivo": "señal vieja (256 min)"}
+{"fecha": "2026-12-31", "hora": "14:17", "simbolo": "MDB", "accion": "omitir", "motivo": "señal vieja (261 min)"}
+{"fecha": "2026-12-31", "hora": "14:17", "simbolo": "FICO", "accion": "omitir", "motivo": "señal vieja (261 min)"}
+{"fecha": "2026-12-31", "hora": "14:23", "simbolo": "HUBS", "accion": "omitir", "motivo": "señal vieja (276 min)"}
+{"fecha": "2026-12-31", "hora": "14:23", "simbolo": "ETSY", "accion": "omitir", "motivo": "señal vieja (256 min)"}
+{"fecha": "2026-12-31", "hora": "14:23", "simbolo": "SNOW", "accion": "omitir", "motivo": "señal vieja (276 min)"}

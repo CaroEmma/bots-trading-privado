@@ -84,12 +84,18 @@
    "FFIV": "omitida: señal vieja (259 min)",
    "FLEX": "omitida: timemachine: R promedio simulado -0.053 no es > 0",
    "DXCM": "omitida: señal vieja (265 min)",
-   "SAIA": "omitida: señal vieja (235 min)"
+   "SAIA": "omitida: señal vieja (235 min)",
+   "EXE": "omitida: señal vieja (256 min)",
+   "MDB": "omitida: señal vieja (261 min)",
+   "FICO": "omitida: señal vieja (261 min)",
+   "HUBS": "omitida: señal vieja (276 min)",
+   "ETSY": "omitida: señal vieja (256 min)",
+   "SNOW": "omitida: señal vieja (276 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798744283.138267,
+  "ultimo_scan": 1798744983.900947,
   "sombra": {
    "vistos": [
     "NVS",
