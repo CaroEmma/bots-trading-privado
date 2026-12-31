@@ -169,9 +169,11 @@
     "PCG",
     "ADM",
     "ELF",
-    "SAIA"
+    "SAIA",
+    "DECK",
+    "HAS"
    ],
-   "ultimo_scan": 1798737483.886777,
+   "ultimo_scan": 1798738143.474561,
    "limitado": 0,
    "errores": 0
   }
