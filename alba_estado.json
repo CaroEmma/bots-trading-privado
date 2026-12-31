@@ -72,12 +72,18 @@
    "STM": "omitida: señal vieja (216 min)",
    "RSG": "omitida: señal vieja (237 min)",
    "PBF": "omitida: señal vieja (232 min)",
-   "CRWD": "omitida: señal vieja (242 min)"
+   "CRWD": "omitida: señal vieja (242 min)",
+   "PHM": "omitida: señal vieja (237 min)",
+   "RBLX": "omitida: señal vieja (247 min)",
+   "WCN": "omitida: señal vieja (247 min)",
+   "ED": "omitida: señal vieja (253 min)",
+   "FTNT": "omitida: señal vieja (253 min)",
+   "PANW": "omitida: señal vieja (253 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798742919.814122,
+  "ultimo_scan": 1798743586.599455,
   "sombra": {
    "vistos": [
     "NVS",
