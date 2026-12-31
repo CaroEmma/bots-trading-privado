@@ -2308,3 +2308,5 @@
 {"fecha": "2026-12-31", "hora": "14:34", "simbolo": "ACN", "accion": "omitir", "motivo": "señal vieja (288 min)"}
 {"fecha": "2026-12-31", "hora": "14:34", "simbolo": "DDOG", "accion": "omitir", "motivo": "señal vieja (288 min)"}
 {"fecha": "2026-12-31", "hora": "14:40", "simbolo": "JEM", "accion": "omitir", "motivo": "señal vieja (99 min)"}
+{"fecha": "2026-12-31", "hora": "14:52", "simbolo": "WYNN", "accion": "omitir", "motivo": "señal vieja (295 min)"}
+{"fecha": "2026-12-31", "hora": "14:52", "simbolo": "LYFT", "accion": "comprar", "motivo": "todas las skills en verde", "qty": 5, "fill": 15.41, "stop": 15.29, "target": 15.65, "tm": {"mc_avg_R": 0.149, "p_target": 0.1308, "p_stop": 0.3401, "hist_disparos": 36, "hist_avg_R": -0.025, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 13.1 % vs stop first 34.0 %)."}}

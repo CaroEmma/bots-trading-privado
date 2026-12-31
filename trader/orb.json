@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-31T19:46:17Z",
+  "created_at": "2026-12-31T19:52:04Z",
   "mode": "orb",
-  "as_of": "2026-12-31 14:46 ET",
+  "as_of": "2026-12-31 14:52 ET",
   "universe": 5894,
-  "scanned": 624,
+  "scanned": 618,
   "failed": 2,
-  "unconfirmed": 108,
+  "unconfirmed": 105,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -628,6 +628,19 @@
       "pct_over": 0.01
     },
     {
+      "symbol": "WYNN",
+      "setups": [
+        "orb"
+      ],
+      "price": 79.35,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 79.3,
+      "or_low": 78.99,
+      "pct_over": 0.06
+    },
+    {
       "symbol": "AMGN",
       "setups": [
         "orb"
@@ -875,6 +888,19 @@
       "pct_over": 0.01
     },
     {
+      "symbol": "CRBG",
+      "setups": [
+        "orb"
+      ],
+      "price": 32.07,
+      "at": "10:30 AM",
+      "bar_start": "10:25",
+      "bar_index": 11,
+      "or_high": 32.03,
+      "or_low": 31.73,
+      "pct_over": 0.12
+    },
+    {
       "symbol": "SJM",
       "setups": [
         "orb"
@@ -938,6 +964,19 @@
       "or_high": 85.75,
       "or_low": 84.46,
       "pct_over": 0.02
+    },
+    {
+      "symbol": "LYFT",
+      "setups": [
+        "orb"
+      ],
+      "price": 15.41,
+      "at": "2:50 PM",
+      "bar_start": "14:45",
+      "bar_index": 63,
+      "or_high": 15.39,
+      "or_low": 15.19,
+      "pct_over": 0.13
     }
   ]
 }

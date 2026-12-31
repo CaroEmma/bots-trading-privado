@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T16:18:50Z",
+  "as_of": "2026-12-31T19:55:53Z",
   "source": "yahoo",
   "note": "Delayed quotes for alerts and sizing checks. Your broker's price is the one that fills. detail.fetched is when each price was read.",
   "prices": {
@@ -142,7 +142,8 @@
     "ZM": 89.385,
     "IBN": 37.065,
     "DRI": 248.13,
-    "NVS": 150.18
+    "NVS": 150.18,
+    "LYFT": 15.405
   },
   "detail": {
     "SPCX": {
@@ -984,6 +985,12 @@
       "time": "2026-12-31T14:54:01Z",
       "source": "yahoo",
       "fetched": "2026-12-31T14:54:54Z"
+    },
+    "LYFT": {
+      "prev_close": 15.42,
+      "time": "2026-12-31T19:55:49Z",
+      "source": "yahoo",
+      "fetched": "2026-12-31T19:55:53Z"
     }
   }
 }

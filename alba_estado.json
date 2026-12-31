@@ -1,8 +1,27 @@
 {
- "abiertas": {},
+ "abiertas": {
+  "LYFT": {
+   "orden_id": "638e922e-d817-46f5-8181-b6baaf4a8c13",
+   "qty": 5,
+   "entrada": 15.41,
+   "stop": 15.29,
+   "target": 15.65,
+   "fecha": "2026-12-31",
+   "hora": "14:52",
+   "max_loss": 0.6,
+   "tm": {
+    "mc_avg_R": 0.149,
+    "p_target": 0.1308,
+    "p_stop": 0.3401,
+    "hist_disparos": 36,
+    "hist_avg_R": -0.025,
+    "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 28 % (target first 13.1 % vs stop first 34.0 %)."
+   }
+  }
+ },
  "hoy": {
   "fecha": "2026-12-31",
-  "entradas": 2,
+  "entradas": 3,
   "pnl": -0.480000000000004,
   "r": -2.066666666666654,
   "evaluados": {
@@ -97,12 +116,14 @@
    "ALB": "omitida: señal vieja (268 min)",
    "ACN": "omitida: señal vieja (288 min)",
    "DDOG": "omitida: señal vieja (288 min)",
-   "JEM": "omitida: señal vieja (99 min)"
+   "JEM": "omitida: señal vieja (99 min)",
+   "WYNN": "omitida: señal vieja (295 min)",
+   "LYFT": "COMPRADA"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798746377.147595,
+  "ultimo_scan": 1798746724.50845,
   "sombra": {
    "vistos": [
     "NVS",
@@ -186,7 +207,9 @@
     "IBN",
     "EQH",
     "APP",
-    "FLEX"
+    "FLEX",
+    "LYFT",
+    "CVNA"
    ],
    "perdidos": [
     "DUK",
@@ -227,9 +250,10 @@
     "FDX",
     "JEM",
     "SJM",
-    "BG"
+    "BG",
+    "WYNN"
    ],
-   "ultimo_scan": 1798738495.623759,
+   "ultimo_scan": 1798747080.598987,
    "limitado": 0,
    "errores": 0
   }

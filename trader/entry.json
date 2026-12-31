@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "JEM",
+  "symbol": "LYFT",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-31",
   "status": "triggered",
-  "time": "1:05 PM",
-  "bar_start": "13:00",
-  "bar_index": 42,
-  "price": 5.22,
-  "level": 4.83,
+  "time": "2:50 PM",
+  "bar_start": "14:45",
+  "bar_index": 63,
+  "price": 15.41,
+  "level": 15.39,
   "interval": "5m",
   "opening_range": {
-    "high": 4.83,
-    "low": 4.03,
+    "high": 15.39,
+    "low": 15.19,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-31T19:44:16Z",
-  "reason": "the 13:00 bar closed above the range high"
+  "checked_at": "2026-12-31T19:55:52Z",
+  "reason": "the 14:45 bar closed above the range high"
 }

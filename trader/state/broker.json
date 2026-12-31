@@ -1779,6 +1779,32 @@
       "qty": "2",
       "price": 36.91,
       "plain": "SELL 2 IBN at 36.91"
+    },
+    {
+      "at": "2026-12-31T14:52-05:00",
+      "date": "2026-12-31",
+      "index": 1,
+      "fingerprint": "08f60787d8214dfd",
+      "symbol": "LYFT",
+      "side": "buy",
+      "qty": "5",
+      "kind": "entry",
+      "max_loss": 0.6,
+      "stop": 15.29,
+      "plain": "buy 5 LYFT (ALBA, paper autom\u00e1tico)",
+      "status": "placed",
+      "broker_order_id": "638e922e-d817-46f5-8181-b6baaf4a8c13",
+      "auto_paper": true
+    },
+    {
+      "at": "2026-12-31T14:55:57-05:00",
+      "date": "2026-12-31",
+      "status": "filled",
+      "symbol": "LYFT",
+      "side": "buy",
+      "qty": "5",
+      "price": 15.41,
+      "plain": "BUY 5 LYFT at 15.41"
     }
   ]
 }
