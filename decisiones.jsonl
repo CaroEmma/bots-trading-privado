@@ -2277,3 +2277,9 @@
 {"fecha": "2026-12-31", "hora": "13:36", "simbolo": "APP", "accion": "omitir", "motivo": "timemachine: R promedio simulado -0.058 no es > 0", "tm": {"mc_avg_R": -0.058, "p_target": 0.1314, "p_stop": 0.4939, "hist_disparos": 34, "hist_avg_R": -0.171, "veredicto": "Leans toward the stop: at 2R the target has to come first in 33 % of the replays that hit one side; it did in 21 % (target first 13.1 % vs stop first 49.4 %)."}}
 {"fecha": "2026-12-31", "hora": "13:36", "simbolo": "FIVE", "accion": "omitir", "motivo": "señal vieja (220 min)"}
 {"fecha": "2026-12-31", "hora": "13:36", "simbolo": "TGB", "accion": "omitir", "motivo": "señal vieja (210 min)"}
+{"fecha": "2026-12-31", "hora": "13:42", "simbolo": "NTNX", "accion": "omitir", "motivo": "señal vieja (226 min)"}
+{"fecha": "2026-12-31", "hora": "13:42", "simbolo": "BB", "accion": "omitir", "motivo": "señal vieja (226 min)"}
+{"fecha": "2026-12-31", "hora": "13:42", "simbolo": "STM", "accion": "omitir", "motivo": "señal vieja (216 min)"}
+{"fecha": "2026-12-31", "hora": "13:48", "simbolo": "RSG", "accion": "omitir", "motivo": "señal vieja (237 min)"}
+{"fecha": "2026-12-31", "hora": "13:48", "simbolo": "PBF", "accion": "omitir", "motivo": "señal vieja (232 min)"}
+{"fecha": "2026-12-31", "hora": "13:48", "simbolo": "CRWD", "accion": "omitir", "motivo": "señal vieja (242 min)"}

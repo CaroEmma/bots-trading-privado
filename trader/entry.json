@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "TGB",
+  "symbol": "CRWD",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-31",
   "status": "triggered",
-  "time": "10:10 AM",
-  "bar_start": "10:05",
-  "bar_index": 7,
-  "price": 7.26,
-  "level": 7.26,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 276.41,
+  "level": 275.88,
   "interval": "5m",
   "opening_range": {
-    "high": 7.26,
-    "low": 6.84,
+    "high": 275.88,
+    "low": 270.38,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-31T18:40:39Z",
-  "reason": "the 10:05 bar closed above the range high"
+  "checked_at": "2026-12-31T18:52:37Z",
+  "reason": "the 9:45 bar closed above the range high"
 }

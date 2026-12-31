@@ -66,12 +66,18 @@
    "NET": "omitida: señal vieja (224 min)",
    "APP": "omitida: timemachine: R promedio simulado -0.058 no es > 0",
    "FIVE": "omitida: señal vieja (220 min)",
-   "TGB": "omitida: señal vieja (210 min)"
+   "TGB": "omitida: señal vieja (210 min)",
+   "NTNX": "omitida: señal vieja (226 min)",
+   "BB": "omitida: señal vieja (226 min)",
+   "STM": "omitida: señal vieja (216 min)",
+   "RSG": "omitida: señal vieja (237 min)",
+   "PBF": "omitida: señal vieja (232 min)",
+   "CRWD": "omitida: señal vieja (242 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798742211.235587,
+  "ultimo_scan": 1798742919.814122,
   "sombra": {
    "vistos": [
     "NVS",
