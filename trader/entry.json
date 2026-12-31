@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CNC",
+  "symbol": "AGNC",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-31",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 65.0,
-  "level": 64.98,
+  "time": "10:05 AM",
+  "bar_start": "10:00",
+  "bar_index": 6,
+  "price": 7.88,
+  "level": 7.87,
   "interval": "5m",
   "opening_range": {
-    "high": 64.98,
-    "low": 64.09,
+    "high": 7.87,
+    "low": 7.8,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-31T16:01:03Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-31T16:12:55Z",
+  "reason": "the 10:00 bar closed above the range high"
 }

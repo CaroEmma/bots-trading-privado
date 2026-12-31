@@ -26,12 +26,18 @@
    "PCG": "omitida: señal vieja (50 min)",
    "NKE": "omitida: señal vieja (51 min)",
    "CI": "omitida: señal vieja (71 min)",
-   "CNC": "omitida: señal vieja (71 min)"
+   "CNC": "omitida: señal vieja (71 min)",
+   "ADP": "omitida: señal vieja (66 min)",
+   "UNP": "omitida: señal vieja (66 min)",
+   "SPOT": "omitida: señal vieja (56 min)",
+   "MS": "omitida: señal vieja (62 min)",
+   "NLY": "omitida: señal vieja (77 min)",
+   "AGNC": "omitida: señal vieja (67 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798732640.867897,
+  "ultimo_scan": 1798733338.694663,
   "sombra": {
    "vistos": [
     "NVS",
