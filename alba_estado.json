@@ -116,7 +116,9 @@
     "MPC",
     "TSEM",
     "PAAS",
-    "CDE"
+    "CDE",
+    "CRBG",
+    "JLHL"
    ],
    "perdidos": [
     "DUK",
@@ -145,7 +147,7 @@
     "DDOG",
     "PCG"
    ],
-   "ultimo_scan": 1798730612.566705,
+   "ultimo_scan": 1798731314.165085,
    "limitado": 0,
    "errores": 0
   }
