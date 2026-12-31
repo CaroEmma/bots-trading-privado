@@ -1,12 +1,12 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-30T18:51:21Z",
+  "created_at": "2026-12-31T15:12:39Z",
   "mode": "orb",
-  "as_of": "2026-12-30 13:51 ET",
+  "as_of": "2026-12-31 10:12 ET",
   "universe": 5894,
-  "scanned": 759,
+  "scanned": 1980,
   "failed": 2,
-  "unconfirmed": 151,
+  "unconfirmed": 597,
   "source": "yahoo",
   "or_minutes": 15,
   "interval": "5m",
@@ -17,1342 +17,835 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "AKAM",
+      "symbol": "ACN",
       "setups": [
         "orb"
       ],
-      "price": 129.29,
+      "price": 233.42,
       "at": "9:50 AM",
       "bar_start": "09:45",
       "bar_index": 3,
-      "or_high": 128.87,
-      "or_low": 125.68,
-      "pct_over": 0.32
+      "or_high": 232.0,
+      "or_low": 230.43,
+      "pct_over": 0.61
     },
     {
-      "symbol": "ALAB",
+      "symbol": "AMT",
       "setups": [
         "orb"
       ],
-      "price": 199.8,
+      "price": 196.61,
       "at": "9:50 AM",
       "bar_start": "09:45",
       "bar_index": 3,
-      "or_high": 199.52,
-      "or_low": 196.55,
-      "pct_over": 0.14
+      "or_high": 196.48,
+      "or_low": 195.6,
+      "pct_over": 0.07
     },
     {
-      "symbol": "ATI",
+      "symbol": "CB",
       "setups": [
         "orb"
       ],
-      "price": 226.17,
+      "price": 363.96,
       "at": "9:50 AM",
       "bar_start": "09:45",
       "bar_index": 3,
-      "or_high": 225.84,
-      "or_low": 223.0,
+      "or_high": 363.92,
+      "or_low": 363.0,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "CBOE",
+      "setups": [
+        "orb"
+      ],
+      "price": 384.78,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 384.28,
+      "or_low": 381.8,
+      "pct_over": 0.13
+    },
+    {
+      "symbol": "CI",
+      "setups": [
+        "orb"
+      ],
+      "price": 264.06,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 263.95,
+      "or_low": 262.86,
+      "pct_over": 0.04
+    },
+    {
+      "symbol": "CME",
+      "setups": [
+        "orb"
+      ],
+      "price": 325.34,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 325.28,
+      "or_low": 323.69,
+      "pct_over": 0.02
+    },
+    {
+      "symbol": "CPRT",
+      "setups": [
+        "orb"
+      ],
+      "price": 33.83,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 33.78,
+      "or_low": 33.46,
       "pct_over": 0.15
     },
     {
-      "symbol": "AXON",
+      "symbol": "CRWD",
       "setups": [
         "orb"
       ],
-      "price": 434.91,
+      "price": 276.41,
       "at": "9:50 AM",
       "bar_start": "09:45",
       "bar_index": 3,
-      "or_high": 434.0,
-      "or_low": 429.91,
-      "pct_over": 0.21
-    },
-    {
-      "symbol": "BAH",
-      "setups": [
-        "orb"
-      ],
-      "price": 110.75,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 110.64,
-      "or_low": 108.47,
-      "pct_over": 0.1
-    },
-    {
-      "symbol": "BB",
-      "setups": [
-        "orb"
-      ],
-      "price": 14.16,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 14.08,
-      "or_low": 13.53,
-      "pct_over": 0.6
-    },
-    {
-      "symbol": "BE",
-      "setups": [
-        "orb"
-      ],
-      "price": 215.71,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 214.91,
-      "or_low": 209.48,
-      "pct_over": 0.37
-    },
-    {
-      "symbol": "CLS",
-      "setups": [
-        "orb"
-      ],
-      "price": 235.25,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 234.37,
-      "or_low": 229.0,
-      "pct_over": 0.38
-    },
-    {
-      "symbol": "CRS",
-      "setups": [
-        "orb"
-      ],
-      "price": 330.27,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 329.02,
-      "or_low": 322.6,
-      "pct_over": 0.38
-    },
-    {
-      "symbol": "CYPH",
-      "setups": [
-        "orb"
-      ],
-      "price": 18.64,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 18.6,
-      "or_low": 17.1,
-      "pct_over": 0.22
+      "or_high": 275.88,
+      "or_low": 270.38,
+      "pct_over": 0.19
     },
     {
       "symbol": "DDOG",
       "setups": [
         "orb"
       ],
-      "price": 204.2,
+      "price": 209.24,
       "at": "9:50 AM",
       "bar_start": "09:45",
       "bar_index": 3,
-      "or_high": 201.27,
-      "or_low": 197.06,
-      "pct_over": 1.46
+      "or_high": 206.99,
+      "or_low": 203.41,
+      "pct_over": 1.09
     },
     {
-      "symbol": "DELL",
+      "symbol": "DOCU",
       "setups": [
         "orb"
       ],
-      "price": 366.22,
+      "price": 82.54,
       "at": "9:50 AM",
       "bar_start": "09:45",
       "bar_index": 3,
-      "or_high": 364.85,
-      "or_low": 358.55,
-      "pct_over": 0.38
+      "or_high": 82.3,
+      "or_low": 81.28,
+      "pct_over": 0.3
     },
     {
-      "symbol": "DT",
+      "symbol": "DUK",
       "setups": [
         "orb"
       ],
-      "price": 55.24,
+      "price": 127.9,
       "at": "9:50 AM",
       "bar_start": "09:45",
       "bar_index": 3,
-      "or_high": 54.93,
-      "or_low": 53.99,
-      "pct_over": 0.57
-    },
-    {
-      "symbol": "ESTC",
-      "setups": [
-        "orb"
-      ],
-      "price": 83.98,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 82.36,
-      "or_low": 79.41,
-      "pct_over": 1.97
-    },
-    {
-      "symbol": "FSLY",
-      "setups": [
-        "orb"
-      ],
-      "price": 21.69,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 21.58,
-      "or_low": 20.89,
-      "pct_over": 0.53
-    },
-    {
-      "symbol": "HEI",
-      "setups": [
-        "orb"
-      ],
-      "price": 347.96,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 346.61,
-      "or_low": 344.1,
-      "pct_over": 0.39
-    },
-    {
-      "symbol": "HWM",
-      "setups": [
-        "orb"
-      ],
-      "price": 249.88,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 249.56,
-      "or_low": 247.18,
-      "pct_over": 0.13
-    },
-    {
-      "symbol": "HXL",
-      "setups": [
-        "orb"
-      ],
-      "price": 84.07,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 82.75,
-      "or_low": 81.34,
-      "pct_over": 1.59
-    },
-    {
-      "symbol": "IONQ",
-      "setups": [
-        "orb"
-      ],
-      "price": 33.13,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 33.06,
-      "or_low": 31.45,
-      "pct_over": 0.21
-    },
-    {
-      "symbol": "JBS",
-      "setups": [
-        "orb"
-      ],
-      "price": 14.48,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 14.45,
-      "or_low": 13.93,
-      "pct_over": 0.21
-    },
-    {
-      "symbol": "KTOS",
-      "setups": [
-        "orb"
-      ],
-      "price": 32.37,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 32.14,
-      "or_low": 31.64,
-      "pct_over": 0.7
-    },
-    {
-      "symbol": "LHX",
-      "setups": [
-        "orb"
-      ],
-      "price": 275.07,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 274.92,
-      "or_low": 272.01,
-      "pct_over": 0.05
-    },
-    {
-      "symbol": "LMT",
-      "setups": [
-        "orb"
-      ],
-      "price": 633.36,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 632.61,
-      "or_low": 625.39,
-      "pct_over": 0.12
-    },
-    {
-      "symbol": "MSI",
-      "setups": [
-        "orb"
-      ],
-      "price": 576.22,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 575.93,
-      "or_low": 572.6,
-      "pct_over": 0.05
-    },
-    {
-      "symbol": "NOC",
-      "setups": [
-        "orb"
-      ],
-      "price": 586.63,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 586.01,
-      "or_low": 579.89,
-      "pct_over": 0.11
-    },
-    {
-      "symbol": "NTAP",
-      "setups": [
-        "orb"
-      ],
-      "price": 205.55,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 204.8,
-      "or_low": 202.0,
-      "pct_over": 0.37
-    },
-    {
-      "symbol": "NVT",
-      "setups": [
-        "orb"
-      ],
-      "price": 120.43,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 120.15,
-      "or_low": 119.28,
-      "pct_over": 0.23
-    },
-    {
-      "symbol": "ORCL",
-      "setups": [
-        "orb"
-      ],
-      "price": 116.81,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 116.4,
-      "or_low": 114.93,
-      "pct_over": 0.35
-    },
-    {
-      "symbol": "PLTR",
-      "setups": [
-        "orb"
-      ],
-      "price": 214.68,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 214.09,
-      "or_low": 209.43,
-      "pct_over": 0.28
-    },
-    {
-      "symbol": "PWR",
-      "setups": [
-        "orb"
-      ],
-      "price": 673.32,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 673.17,
-      "or_low": 665.0,
-      "pct_over": 0.02
-    },
-    {
-      "symbol": "QNT",
-      "setups": [
-        "orb"
-      ],
-      "price": 61.01,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 59.94,
-      "or_low": 58.0,
-      "pct_over": 1.78
-    },
-    {
-      "symbol": "RDW",
-      "setups": [
-        "orb"
-      ],
-      "price": 6.18,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 6.14,
-      "or_low": 6.0,
-      "pct_over": 0.65
-    },
-    {
-      "symbol": "RKLB",
-      "setups": [
-        "orb"
-      ],
-      "price": 54.13,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 53.9,
-      "or_low": 52.82,
-      "pct_over": 0.43
-    },
-    {
-      "symbol": "S",
-      "setups": [
-        "orb"
-      ],
-      "price": 39.69,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 39.64,
-      "or_low": 37.5,
-      "pct_over": 0.13
-    },
-    {
-      "symbol": "SITM",
-      "setups": [
-        "orb"
-      ],
-      "price": 152.4,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 152.33,
-      "or_low": 150.47,
-      "pct_over": 0.05
-    },
-    {
-      "symbol": "SNOW",
-      "setups": [
-        "orb"
-      ],
-      "price": 316.33,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 316.22,
-      "or_low": 307.42,
-      "pct_over": 0.03
-    },
-    {
-      "symbol": "STX",
-      "setups": [
-        "orb"
-      ],
-      "price": 612.32,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 609.51,
-      "or_low": 601.79,
-      "pct_over": 0.46
-    },
-    {
-      "symbol": "TDG",
-      "setups": [
-        "orb"
-      ],
-      "price": 1304.18,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 1304.18,
-      "or_low": 1298.45,
-      "pct_over": 0.0
-    },
-    {
-      "symbol": "TECK",
-      "setups": [
-        "orb"
-      ],
-      "price": 49.04,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 48.99,
-      "or_low": 48.68,
-      "pct_over": 0.1
-    },
-    {
-      "symbol": "TWLO",
-      "setups": [
-        "orb"
-      ],
-      "price": 181.12,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 180.41,
-      "or_low": 175.8,
-      "pct_over": 0.39
-    },
-    {
-      "symbol": "VRSN",
-      "setups": [
-        "orb"
-      ],
-      "price": 354.84,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 354.67,
-      "or_low": 349.75,
-      "pct_over": 0.05
-    },
-    {
-      "symbol": "WDC",
-      "setups": [
-        "orb"
-      ],
-      "price": 355.9,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 354.9,
-      "or_low": 348.81,
-      "pct_over": 0.28
-    },
-    {
-      "symbol": "ZM",
-      "setups": [
-        "orb"
-      ],
-      "price": 89.08,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 89.07,
-      "or_low": 88.61,
+      "or_high": 127.89,
+      "or_low": 127.42,
       "pct_over": 0.01
     },
     {
-      "symbol": "ADBE",
+      "symbol": "DXCM",
       "setups": [
         "orb"
       ],
-      "price": 205.54,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 205.44,
-      "or_low": 203.86,
-      "pct_over": 0.05
+      "price": 81.6,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 81.43,
+      "or_low": 80.99,
+      "pct_over": 0.21
     },
     {
-      "symbol": "ADSK",
+      "symbol": "FCFS",
       "setups": [
         "orb"
       ],
-      "price": 221.01,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 220.79,
-      "or_low": 219.09,
-      "pct_over": 0.1
+      "price": 174.73,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 174.1,
+      "or_low": 171.28,
+      "pct_over": 0.36
     },
     {
-      "symbol": "ALM",
+      "symbol": "FFIV",
       "setups": [
         "orb"
       ],
-      "price": 9.65,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 9.64,
-      "or_low": 9.33,
-      "pct_over": 0.1
-    },
-    {
-      "symbol": "ANET",
-      "setups": [
-        "orb"
-      ],
-      "price": 236.65,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 236.57,
-      "or_low": 232.02,
-      "pct_over": 0.03
-    },
-    {
-      "symbol": "APPN",
-      "setups": [
-        "orb"
-      ],
-      "price": 58.25,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 58.2,
-      "or_low": 57.22,
-      "pct_over": 0.09
-    },
-    {
-      "symbol": "CRM",
-      "setups": [
-        "orb"
-      ],
-      "price": 158.49,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 157.84,
-      "or_low": 156.11,
-      "pct_over": 0.41
-    },
-    {
-      "symbol": "CVLT",
-      "setups": [
-        "orb"
-      ],
-      "price": 196.68,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 196.5,
-      "or_low": 190.0,
-      "pct_over": 0.09
+      "price": 471.33,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 469.92,
+      "or_low": 461.0,
+      "pct_over": 0.3
     },
     {
       "symbol": "FTNT",
       "setups": [
         "orb"
       ],
-      "price": 216.1,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 215.88,
-      "or_low": 211.3,
-      "pct_over": 0.1
+      "price": 217.1,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 216.61,
+      "or_low": 213.14,
+      "pct_over": 0.23
     },
     {
-      "symbol": "IBM",
+      "symbol": "MKC",
       "setups": [
         "orb"
       ],
-      "price": 288.53,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 287.66,
-      "or_low": 283.99,
-      "pct_over": 0.3
+      "price": 46.87,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 46.64,
+      "or_low": 46.41,
+      "pct_over": 0.48
     },
     {
-      "symbol": "MDB",
+      "symbol": "NET",
       "setups": [
         "orb"
       ],
-      "price": 289.6,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 289.2,
-      "or_low": 282.22,
-      "pct_over": 0.14
-    },
-    {
-      "symbol": "MSFT",
-      "setups": [
-        "orb"
-      ],
-      "price": 465.0,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 463.49,
-      "or_low": 459.64,
-      "pct_over": 0.33
-    },
-    {
-      "symbol": "MTN",
-      "setups": [
-        "orb"
-      ],
-      "price": 122.65,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 122.21,
-      "or_low": 120.75,
-      "pct_over": 0.36
-    },
-    {
-      "symbol": "PANW",
-      "setups": [
-        "orb"
-      ],
-      "price": 535.4,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 534.23,
-      "or_low": 516.09,
-      "pct_over": 0.22
-    },
-    {
-      "symbol": "QLYS",
-      "setups": [
-        "orb"
-      ],
-      "price": 259.28,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 258.77,
-      "or_low": 251.6,
-      "pct_over": 0.2
-    },
-    {
-      "symbol": "RBRK",
-      "setups": [
-        "orb"
-      ],
-      "price": 163.5,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 162.75,
-      "or_low": 152.1,
-      "pct_over": 0.46
-    },
-    {
-      "symbol": "RPD",
-      "setups": [
-        "orb"
-      ],
-      "price": 24.98,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 24.92,
-      "or_low": 23.2,
-      "pct_over": 0.24
-    },
-    {
-      "symbol": "SAP",
-      "setups": [
-        "orb"
-      ],
-      "price": 209.19,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 208.79,
-      "or_low": 205.7,
-      "pct_over": 0.19
-    },
-    {
-      "symbol": "VEEV",
-      "setups": [
-        "orb"
-      ],
-      "price": 279.98,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 279.82,
-      "or_low": 276.73,
-      "pct_over": 0.06
-    },
-    {
-      "symbol": "WDAY",
-      "setups": [
-        "orb"
-      ],
-      "price": 170.13,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 169.05,
-      "or_low": 167.22,
-      "pct_over": 0.64
-    },
-    {
-      "symbol": "ZS",
-      "setups": [
-        "orb"
-      ],
-      "price": 311.86,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 310.76,
-      "or_low": 302.0,
-      "pct_over": 0.36
-    },
-    {
-      "symbol": "CCJ",
-      "setups": [
-        "orb"
-      ],
-      "price": 66.37,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 66.29,
-      "or_low": 65.82,
-      "pct_over": 0.12
-    },
-    {
-      "symbol": "CRDO",
-      "setups": [
-        "orb"
-      ],
-      "price": 92.15,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 91.61,
-      "or_low": 89.63,
-      "pct_over": 0.59
-    },
-    {
-      "symbol": "GD",
-      "setups": [
-        "orb"
-      ],
-      "price": 383.34,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 382.84,
-      "or_low": 379.26,
+      "price": 420.72,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 420.19,
+      "or_low": 413.0,
       "pct_over": 0.13
-    },
-    {
-      "symbol": "LSCC",
-      "setups": [
-        "orb"
-      ],
-      "price": 186.35,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 185.98,
-      "or_low": 182.0,
-      "pct_over": 0.2
-    },
-    {
-      "symbol": "NBIS",
-      "setups": [
-        "orb"
-      ],
-      "price": 92.17,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 92.1,
-      "or_low": 89.33,
-      "pct_over": 0.08
-    },
-    {
-      "symbol": "P",
-      "setups": [
-        "orb"
-      ],
-      "price": 138.65,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 138.37,
-      "or_low": 134.42,
-      "pct_over": 0.21
-    },
-    {
-      "symbol": "QBTS",
-      "setups": [
-        "orb"
-      ],
-      "price": 9.12,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 9.1,
-      "or_low": 8.69,
-      "pct_over": 0.22
-    },
-    {
-      "symbol": "RGTI",
-      "setups": [
-        "orb"
-      ],
-      "price": 10.8,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 10.77,
-      "or_low": 10.23,
-      "pct_over": 0.28
-    },
-    {
-      "symbol": "SNX",
-      "setups": [
-        "orb"
-      ],
-      "price": 247.5,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 246.95,
-      "or_low": 244.6,
-      "pct_over": 0.22
-    },
-    {
-      "symbol": "UUUU",
-      "setups": [
-        "orb"
-      ],
-      "price": 6.72,
-      "at": "10:00 AM",
-      "bar_start": "09:55",
-      "bar_index": 5,
-      "or_high": 6.7,
-      "or_low": 6.46,
-      "pct_over": 0.22
-    },
-    {
-      "symbol": "AVPT",
-      "setups": [
-        "orb"
-      ],
-      "price": 21.0,
-      "at": "10:05 AM",
-      "bar_start": "10:00",
-      "bar_index": 6,
-      "or_high": 20.87,
-      "or_low": 19.98,
-      "pct_over": 0.62
-    },
-    {
-      "symbol": "CSCO",
-      "setups": [
-        "orb"
-      ],
-      "price": 138.39,
-      "at": "10:05 AM",
-      "bar_start": "10:00",
-      "bar_index": 6,
-      "or_high": 138.3,
-      "or_low": 136.22,
-      "pct_over": 0.07
-    },
-    {
-      "symbol": "SHOP",
-      "setups": [
-        "orb"
-      ],
-      "price": 179.53,
-      "at": "10:10 AM",
-      "bar_start": "10:05",
-      "bar_index": 7,
-      "or_high": 179.41,
-      "or_low": 177.16,
-      "pct_over": 0.07
-    },
-    {
-      "symbol": "ADM",
-      "setups": [
-        "orb"
-      ],
-      "price": 62.52,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 62.46,
-      "or_low": 62.18,
-      "pct_over": 0.1
-    },
-    {
-      "symbol": "BN",
-      "setups": [
-        "orb"
-      ],
-      "price": 42.87,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 42.86,
-      "or_low": 42.65,
-      "pct_over": 0.02
-    },
-    {
-      "symbol": "COP",
-      "setups": [
-        "orb"
-      ],
-      "price": 139.4,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 139.35,
-      "or_low": 138.17,
-      "pct_over": 0.03
-    },
-    {
-      "symbol": "ENB",
-      "setups": [
-        "orb"
-      ],
-      "price": 49.74,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 49.73,
-      "or_low": 49.46,
-      "pct_over": 0.02
-    },
-    {
-      "symbol": "TENB",
-      "setups": [
-        "orb"
-      ],
-      "price": 63.15,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 63.0,
-      "or_low": 60.8,
-      "pct_over": 0.24
-    },
-    {
-      "symbol": "TXRH",
-      "setups": [
-        "orb"
-      ],
-      "price": 185.41,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 185.4,
-      "or_low": 184.41,
-      "pct_over": 0.0
-    },
-    {
-      "symbol": "VZ",
-      "setups": [
-        "orb"
-      ],
-      "price": 51.56,
-      "at": "10:15 AM",
-      "bar_start": "10:10",
-      "bar_index": 8,
-      "or_high": 51.53,
-      "or_low": 51.35,
-      "pct_over": 0.05
-    },
-    {
-      "symbol": "ACN",
-      "setups": [
-        "orb"
-      ],
-      "price": 231.76,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 231.7,
-      "or_low": 228.68,
-      "pct_over": 0.03
-    },
-    {
-      "symbol": "BP",
-      "setups": [
-        "orb"
-      ],
-      "price": 44.1,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 44.09,
-      "or_low": 43.88,
-      "pct_over": 0.03
-    },
-    {
-      "symbol": "MAR",
-      "setups": [
-        "orb"
-      ],
-      "price": 409.92,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 409.79,
-      "or_low": 408.38,
-      "pct_over": 0.03
-    },
-    {
-      "symbol": "NCLH",
-      "setups": [
-        "orb"
-      ],
-      "price": 17.67,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 17.66,
-      "or_low": 17.49,
-      "pct_over": 0.08
-    },
-    {
-      "symbol": "NTRA",
-      "setups": [
-        "orb"
-      ],
-      "price": 313.77,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 313.58,
-      "or_low": 308.47,
-      "pct_over": 0.06
-    },
-    {
-      "symbol": "SBUX",
-      "setups": [
-        "orb"
-      ],
-      "price": 108.47,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 108.28,
-      "or_low": 107.3,
-      "pct_over": 0.18
-    },
-    {
-      "symbol": "XOM",
-      "setups": [
-        "orb"
-      ],
-      "price": 162.51,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 162.4,
-      "or_low": 161.55,
-      "pct_over": 0.07
-    },
-    {
-      "symbol": "YOU",
-      "setups": [
-        "orb"
-      ],
-      "price": 61.76,
-      "at": "10:20 AM",
-      "bar_start": "10:15",
-      "bar_index": 9,
-      "or_high": 61.7,
-      "or_low": 59.39,
-      "pct_over": 0.1
-    },
-    {
-      "symbol": "AMZN",
-      "setups": [
-        "orb"
-      ],
-      "price": 275.27,
-      "at": "10:25 AM",
-      "bar_start": "10:20",
-      "bar_index": 10,
-      "or_high": 274.85,
-      "or_low": 273.34,
-      "pct_over": 0.15
-    },
-    {
-      "symbol": "APP",
-      "setups": [
-        "orb"
-      ],
-      "price": 504.18,
-      "at": "10:25 AM",
-      "bar_start": "10:20",
-      "bar_index": 10,
-      "or_high": 503.89,
-      "or_low": 492.66,
-      "pct_over": 0.06
-    },
-    {
-      "symbol": "TOST",
-      "setups": [
-        "orb"
-      ],
-      "price": 33.66,
-      "at": "10:25 AM",
-      "bar_start": "10:20",
-      "bar_index": 10,
-      "or_high": 33.62,
-      "or_low": 33.33,
-      "pct_over": 0.12
-    },
-    {
-      "symbol": "XYZ",
-      "setups": [
-        "orb"
-      ],
-      "price": 72.83,
-      "at": "10:25 AM",
-      "bar_start": "10:20",
-      "bar_index": 10,
-      "or_high": 72.77,
-      "or_low": 72.39,
-      "pct_over": 0.08
-    },
-    {
-      "symbol": "MPC",
-      "setups": [
-        "orb"
-      ],
-      "price": 375.71,
-      "at": "10:35 AM",
-      "bar_start": "10:30",
-      "bar_index": 12,
-      "or_high": 375.27,
-      "or_low": 372.13,
-      "pct_over": 0.12
-    },
-    {
-      "symbol": "CHKP",
-      "setups": [
-        "orb"
-      ],
-      "price": 196.85,
-      "at": "10:50 AM",
-      "bar_start": "10:45",
-      "bar_index": 15,
-      "or_high": 196.74,
-      "or_low": 193.01,
-      "pct_over": 0.06
-    },
-    {
-      "symbol": "PURR",
-      "setups": [
-        "orb"
-      ],
-      "price": 7.81,
-      "at": "10:50 AM",
-      "bar_start": "10:45",
-      "bar_index": 15,
-      "or_high": 7.8,
-      "or_low": 7.55,
-      "pct_over": 0.16
-    },
-    {
-      "symbol": "NTSK",
-      "setups": [
-        "orb"
-      ],
-      "price": 44.4,
-      "at": "11:00 AM",
-      "bar_start": "10:55",
-      "bar_index": 17,
-      "or_high": 44.37,
-      "or_low": 42.05,
-      "pct_over": 0.07
-    },
-    {
-      "symbol": "TKO",
-      "setups": [
-        "orb"
-      ],
-      "price": 223.34,
-      "at": "11:20 AM",
-      "bar_start": "11:15",
-      "bar_index": 21,
-      "or_high": 223.24,
-      "or_low": 221.72,
-      "pct_over": 0.04
-    },
-    {
-      "symbol": "FRO",
-      "setups": [
-        "orb"
-      ],
-      "price": 55.03,
-      "at": "11:25 AM",
-      "bar_start": "11:20",
-      "bar_index": 22,
-      "or_high": 54.95,
-      "or_low": 54.03,
-      "pct_over": 0.15
-    },
-    {
-      "symbol": "BTI",
-      "setups": [
-        "orb"
-      ],
-      "price": 58.14,
-      "at": "11:30 AM",
-      "bar_start": "11:25",
-      "bar_index": 23,
-      "or_high": 58.11,
-      "or_low": 57.85,
-      "pct_over": 0.05
     },
     {
       "symbol": "OKTA",
       "setups": [
         "orb"
       ],
-      "price": 263.47,
-      "at": "12:25 PM",
-      "bar_start": "12:20",
-      "bar_index": 34,
-      "or_high": 263.3,
-      "or_low": 247.99,
+      "price": 256.59,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 255.17,
+      "or_low": 250.34,
+      "pct_over": 0.56
+    },
+    {
+      "symbol": "PANW",
+      "setups": [
+        "orb"
+      ],
+      "price": 530.41,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 528.99,
+      "or_low": 521.01,
+      "pct_over": 0.27
+    },
+    {
+      "symbol": "RBLX",
+      "setups": [
+        "orb"
+      ],
+      "price": 79.15,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 79.0,
+      "or_low": 78.29,
+      "pct_over": 0.19
+    },
+    {
+      "symbol": "SNOW",
+      "setups": [
+        "orb"
+      ],
+      "price": 313.35,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 311.93,
+      "or_low": 308.26,
+      "pct_over": 0.45
+    },
+    {
+      "symbol": "TTWO",
+      "setups": [
+        "orb"
+      ],
+      "price": 205.91,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 205.72,
+      "or_low": 204.41,
+      "pct_over": 0.09
+    },
+    {
+      "symbol": "WCN",
+      "setups": [
+        "orb"
+      ],
+      "price": 174.26,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 173.93,
+      "or_low": 172.78,
+      "pct_over": 0.19
+    },
+    {
+      "symbol": "WM",
+      "setups": [
+        "orb"
+      ],
+      "price": 241.2,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 241.03,
+      "or_low": 240.04,
+      "pct_over": 0.07
+    },
+    {
+      "symbol": "ZS",
+      "setups": [
+        "orb"
+      ],
+      "price": 308.99,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 307.82,
+      "or_low": 302.0,
+      "pct_over": 0.38
+    },
+    {
+      "symbol": "CCI",
+      "setups": [
+        "orb"
+      ],
+      "price": 89.08,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 89.0,
+      "or_low": 88.07,
+      "pct_over": 0.09
+    },
+    {
+      "symbol": "COO",
+      "setups": [
+        "orb"
+      ],
+      "price": 58.22,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 58.19,
+      "or_low": 57.96,
+      "pct_over": 0.04
+    },
+    {
+      "symbol": "NLY",
+      "setups": [
+        "orb"
+      ],
+      "price": 17.05,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 17.03,
+      "or_low": 16.86,
+      "pct_over": 0.06
+    },
+    {
+      "symbol": "P",
+      "setups": [
+        "orb"
+      ],
+      "price": 138.95,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 138.81,
+      "or_low": 137.52,
+      "pct_over": 0.1
+    },
+    {
+      "symbol": "PEP",
+      "setups": [
+        "orb"
+      ],
+      "price": 139.05,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 138.9,
+      "or_low": 138.52,
+      "pct_over": 0.11
+    },
+    {
+      "symbol": "ADP",
+      "setups": [
+        "orb"
+      ],
+      "price": 321.14,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 321.01,
+      "or_low": 319.04,
+      "pct_over": 0.04
+    },
+    {
+      "symbol": "AON",
+      "setups": [
+        "orb"
+      ],
+      "price": 324.88,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 324.85,
+      "or_low": 323.44,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "BB",
+      "setups": [
+        "orb"
+      ],
+      "price": 14.85,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 14.83,
+      "or_low": 14.27,
+      "pct_over": 0.17
+    },
+    {
+      "symbol": "CSX",
+      "setups": [
+        "orb"
+      ],
+      "price": 49.51,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 49.5,
+      "or_low": 49.31,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "CVS",
+      "setups": [
+        "orb"
+      ],
+      "price": 79.95,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 79.87,
+      "or_low": 79.43,
+      "pct_over": 0.1
+    },
+    {
+      "symbol": "EBAY",
+      "setups": [
+        "orb"
+      ],
+      "price": 95.49,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 95.36,
+      "or_low": 94.73,
+      "pct_over": 0.14
+    },
+    {
+      "symbol": "EPRT",
+      "setups": [
+        "orb"
+      ],
+      "price": 28.25,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 28.2,
+      "or_low": 28.02,
+      "pct_over": 0.16
+    },
+    {
+      "symbol": "FICO",
+      "setups": [
+        "orb"
+      ],
+      "price": 607.34,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 605.0,
+      "or_low": 601.04,
+      "pct_over": 0.39
+    },
+    {
+      "symbol": "FIVE",
+      "setups": [
+        "orb"
+      ],
+      "price": 165.0,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 164.78,
+      "or_low": 163.58,
+      "pct_over": 0.13
+    },
+    {
+      "symbol": "JNJ",
+      "setups": [
+        "orb"
+      ],
+      "price": 257.77,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 257.72,
+      "or_low": 256.9,
+      "pct_over": 0.02
+    },
+    {
+      "symbol": "MDB",
+      "setups": [
+        "orb"
+      ],
+      "price": 287.34,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 286.25,
+      "or_low": 281.96,
+      "pct_over": 0.38
+    },
+    {
+      "symbol": "NOW",
+      "setups": [
+        "orb"
+      ],
+      "price": 81.06,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 81.05,
+      "or_low": 80.06,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "PAYX",
+      "setups": [
+        "orb"
+      ],
+      "price": 114.3,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 114.19,
+      "or_low": 113.35,
+      "pct_over": 0.1
+    },
+    {
+      "symbol": "S",
+      "setups": [
+        "orb"
+      ],
+      "price": 39.92,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 39.86,
+      "or_low": 38.62,
+      "pct_over": 0.14
+    },
+    {
+      "symbol": "UNP",
+      "setups": [
+        "orb"
+      ],
+      "price": 290.12,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 290.0,
+      "or_low": 288.95,
+      "pct_over": 0.04
+    },
+    {
+      "symbol": "WING",
+      "setups": [
+        "orb"
+      ],
+      "price": 161.39,
+      "at": "10:00 AM",
+      "bar_start": "09:55",
+      "bar_index": 5,
+      "or_high": 161.26,
+      "or_low": 157.67,
+      "pct_over": 0.08
+    },
+    {
+      "symbol": "AGNC",
+      "setups": [
+        "orb"
+      ],
+      "price": 7.88,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 7.87,
+      "or_low": 7.8,
+      "pct_over": 0.06
+    },
+    {
+      "symbol": "AMGN",
+      "setups": [
+        "orb"
+      ],
+      "price": 473.13,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 473.12,
+      "or_low": 470.53,
+      "pct_over": 0.0
+    },
+    {
+      "symbol": "CL",
+      "setups": [
+        "orb"
+      ],
+      "price": 94.26,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 94.23,
+      "or_low": 93.69,
+      "pct_over": 0.03
+    },
+    {
+      "symbol": "DOW",
+      "setups": [
+        "orb"
+      ],
+      "price": 26.66,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 26.65,
+      "or_low": 26.51,
+      "pct_over": 0.06
+    },
+    {
+      "symbol": "EQT",
+      "setups": [
+        "orb"
+      ],
+      "price": 47.3,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 47.23,
+      "or_low": 46.97,
+      "pct_over": 0.15
+    },
+    {
+      "symbol": "EXE",
+      "setups": [
+        "orb"
+      ],
+      "price": 83.18,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 82.91,
+      "or_low": 82.25,
+      "pct_over": 0.33
+    },
+    {
+      "symbol": "SPGI",
+      "setups": [
+        "orb"
+      ],
+      "price": 469.01,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 468.83,
+      "or_low": 467.02,
+      "pct_over": 0.04
+    },
+    {
+      "symbol": "TRV",
+      "setups": [
+        "orb"
+      ],
+      "price": 383.77,
+      "at": "10:05 AM",
+      "bar_start": "10:00",
+      "bar_index": 6,
+      "or_high": 383.66,
+      "or_low": 379.57,
+      "pct_over": 0.03
+    },
+    {
+      "symbol": "ALB",
+      "setups": [
+        "orb"
+      ],
+      "price": 81.68,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 81.22,
+      "or_low": 80.54,
+      "pct_over": 0.57
+    },
+    {
+      "symbol": "ETSY",
+      "setups": [
+        "orb"
+      ],
+      "price": 69.82,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 69.52,
+      "or_low": 68.48,
+      "pct_over": 0.42
+    },
+    {
+      "symbol": "ISRG",
+      "setups": [
+        "orb"
+      ],
+      "price": 430.1,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 430.0,
+      "or_low": 426.43,
+      "pct_over": 0.02
+    },
+    {
+      "symbol": "MS",
+      "setups": [
+        "orb"
+      ],
+      "price": 164.3,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 164.23,
+      "or_low": 163.49,
+      "pct_over": 0.05
+    },
+    {
+      "symbol": "NKE",
+      "setups": [
+        "orb"
+      ],
+      "price": 32.38,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 32.38,
+      "or_low": 32.06,
+      "pct_over": 0.03
+    },
+    {
+      "symbol": "SPOT",
+      "setups": [
+        "orb"
+      ],
+      "price": 622.85,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 622.56,
+      "or_low": 618.75,
+      "pct_over": 0.05
+    },
+    {
+      "symbol": "STM",
+      "setups": [
+        "orb"
+      ],
+      "price": 44.51,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 44.44,
+      "or_low": 43.99,
+      "pct_over": 0.17
+    },
+    {
+      "symbol": "TGB",
+      "setups": [
+        "orb"
+      ],
+      "price": 7.26,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 7.26,
+      "or_low": 6.84,
+      "pct_over": 0.14
+    },
+    {
+      "symbol": "UPS",
+      "setups": [
+        "orb"
+      ],
+      "price": 114.41,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 114.4,
+      "or_low": 113.66,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "VLO",
+      "setups": [
+        "orb"
+      ],
+      "price": 382.99,
+      "at": "10:10 AM",
+      "bar_start": "10:05",
+      "bar_index": 7,
+      "or_high": 382.74,
+      "or_low": 378.27,
       "pct_over": 0.07
     }
   ]
