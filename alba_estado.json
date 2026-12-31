@@ -78,12 +78,18 @@
    "WCN": "omitida: señal vieja (247 min)",
    "ED": "omitida: señal vieja (253 min)",
    "FTNT": "omitida: señal vieja (253 min)",
-   "PANW": "omitida: señal vieja (253 min)"
+   "PANW": "omitida: señal vieja (253 min)",
+   "FWONK": "omitida: señal vieja (259 min)",
+   "DOCU": "omitida: señal vieja (259 min)",
+   "FFIV": "omitida: señal vieja (259 min)",
+   "FLEX": "omitida: timemachine: R promedio simulado -0.053 no es > 0",
+   "DXCM": "omitida: señal vieja (265 min)",
+   "SAIA": "omitida: señal vieja (235 min)"
   },
   "universo": true,
   "sesion": true,
   "informe": false,
-  "ultimo_scan": 1798743586.599455,
+  "ultimo_scan": 1798744283.138267,
   "sombra": {
    "vistos": [
     "NVS",
@@ -166,7 +172,8 @@
     "JLHL",
     "IBN",
     "EQH",
-    "APP"
+    "APP",
+    "FLEX"
    ],
    "perdidos": [
     "DUK",

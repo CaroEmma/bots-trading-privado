@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "PANW",
+  "symbol": "SAIA",
   "setup": "orb",
   "side": "buy",
   "date": "2026-12-31",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 530.41,
-  "level": 528.99,
+  "time": "10:20 AM",
+  "bar_start": "10:15",
+  "bar_index": 9,
+  "price": 318.9,
+  "level": 317.92,
   "interval": "5m",
   "opening_range": {
-    "high": 528.99,
-    "low": 521.01,
+    "high": 317.92,
+    "low": 312.87,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-31T19:03:31Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-31T19:15:11Z",
+  "reason": "the 10:15 bar closed above the range high"
 }
