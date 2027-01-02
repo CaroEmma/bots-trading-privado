@@ -3,12 +3,12 @@
  "pnl_total": 854.1147538176363,
  "pares": {
   "BTC/USD": {
-   "barra_ts": 1798848000000,
+   "barra_ts": 1798862400000,
    "largo": null,
    "corto": null
   },
   "ETH/USD": {
-   "barra_ts": 1798848000000,
+   "barra_ts": 1798862400000,
    "largo": {
     "qty": 0.773388,
     "entrada": 1570.8,
@@ -71,7 +71,7 @@
  "eventos": [],
  "cuenta": {
   "estado": "ACTIVE",
-  "equity_alpaca": "98713.33",
+  "equity_alpaca": "98699.54",
   "terminada_en": "QL05"
  },
  "ultimo_aviso_error": 1794412076.1222377
